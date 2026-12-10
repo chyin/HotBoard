@@ -89,6 +89,7 @@ header.masthead{padding:34px 0 0}
 .pagenav{padding:20px 0 4px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
 .datechip{font-family:var(--serif);font-size:24px;font-weight:700}
 .datechip small{font-family:var(--sans);font-size:12px;color:var(--ink-3);font-weight:400;margin-left:8px}
+.compiled-badge{display:inline-block;font-family:var(--sans);font-size:12.5px;font-weight:700;color:#fff;background:var(--accent);border-radius:20px;padding:4px 13px;margin-left:12px;vertical-align:middle;letter-spacing:.03em;box-shadow:0 2px 6px rgba(178,58,46,.22);white-space:nowrap}
 .pn-right{margin-left:auto;display:flex;gap:14px;flex-wrap:wrap;font-size:12px;color:var(--ink-3)}
 .pn-right a{color:var(--blue);border-bottom:1px dashed var(--line)}
 .pn-right a:hover{border-color:var(--blue)}
@@ -234,7 +235,6 @@ function renderDayPage(d, opts) {
     </div>
     <div class="metaline">
       <span class="live"><i></i>每日更新</span>
-      <span>本期整理：${esc(compiledAt || '—')}</span>
       <span>最近更新：${fmtTime(data.site && data.site.updatedAt)}</span>
       <span>已收录 ${manifest.days.length} 天</span>
       <span class="navlinks"><a href="index.html">首页</a><a href="archive.html">目录</a></span>
@@ -242,7 +242,7 @@ function renderDayPage(d, opts) {
   </header>
 
   <nav class="pagenav">
-    <div class="datechip">${fmtDate(d.date)}<small>${esc(d.weekday || '')}</small></div>
+    <div class="datechip">${fmtDate(d.date)}<small>${esc(d.weekday || '')}</small>${compiledAt ? `<span class="compiled-badge">整理 ${esc(compiledAt)}</span>` : ''}</div>
     <div class="pn-right">
       ${older ? `<a href="${esc(older.file)}">← 更早一期 · ${esc(shortDate(older.date))}</a>` : '<span class="disabled">← 已是最早</span>'}
       ${newer ? `<a href="${esc(newer.file)}">更新一期 · ${esc(shortDate(newer.date))} →</a>` : '<span class="disabled">已是最新 →</span>'}
@@ -301,10 +301,10 @@ function renderArchive() {
     const exists = fs.existsSync(path.join(ROOT, x.file));
     return `
     <article class="arch-item">
-      <div class="arch-date"><a href="${f}">${fmtDate(x.date)}</a><small>${esc(x.weekday || '')}</small>${i === 0 ? '<span class="badge-new">最新</span>' : ''}</div>
+      <div class="arch-date"><a href="${f}">${fmtDate(x.date)}</a><small>${esc(x.weekday || '')}</small>${x.compiledAt ? `<span class="compiled-badge">整理 ${esc(x.compiledAt)}</span>` : ''}${i === 0 ? '<span class="badge-new">最新</span>' : ''}</div>
       <div class="arch-sum">${esc(x.summary || '')}</div>
       <div class="arch-meta">
-        <span>整理 ${esc(x.compiledAt || '—')}</span><span>早班 ${x.morningCount} 条</span><span>晚班 ${x.eveningCount} 条</span><span>问答 ${x.qaCount} 条</span>
+        <span>早班 ${x.morningCount} 条</span><span>晚班 ${x.eveningCount} 条</span><span>问答 ${x.qaCount} 条</span>
         <span class="arch-links">
           ${exists ? `<a href="${f}#morning">早班</a><a href="${f}#evening">晚班</a><a href="${f}#qa">问答</a><a href="${f}#verify">核实跟踪</a><a href="${f}">整期</a>` : '<span>页面生成中</span>'}
         </span>
@@ -361,19 +361,37 @@ fs.writeFileSync(OUT_ARCHIVE, renderArchive(), 'utf8');
 // 3) 主页 = 最新一期（与当日独立页一致，仅多一条最新提示）
 fs.writeFileSync(OUT_INDEX, renderDayPage(day, { isHome: true }), 'utf8');
 
-// 4) 历史独立页（超出 7 天数据保留窗口，不会被上面的循环重建）幂等补全「本期整理」
-//    每次构建都扫一遍已存在的期页，缺字段的按 manifest 中记录的整理时间插入。
+// 4) 历史独立页（超出 7 天数据保留窗口，不会被上面的循环重建）幂等补全标题后的整理徽章
+//    每次构建都扫一遍已存在的期页：清掉旧版元信息行的「本期整理」，在日期标题后补徽章。
 manifest.days.forEach(x => {
   if (!x.compiledAt) return;
   const fp = path.join(ROOT, fileOf(x.date));
   if (!fs.existsSync(fp)) return;
-  const html = fs.readFileSync(fp, 'utf8');
-  if (html.includes('本期整理：')) return;
-  const needle = '<span>最近更新：';
-  const at = html.indexOf(needle);
-  if (at < 0) return;
-  const patched = html.slice(0, at) + `<span>本期整理：${esc(x.compiledAt)}</span>\n      ` + html.slice(at);
-  fs.writeFileSync(fp, patched, 'utf8');
+  let html = fs.readFileSync(fp, 'utf8');
+  let changed = false;
+  // 旧页样式表不含徽章样式，补注入一条（幂等）
+  if (!html.includes('.compiled-badge{')) {
+    const cssAnchor = '.datechip small{';
+    const ci = html.indexOf(cssAnchor);
+    if (ci >= 0) {
+      const lineEnd = html.indexOf('\n', ci);
+      const cssLine = '.compiled-badge{display:inline-block;font-family:var(--sans);font-size:12.5px;font-weight:700;color:#fff;background:var(--accent);border-radius:20px;padding:4px 13px;margin-left:12px;vertical-align:middle;letter-spacing:.03em;box-shadow:0 2px 6px rgba(178,58,46,.22);white-space:nowrap}';
+      html = html.slice(0, lineEnd) + '\n' + cssLine + html.slice(lineEnd);
+      changed = true;
+    }
+  }
+  // 清理旧版插入在元信息行的「本期整理：<time>」整段（含同行缩进）
+  const oldSpan = /[ \t]*<span>本期整理：[^<]*<\/span>\r?\n?/g;
+  if (oldSpan.test(html)) { html = html.replace(oldSpan, ''); changed = true; }
+  // 在日期标题的 </small></div> 之后插入徽章（幂等）
+  if (!html.includes('class="compiled-badge"')) {
+    const re = /(<div class="datechip">[\s\S]*?<\/small>)(<\/div>)/;
+    if (re.test(html)) {
+      html = html.replace(re, `$1<span class="compiled-badge">整理 ${esc(x.compiledAt)}</span>$2`);
+      changed = true;
+    }
+  }
+  if (changed) fs.writeFileSync(fp, html, 'utf8');
 });
 
 console.log('Built index:', OUT_INDEX);
