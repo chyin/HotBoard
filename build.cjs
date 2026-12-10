@@ -41,6 +41,7 @@ function syncManifest() {
   let m = { days: [] };
   try { const raw = JSON.parse(fs.readFileSync(MANIFEST, 'utf8')); if (raw && Array.isArray(raw.days)) m = raw; } catch (e) { /* seed */ }
   const map = new Map(m.days.map(d => [d.date, d]));
+  const compiledAtMap = (data.site && data.site.compiledAtMap) || {};
   days.forEach(d => {
     const prev = map.get(d.date) || {};
     map.set(d.date, {
@@ -51,6 +52,7 @@ function syncManifest() {
       eveningCount: (d.evening || []).length,
       qaCount: (d.qa || []).length,
       file: fileOf(d.date),
+      compiledAt: d.compiledAt || compiledAtMap[d.date] || prev.compiledAt || '',
       updatedAt: (data.site && data.site.updatedAt) || prev.updatedAt || ''
     });
   });
@@ -204,6 +206,7 @@ function renderDayPage(d, opts) {
   const mCount = (d.morning || []).length;
   const eCount = (d.evening || []).length;
   const qCount = (d.qa || []).length;
+  const compiledAt = d.compiledAt || ((manifest.days.find(x => x.date === d.date) || {}).compiledAt) || '';
   const allTags = (d.morning || []).concat(d.evening || []);
   const tags = [];
   allTags.forEach(n => (n.tags || []).forEach(t => { if (tags.indexOf(t) < 0) tags.push(t); }));
@@ -227,6 +230,7 @@ function renderDayPage(d, opts) {
     </div>
     <div class="metaline">
       <span class="live"><i></i>每日更新</span>
+      <span>本期整理：${esc(compiledAt || '—')}</span>
       <span>最近更新：${fmtTime(data.site && data.site.updatedAt)}</span>
       <span>已收录 ${manifest.days.length} 天</span>
       <span class="navlinks"><a href="index.html">首页</a><a href="archive.html">目录</a></span>
@@ -296,7 +300,7 @@ function renderArchive() {
       <div class="arch-date"><a href="${f}">${fmtDate(x.date)}</a><small>${esc(x.weekday || '')}</small>${i === 0 ? '<span class="badge-new">最新</span>' : ''}</div>
       <div class="arch-sum">${esc(x.summary || '')}</div>
       <div class="arch-meta">
-        <span>早班 ${x.morningCount} 条</span><span>晚班 ${x.eveningCount} 条</span><span>问答 ${x.qaCount} 条</span>
+        <span>整理 ${esc(x.compiledAt || '—')}</span><span>早班 ${x.morningCount} 条</span><span>晚班 ${x.eveningCount} 条</span><span>问答 ${x.qaCount} 条</span>
         <span class="arch-links">
           ${exists ? `<a href="${f}#morning">早班</a><a href="${f}#evening">晚班</a><a href="${f}#qa">问答</a><a href="${f}#verify">核实跟踪</a><a href="${f}">整期</a>` : '<span>页面生成中</span>'}
         </span>

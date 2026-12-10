@@ -21,6 +21,31 @@ function weekdayOf(dateStr) {
   const [y, m, d] = dateStr.split('-').map(Number);
   return WEEK[new Date(y, m - 1, d).getDay()];
 }
+// 整理时间：优先取简报 md 中显式填写的「整理时间：YYYY-MM-DD HH:MM」行，
+// 未填写时回退到该期早班/晚班 md 文件的最新修改时间（即实际落盘时刻）。
+function compiledTimeOf(dateStr) {
+  const cands = [
+    path.join(SRC_DIR, `${dateStr}-早班快讯.md`),
+    path.join(SRC_DIR, `${dateStr}-晚班全景.md`)
+  ];
+  let explicit = '';
+  let mtimeMax = 0;
+  for (const f of cands) {
+    if (!fs.existsSync(f)) continue;
+    const text = fs.readFileSync(f, 'utf8');
+    const m = text.match(/^整理时间[：:]\s*(\d{4}-\d{2}-\d{2}\s+\d{2}:\d{2}(?::\d{2})?)\s*$/m);
+    if (m && m[1].trim() > explicit) explicit = m[1].trim();
+    const t = fs.statSync(f).mtimeMs;
+    if (t > mtimeMax) mtimeMax = t;
+  }
+  if (explicit) return explicit;
+  if (mtimeMax) {
+    const d = new Date(mtimeMax);
+    const p = n => String(n).padStart(2, '0');
+    return `${d.getFullYear()}-${p(d.getMonth() + 1)}-${p(d.getDate())} ${p(d.getHours())}:${p(d.getMinutes())}`;
+  }
+  return '';
+}
 // 把 [文字](url) 解析成 {name,url}；整行来源串可含多个、用 、，, ｜ 分隔
 function parseSources(line) {
   const out = [];
@@ -209,9 +234,17 @@ function main() {
     .slice(0, 7)
     .map(d => {
       const day = Object.assign({ weekday: weekdayOf(d.date), verify: [], watch: [] }, d);
+      day.compiledAt = compiledTimeOf(d.date);
       day.qa = buildQA(day);
       return day;
     });
+
+  // 全量日期的整理时间表，供目录页回溯历史期（不受 7 天保留限制）
+  const compiledAtMap = {};
+  for (const f of files) {
+    const dm = f.match(/^(\d{4}-\d{2}-\d{2})-/);
+    if (dm && !compiledAtMap[dm[1]]) compiledAtMap[dm[1]] = compiledTimeOf(dm[1]);
+  }
 
   const now = new Date();
   const p = n => String(n).padStart(2, '0');
@@ -221,7 +254,8 @@ function main() {
     site: {
       name: '热点早晚报',
       tagline: '人形机器人与具身智能 · 每日早班快讯与晚班全景',
-      updatedAt
+      updatedAt,
+      compiledAtMap
     },
     days
   };
@@ -229,6 +263,6 @@ function main() {
   fs.writeFileSync(OUT, JSON.stringify(out, null, 2), 'utf8');
 
   console.log('[md2site] 已生成', OUT);
-  days.forEach(d => console.log(`  ${d.date} ${d.weekday} | 早班 ${d.morning.length} 条 | 晚班 ${d.evening.length} 条 | 外链 ${d.morning.concat(d.evening).reduce((n, x) => n + (x.sources || []).length, 0)} 个`));
+  days.forEach(d => console.log(`  ${d.date} ${d.weekday} | 早班 ${d.morning.length} 条 | 晚班 ${d.evening.length} 条 | 外链 ${d.morning.concat(d.evening).reduce((n, x) => n + (x.sources || []).length, 0)} 个 | 整理时间 ${d.compiledAt || '—'}`));
 }
 main();
