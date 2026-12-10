@@ -56,6 +56,10 @@ function syncManifest() {
       updatedAt: (data.site && data.site.updatedAt) || prev.updatedAt || ''
     });
   });
+  // 历史期（超出 7 天数据保留窗口）从全量整理时间表回填，确保目录中每一期都显示整理时间
+  map.forEach((v, k) => {
+    if (!v.compiledAt && compiledAtMap[k]) v.compiledAt = compiledAtMap[k];
+  });
   m.days = Array.from(map.values()).sort((a, b) => String(b.date).localeCompare(String(a.date)));
   fs.mkdirSync(DATA_DIR, { recursive: true });
   fs.writeFileSync(MANIFEST, JSON.stringify(m, null, 2), 'utf8');
