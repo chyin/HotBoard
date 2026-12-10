@@ -361,6 +361,21 @@ fs.writeFileSync(OUT_ARCHIVE, renderArchive(), 'utf8');
 // 3) 主页 = 最新一期（与当日独立页一致，仅多一条最新提示）
 fs.writeFileSync(OUT_INDEX, renderDayPage(day, { isHome: true }), 'utf8');
 
+// 4) 历史独立页（超出 7 天数据保留窗口，不会被上面的循环重建）幂等补全「本期整理」
+//    每次构建都扫一遍已存在的期页，缺字段的按 manifest 中记录的整理时间插入。
+manifest.days.forEach(x => {
+  if (!x.compiledAt) return;
+  const fp = path.join(ROOT, fileOf(x.date));
+  if (!fs.existsSync(fp)) return;
+  const html = fs.readFileSync(fp, 'utf8');
+  if (html.includes('本期整理：')) return;
+  const needle = '<span>最近更新：';
+  const at = html.indexOf(needle);
+  if (at < 0) return;
+  const patched = html.slice(0, at) + `<span>本期整理：${esc(x.compiledAt)}</span>\n      ` + html.slice(at);
+  fs.writeFileSync(fp, patched, 'utf8');
+});
+
 console.log('Built index:', OUT_INDEX);
 console.log('Built archive:', OUT_ARCHIVE, '| days in catalog:', manifest.days.length);
 console.log('Built date pages:', days.map(d => fileOf(d.date)).join(', '));
