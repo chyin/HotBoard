@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>具身热点早晚报 · 2026-12-14 · 早班/晚班</title>
+<meta name="description" content="2026-12-14 人形机器人与具身智能简报，早班快讯 0 条、晚班全景 35 条，附原始新闻链接。">
+<style>
+:root{--paper:#f7f5f0;--surface:#fff;--ink:#1c1b19;--ink-2:#5c584f;--ink-3:#928d82;--line:#e8e3d9;--accent:#b23a2e;--accent-soft:#fbece9;--gold:#a8812c;--gold-soft:#f7f0dd;--blue:#2f5d8a;--blue-soft:#e9f0f7;--green:#2f6b4f;--green-soft:#e7f2ec;--purple:#6b4a8c;--purple-soft:#f0eaf7;--shadow:0 1px 2px rgba(30,25,15,.04),0 8px 24px rgba(30,25,15,.05);--serif:"Songti SC","Noto Serif CJK SC","Source Han Serif SC",STSong,SimSun,serif;--sans:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei","Segoe UI",Roboto,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:15px;line-height:1.75;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:920px;margin:0 auto;padding:0 20px}
+header.masthead{padding:34px 0 0}
+.topline{display:flex;justify-content:space-between;font-size:12px;color:var(--ink-3);letter-spacing:.08em;border-top:3px double var(--ink);padding-top:10px}
+.brand{text-align:center;padding:18px 0 14px;border-bottom:1px solid var(--ink)}
+.brand h1{font-family:var(--serif);font-size:50px;letter-spacing:.18em;font-weight:700;line-height:1.1}
+.brand .en{font-size:11px;letter-spacing:.42em;color:var(--accent);margin-top:8px;text-transform:uppercase}
+.brand .tagline{font-size:13px;color:var(--ink-2);margin-top:12px}
+.metaline{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;font-size:12px;color:var(--ink-3);padding:10px 0;border-bottom:1px solid var(--line)}
+.live i{width:7px;height:7px;border-radius:50%;background:#3a9e63;display:inline-block;margin-right:6px}
+.metaline .navlinks{display:flex;gap:14px;margin-left:auto}
+.metaline .navlinks a{color:var(--ink-2);border-bottom:1px solid var(--line);padding-bottom:1px}
+.metaline .navlinks a:hover{color:var(--accent);border-color:var(--accent)}
+.pagenav{padding:20px 0 4px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.datechip{font-family:var(--serif);font-size:24px;font-weight:700}
+.datechip small{font-family:var(--sans);font-size:12px;color:var(--ink-3);font-weight:400;margin-left:8px}
+.compiled-badge{display:inline-block;font-family:var(--sans);font-size:12.5px;font-weight:700;color:#fff;background:var(--accent);border-radius:20px;padding:4px 13px;margin-left:12px;vertical-align:middle;letter-spacing:.03em;box-shadow:0 2px 6px rgba(178,58,46,.22);white-space:nowrap}
+.pn-right{margin-left:auto;display:flex;gap:14px;flex-wrap:wrap;font-size:12px;color:var(--ink-3)}
+.pn-right a{color:var(--blue);border-bottom:1px dashed var(--line)}
+.pn-right a:hover{border-color:var(--blue)}
+.pn-right .disabled{color:var(--ink-3);opacity:.5}
+.homebar{margin-top:12px;background:var(--gold-soft);border:1px solid #efe4c6;border-radius:5px;padding:10px 14px;font-size:12.5px;color:#7a6320;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.homebar a{color:var(--accent);font-weight:600;border-bottom:1px solid var(--accent)}
+.summary{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:4px;padding:18px 20px;margin:14px 0 24px;box-shadow:var(--shadow)}
+.summary .label{font-size:11px;letter-spacing:.2em;color:var(--accent);font-weight:600}
+.summary p{font-family:var(--serif);font-size:16px;line-height:1.85;margin-top:6px}
+.tabs{display:flex;gap:4px;border-bottom:1px solid var(--line);margin-bottom:22px}
+.tab{appearance:none;background:none;border:none;border-bottom:2px solid transparent;padding:11px 20px;font-size:15px;font-family:var(--sans);color:var(--ink-2);cursor:pointer;transition:.18s;display:flex;align-items:center;gap:8px}
+.tab:hover{color:var(--ink)}
+.tab.active{color:var(--accent);border-bottom-color:var(--accent);font-weight:600}
+.tab .num{font-size:11px;background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:0 7px;color:var(--ink-3)}
+.panel{display:none;animation:fade .3s ease}
+.panel.active{display:block}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.sec-intro{display:flex;align-items:baseline;gap:14px;margin:4px 0 16px}
+.sec-intro .big{font-family:var(--serif);font-size:26px;font-weight:700}
+.sec-intro .sub{font-size:12px;color:var(--ink-3)}
+.sec-intro .rule{flex:1;height:1px;background:var(--line)}
+.news{display:grid;grid-template-columns:40px 1fr;gap:16px;padding:18px 8px;border-bottom:1px solid var(--line)}
+.news .idx{font-family:var(--serif);font-size:29px;font-weight:700;color:var(--line);line-height:1}
+.cat{display:inline-block;font-size:11px;letter-spacing:.05em;padding:2px 9px;border-radius:3px;font-weight:600}
+.cat-财经,.cat-融资{background:var(--gold-soft);color:var(--gold)}.cat-科技,.cat-技术{background:var(--blue-soft);color:var(--blue)}.cat-民生,.cat-订单量产{background:var(--green-soft);color:var(--green)}.cat-体育,.cat-产品发布{background:var(--purple-soft);color:var(--purple)}.cat-娱乐,.cat-观点{background:var(--accent-soft);color:var(--accent)}.cat-航天,.cat-政策{background:var(--green-soft);color:var(--green)}.cat-时政{background:var(--accent-soft);color:var(--accent)}
+.src-links{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.src-links a{color:var(--blue);border-bottom:1px dashed var(--line);font-size:11.5px}
+.src-links a:hover{border-color:var(--blue)}
+.extra-box{background:var(--gold-soft);border:1px solid #efe4c6;border-radius:5px;padding:12px 16px;margin:16px 0;font-size:12.5px;color:#6d5820}
+.extra-box h4{font-family:var(--serif);font-size:15px;margin-bottom:6px;color:#5a4818}
+.extra-box ol,.extra-box ul{margin:4px 0 0 18px;line-height:1.8}
+.extra-box li{margin:2px 0}
+.news h3{font-family:var(--serif);font-size:19px;line-height:1.5;font-weight:700;margin:8px 0 6px}
+.news p{font-size:14px;color:var(--ink-2);line-height:1.8}
+.news .foot{margin-top:9px;display:flex;align-items:center;gap:9px;flex-wrap:wrap;font-size:11.5px;color:var(--ink-3)}
+.news .foot .tag{background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:1px 9px}
+.qa-wrap{background:var(--surface);border:1px solid var(--line);border-radius:8px;box-shadow:var(--shadow);padding:18px 22px}
+.qa-wrap h2{font-family:var(--serif);font-size:22px;margin-bottom:4px}
+.qa-tip{font-size:12px;color:var(--ink-3);margin-bottom:16px}
+.qa-item{padding:14px 0;border-top:1px dashed var(--line)}
+.qa-q{font-weight:600;font-size:15px;display:flex;gap:10px;align-items:flex-start}
+.qn{color:var(--accent);font-size:12px;flex:0 0 auto;margin-top:3px}
+.qa-a{display:flex;gap:10px;margin-top:8px;color:var(--ink-2);font-size:14px;line-height:1.8}
+.an{flex:0 0 auto;width:20px;height:20px;border-radius:5px;background:var(--accent);color:#fff;font-size:11px;display:flex;align-items:center;justify-content:center;margin-top:2px}
+.arch-head{padding:22px 0 8px}
+.arch-head h2{font-family:var(--serif);font-size:27px}
+.arch-head p{font-size:12px;color:var(--ink-3);margin-top:4px}
+.arch-item{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:16px 18px;margin:12px 0;box-shadow:var(--shadow)}
+.arch-item .arch-date{font-family:var(--serif);font-size:19px;font-weight:700;display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.arch-item .arch-date a:hover{color:var(--accent)}
+.arch-item .arch-date small{font-family:var(--sans);font-size:12px;color:var(--ink-3);font-weight:400}
+.badge-new{font-family:var(--sans);font-size:10px;background:var(--accent);color:#fff;border-radius:20px;padding:2px 8px;font-weight:600;letter-spacing:.05em}
+.arch-item .arch-sum{font-size:13.5px;color:var(--ink-2);line-height:1.75;margin:8px 0 10px}
+.arch-item .arch-meta{display:flex;align-items:center;gap:12px;flex-wrap:wrap;font-size:11.5px;color:var(--ink-3)}
+.arch-item .arch-links{margin-left:auto;display:flex;gap:12px}
+.arch-item .arch-links a{color:var(--blue);border-bottom:1px dashed var(--line)}
+.arch-item .arch-links a:hover{border-color:var(--blue)}
+.empty{text-align:center;color:var(--ink-3);padding:40px 0}
+footer{margin-top:50px;padding:24px 0 40px;border-top:3px double var(--ink);font-size:12px;color:var(--ink-3);line-height:1.9}
+footer .row{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+@media(max-width:640px){.brand h1{font-size:34px}.news{grid-template-columns:26px 1fr;gap:10px;padding:14px 2px}.news .idx{font-size:21px}.news h3{font-size:17px}.tab{padding:10px 12px;font-size:14px}.qa-wrap{padding:14px}.arch-item .arch-links{margin-left:0}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="masthead">
+    <div class="topline"><span>每日热点 · 早晚上新</span><span>往期回顾 · 第 025 期</span></div>
+    <div class="brand">
+      <h1><a href="index.html">热点早晚报</a></h1>
+      <div class="en">Morning &amp; Evening Brief</div>
+      <div class="tagline">人形机器人与具身智能 · 每日早班快讯与晚班全景</div>
+    </div>
+    <div class="metaline">
+      <span class="live"><i></i>每日更新</span>
+      <span>最近更新：2026-12-14 08:23</span>
+      <span>已收录 25 天</span>
+      <span class="navlinks"><a href="index.html">首页</a><a href="archive.html">目录</a></span>
+    </div>
+  </header>
+
+  <nav class="pagenav">
+    <div class="datechip">2026 年 12 月 14 日<small>星期一</small><span class="compiled-badge">整理 2026-12-14 08:22</span></div>
+    <div class="pn-right">
+      <a href="2026-12-12.html">← 更早一期 · 12月12日</a>
+      <span class="disabled">已是最新 →</span>
+      <a href="archive.html">全部期数 →</a>
+    </div>
+  </nav>
+
+  
+
+  <section class="summary">
+    <div class="label">今 日 速 览</div>
+    <p>当天主线是&quot;政策把训练场写进制度、出货榜把差距摆上台面&quot;：工信部与国资委联合解读实景实训专项行动，首批六项推荐性国标明确 2027 年 4 月实施；Counterpoint 三季度 1.6 万台榜单显示前五名由中国厂商包揽，同期星动纪元、智元披露真实产线细节、多笔数据平台与本体融资落地。事实是实训、标准、份额三条线同日推进；判断是行业评价重心正从演示能力转向可复制的作业交付与数据闭环。</p>
+    <div style="margin-top:10px;font-size:11.5px;color:var(--ink-3)">关键词 · 订单与量产 · 12-14 05:35（报道） · 产品发布 · 12-13（研报）／12-14（见报） · 12-13（要闻）／12-14（报道；原始发布 12-07） · 12-13（研报）</div>
+  </section>
+
+  <div class="tabs" role="tablist">
+    <button class="tab active" data-panel="morning" role="tab">早班快讯<span class="num">0</span></button>
+    <button class="tab" data-panel="evening" role="tab">晚班全景<span class="num">35</span></button>
+    <button class="tab" data-panel="qa" role="tab">热点问答<span class="num">3</span></button>
+    <button class="tab" data-panel="verify" role="tab">核实与跟踪<span class="num">28</span></button>
+  </div>
+
+  <section class="panel active" id="panel-morning">
+    <div class="sec-intro"><span class="big">早班快讯</span><span class="sub">具身智能领域，隔夜与今晨的重要动态</span><span class="rule"></span></div>
+    <div class="empty">这一栏暂无内容（该时段简报尚未生成）</div>
+  </section>
+
+  <section class="panel" id="panel-evening">
+    <div class="sec-intro"><span class="big">晚班全景</span><span class="sub">当日全天新增披露与趋势观察</span><span class="rule"></span></div>
+    
+    <article class="news">
+      <div class="idx">01</div>
+      <div>
+        <span class="cat cat-订单量产">订单与量产</span>
+        <span style="font-size:11px;color:var(--ink-3);margin-left:8px">12-14 05:35（报道）</span>
+        <h3>星动纪元半身人形机器人 M7 复刻顺丰与中国邮政真实场景，演示供包每小时约 1500 件，已在 5 个省级区域 10 余个集散中心常态化运营</h3>
+        <p>12 月 14 日 05:35 转载报道，星动纪元董事长石选阳介绍，身高 1.7 米且高度可调的半身人形机器人 M7 搭载自研具身智能模型，在传送带旁完成包裹识别、抓取、面单识别、翻转与供包连续作业，平均每小时约 1500 件（约 0.4 件/秒）；另一套演示可无人干预完成纸盒折叠、整理与打包。演示按顺丰和中国邮政真实客户现场场景复刻，采用其他企业制造的双臂夹爪平台搭载其自研模型，用以说明跨本体泛化能力。公司称 2026 年在物流行业实现产品市场匹配，已与中国邮政、顺丰合作，在全国 5 个省级区域、10 余个物流集散中心部署并常态化运营。节拍为现场演示口径，累计台数、单机连续运行时长与统计口径未披露。</p>
+        <div class="foot"><span class="src-links"><span class="src">来源 ·</span> <a href="https://finance.sina.cn/2026-12-14/detail-inkczvqx4766162.d.html" target="_blank" rel="noopener noreferrer">新浪财经·中华工商时报</a></span><span class="tag">订单与量产</span><span class="tag">12-14 05:35（报道）</span></div>
+      </div>
+    </article>
+    <article class="news">
+      <div class="idx">02</div>
+      <div>
+        <span class="cat cat-产品发布">产品发布</span>
+        <span style="font-size:11px;color:var(--ink-3);margin-left:8px">12-13（研报）／12-14（见报）</span>
+        <h3>优必选联合天翼电信终端发布营业厅人形机器人&quot;小优&quot;，计划逐步拓展至全国数万家电信营业厅</h3>
+        <p>开源证券 12 月 13 日发布、12 月 14 日见报的电力设备行业周报记载，优必选联合天翼电信终端发布营业厅人形机器人&quot;小优&quot;，计划逐步拓展至全国数万家电信营业厅。周报将此事列为头部厂商场景落地的证据之一。首发台数、单点部署节奏、采购金额与是否为框架性安排均未披露，&quot;数万家&quot;为计划口径。</p>
+        <div class="foot"><span class="src-links"><span class="src">来源 ·</span> <a href="https://m.10jqka.com.cn/20261214/c682825607.shtml" target="_blank" rel="noopener noreferrer">同花顺财经·开源证券周报</a>、<a href="https://data.eastmoney.com/report/zw_industry.jshtml?encodeUrl=1vzXvDZmhvW5UaEdIZPeVxgNwdrIttiv6+MXGCOQPy4=" target="_blank" rel="noopener noreferrer">东方财富·研报数据中心</a></span><span class="tag">产品发布</span><span class="tag">12-13（研报）／12-14（见报）</span></div>
+      </div>
+    </article>
+    <article class="news">
+      <div class="idx">03</div>
+      <div>
+        <span class="cat cat-产品发布">产品发布</span>
+        <span style="font-size:11px;color:var(--ink-3);margin-left:8px">12-13（要闻）／12-14（报道；原始发布 12-07）</span>
+        <h3>成都&quot;鸿鹄贰号&quot;全尺寸双足人形机器人新增 74 自由度与 0.005 牛电子皮肤参数，重载能力为展会与厂商口径（跟进）</h3>
+        <p>12 月 13 日行业要闻与 12 月 14 日四川日报报道再次披露成都人形机器人创新中心&quot;鸿鹄贰号&quot;：身高 2.05 米、自重超过 100 公斤、74 个自由度，配合自研多层级全向旋转重载运控模型，称可 360 度关节、肢体与躯干全向回转；负载大于 50 公斤，灵巧手搭载自研电子皮肤，感知精度标称 0.005 牛。12 月 7 日晚班已列其正式发布与 2.05 米、负载超 50 公斤信息，本条仅补入自由度、电子皮肤与全向回转细节。上述参数为主办方与研发方口径，未见第三方测试报告，量产台数与售价未披露。</p>
+        <div class="foot"><span class="src-links"><span class="src">来源 ·</span> <a href="https://epaper.scdaily.cn/shtml/scrb/20261214/1096918.html" target="_blank" rel="noopener noreferrer">四川日报</a>、<a href="https://mp.weixin.qq.com/s?__biz=MzU0NzYwMzkxMA==&amp;mid=2247484027&amp;idx=1&amp;sn=0867dd43be89db5df7fb5843e56ab73f" target="_blank" rel="noopener noreferrer">机器人商业化要闻（微信公众号）</a></span><span class="tag">产品发布</span><span class="tag">12-13（要闻）／12-14（报道；原始发布 12-07）</span></div>
+      </div>
+    </article>
+    <article class="news">
+      <div class="idx">04</div>
+      <div>
+        <span class="cat cat-订单量产">订单与量产</span>
+        <span style="font-size:11px;color:var(--ink-3);margin-left:8px">12-13（研报）</span>
+        <h3>智元在芯片测试产线与 AOI 尺寸检测产线执行料盘上下料，应用细节由券商周报汇总（跟进）</h3>
+        <p>开源证券 12 月 13 日周报称，智元机器人已在芯片测试产线、AOI 尺寸检测产线落地，执行料盘上下料任务。此前 12 月 9 日晚班已记录其精灵 G2 在华天科技封测产线的料口与节拍数据，本条按跟进处理，仅保留 AOI 尺寸检测产线这一新增场景。周报未披露部署台数、节拍、成功率与客户名称，落地规模待厂商确认。</p>
+        <div class="foot"><span class="src-links"><span class="src">来源 ·</span> <a href="https://m.10jqka.com.cn/20261214/c682825607.shtml" target="_blank" rel="noopener noreferrer">同花顺财经·开源证券周报</a>、<a href="https://data.eastmoney.com/report/zw_industry.jshtml?encodeUrl=1vzXvDZmhvW5UaEdIZPeVxgNwdrIttiv6+MXGCOQPy4=" target="_blank" rel="noopener noreferrer">东方财富·研报数据中心</a></span><span class="tag">订单与量产</span><span class="tag">12-13（研报）</span></div>
+      </div>
+    </article>
+    <article class="news">
+      <div class="idx">05</div>
+      <div>
+        <span class="cat cat-订单量产">订单与量产</span>
+        <span style="font-size:11px;color:var(--ink-3);margin-left:8px">12-12 至 12-14（回溯披露；下线日 11-08）</span>
+        <h3>启元机器人称累计第 10000 台个人机器人已于 11 月 8 日下线，消费级交付口径回溯披露（跟进）</h3>
+        <p>12 月 12 日至 14 日多份行业简报回溯披露，上纬新材旗下消费级具身智能品牌启元机器人（PrimeBOT）累计第 10000 台个人机器人于 11 月 8 日下线；其 Q1 与 T1 两款产品于 9 月 20 日正式发售，10 月 1 日起在上海、深圳、杭州交付，11 月 6 日完成上市后首次 OTA 升级。公司由彭志辉任董事长。万台下线日期早于本次采集窗口，本条仅作跟进与口径提示；销量拆分、退货率与产能利用率未披露，数据出自公司口径。</p>
+        <div class="foot"><span class="src-links"><span class="src">来源 ·</span> <a href="https://mp.weixin.qq.com/s?__biz=MzU0NzYwMzkxMA==&amp;mid=2247484027&amp;idx=1&amp;sn=0867dd43be89db5df7fb5843e56ab73f" target="_blank" rel="noopener noreferrer">机器人商业化要闻（微信公众号）</a></span><span class="tag">订单与量产</span><span class="tag">12-12 至 12-14（回溯披露；下线日 11-08）</span></div>
+      </div>
+    </article>
+    <article class="news">
+      <div class="idx">06</div>
+      <div>
+        <span class="cat cat-产品发布">产品发布</span>
+        <span style="font-size:11px;color:var(--ink-3);margin-left:8px">12-14（报道；融资称 9 月完成）</span>
+        <h3>深圳费莫一披露半人马构型机器人&quot;萨其玛&quot;，称 9 月完成近亿美元首轮融资，主打开放环境长程移动与操作并重</h3>
+        <p>12 月 14 日证券时报报道，深圳具身智能公司费莫一（PHYMI）的半人马机器人&quot;萨其玛&quot;（Sagi）采用上身人形双臂、下身四轮足设计，10 月发布，可在非平整地面与台阶通行并演示调酒与物品交接。创始人刘念邱称 9 月率队完成首轮融资，规模近亿美元（折合人民币数亿元）；团队选择长程移动与物体操作并重的路线，面向末端配送、物品取送与便民跑腿。融资轮次口径为创始人自述，未见公司原始公告，交付台数与商业订单未披露。</p>
+        <div class="foot"><span class="src-links"><span class="src">来源 ·</span> <a href="https://www.stcn.com/article/detail/4379204.html" target="_blank" rel="noopener noreferrer">证券时报</a></span><span class="tag">产品发布</span><span class="tag">12-14（报道；融资称 9 月完成）</span></div>
+      </div>
+    </article>
+    <article class="news">
+      <div class="idx">07</div>
+      <div>
+        <span class="cat cat-产品发布">产品发布</span>
+        <span style="font-size:11px;color:var(--ink-3);margin-left:8px">12-14 05:35（报道）</span>
+        <h3>星动纪元展示全直驱五指灵巧手 XHAND1，通过设备遥操作实现与人手动作一比一映射</h3>
+        <p>12 月 14 日报道，星动纪元在现场演示全直驱五指灵巧手 XHAND1，记者比画手势后灵巧手同步复刻；公司称通过虚拟现实设备进行遥操作，可实现人手动作一比一映射，全直驱路线带来快速响应与精准控制，也为高质量操作数据采集和模型训练提供支持。响应时延、自由度数量、成本与量产状态未披露，性能描述为厂商现场口径。</p>
+        <div class="foot"><span class="src-links"><span class="src">来源 ·</span> <a href="https://finance.sina.cn/2026-12-14/detail-inkczvqx4766162.d.html" target="_blank" rel="noopener noreferrer">新浪财经·中华工商时报</a></span><span class="tag">产品发布</span><span class="tag">12-14 05:35（报道）</span></div>
+      </div>
+    </article>
+    <article class="news">
+      <div class="idx">08</div>
+      <div>
+        <span class="cat cat-订单量产">订单与量产</span>
+        <span style="font-size:11px;color:var(--ink-3);margin-left:8px">12-13（要闻；原始披露 12-08）</span>
+        <h3>富临精工称机器人电关节已量产并形成一定供货规模，在手订单可覆盖至 2027 年，规划明年下半年建成 200 万台套产能</h3>
+        <p>12 月 13 日行业要闻披露，富临精工表示机器人电关节已量产并形成一定供货规模，在手订单可覆盖至 2027 年，客户名单因保密协议不便披露；规划于 2027 年下半年建成 200 万台套电关节产能。电关节为电机、减速器与编码器的集成件。公开讨论按单台机器人约 25 套测算，该产能理论可对应约 8 万台整机，但这是产能测算而非已获订单。原始披露日期为 12 月 8 日，供货规模、订单金额与客户均为公司口径。</p>
+        <div class="foot"><span class="src-links"><span class="src">来源 ·</span> <a href="https://mp.weixin.qq.com/s?__biz=MzU0NzYwMzkxMA==&amp;mid=2247484027&amp;idx=1&amp;sn=0867dd43be89db5df7fb5843e56ab73f" target="_blank" rel="noopener noreferrer">机器人商业化要闻（微信公众号）</a></span><span class="tag">订单与量产</span><span class="tag">12-13（要闻；原始披露 12-08）</span></div>
+      </div>
+    </article>
+    <article class="news">
+      <div class="idx">09</div>
+      <div>
+        <span class="cat cat-产品发布">产品发布</span>
+        <span style="font-size:11px;color:var(--ink-3);margin-left:8px">12-13（要闻）</span>
+        <h3>因时科技发布 RH5MK1 系列 22 自由度全直驱灵巧手</h3>
+        <p>12 月 13 日行业要闻记载，因时科技发布 RH5MK1 系列全直驱灵巧手，自由度数量为 22。报道未给出负载、响应时间、售价、量产时间与已配套客户清单，参数来源为企业发布口径。</p>
+        <div class="foot"><span class="src-links"><span class="src">来源 ·</span> <a href="https://mp.weixin.qq.com/s?__biz=MzU0NzYwMzkxMA==&amp;mid=2247484027&amp;idx=1&amp;sn=0867dd43be89db5df7fb5843e56ab73f" target="_blank" rel="noopener noreferrer">机器人商业化要闻（微信公众号）</a></span><span class="tag">产品发布</span><span class="tag">12-13（要闻）</span></div>
+      </div>
+    </article>
+    <article class="news">
+      <div class="idx">10</div>
+      <div>
+        <span class="cat cat-订单量产">订单与量产</span>
+        <span style="font-size:11px;color:var(--ink-3);margin-left:8px">12-13（要闻）</span>
+        <h3>麦迪克智行与长春净月高新区签订战略合作协议，方向为高速轮式移动底盘</h3>
+        <p>12 月 13 日行业要闻披露，麦迪克智行与长春净月高新区签订战略合作协议，以高速轮式移动底盘为核心方向。协议性质为战略合作，未见投资金额、产能规划、落地时间表与采购台数，硬件参数亦未公开。</p>
+        <div class="foot"><span class="src-links"><span class="src">来源 ·</span> <a href="https://mp.weixin.qq.com/s?__biz=MzU0NzYwMzkxMA==&amp;mid=2247484027&amp;idx=1&amp;sn=0867dd43be89db5df7fb5843e56ab73f" target="_blank" rel="noopener noreferrer">机器人商业化要闻（微信公众号）</a></span><span class="tag">订单与量产</span><span class="tag">12-13（要闻）</span></div>
+      </div>
+    </article>
+    <article class="news">
+      <div class="idx">11</div>
+      <div>
+        <span class="cat cat-订单量产">订单与量产</span>
+        <span style="font-size:11px;color:var(--ink-3);margin-left:8px">12-13（要闻）</span>
+        <h3>达明机器人与法国泰雷兹签署策略合作协议，协作机器人已导入其在巴西与新加坡的工厂</h3>
+        <p>12 月 13 日行业要闻披露，达明机器人与法国泰雷兹集团签署策略合作协议，其协作机器人已导入泰雷兹位于巴西和新加坡的工厂。导入台数、合同金额、是否为长期供货安排及具体工序均未披露，工厂应用情况为合作双方口径。</p>
+        <div class="foot"><span class="src-links"><span class="src">来源 ·</span> <a href="https://mp.weixin.qq.com/s?__biz=MzU0NzYwMzkxMA==&amp;mid=2247484027&amp;idx=1&amp;sn=0867dd43be89db5df7fb5843e56ab73f" target="_blank" rel="noopener noreferrer">机器人商业化要闻（微信公众号）</a></span><span class="tag">订单与量产</span><span class="tag">12-13（要闻）</span></div>
+      </div>
+    </article>
+    <article class="news">
+      <div class="idx">12</div>
+      <div>
+        <span class="cat cat-技术">技术论文</span>
+        <span style="font-size:11px;color:var(--ink-3);margin-left:8px">12-12（原始发布）／12-14（复述）</span>
+        <h3>开悟世界模型 Kairos 3.2 上线首日完成五家国产算力与云平台适配，评测数字为厂商自测（跟进）</h3>
+        <p>12 月 12 日发布、12 月 14 日简报复述，大晓机器人开源的世界动作基础模型 Kairos 3.2 以 20 万小时第一视角人手操作视频、22.9 亿余条多粒度指令树预训练；厂商自测称在配 O6 灵巧手的宇树 G1 上，十项操作与全身任务少样本平均成功率由 46.4% 升至 75.0%。新增信息是上线首日已完成与沐曦股份、华为云、海光信息、壁仞科技、阿里云的适配。12 月 11 日与 12 日晚班已列其评测细节，本条只保留生态适配增量。全部成绩为厂商自测，尚无第三方复现。</p>
+        <div class="foot"><span class="src-links"><span class="src">来源 ·</span> <a href="https://mp.weixin.qq.com/s?__biz=MzU0NzYwMzkxMA==&amp;mid=2247484027&amp;idx=1&amp;sn=0867dd43be89db5df7fb5843e56ab73f" target="_blank" rel="noopener noreferrer">机器人商业化要闻（微信公众号，引上观新闻）</a></span><span class="tag">技术论文</span><span class="tag">12-12（原始发布）／12-14（复述）</span></div>
+      </div>
+    </article>
+    <article class="news">
+      <div class="idx">13</div>
+      <div>
+        <span class="cat cat-技术">技术论文</span>
+        <span style="font-size:11px;color:var(--ink-3);margin-left:8px">12-13（要闻）</span>
+        <h3>银河通用发布跨本体自适应真机强化学习算法 AstraBrain URA，强调同一套运动经验跨硬件迁移（跟进）</h3>
+        <p>12 月 13 日行业要闻披露，银河通用发布跨本体自适应真机强化学习算法 AstraBrain URA，目标是让运动经验在不同本体构型之间迁移、降低切换硬件的边际成本。12 月 9 日晚班已在其全球生态大会中记录该算法，本条按跟进处理。迁移成功率、覆盖机型与训练数据规模未披露，效果描述为企业口径。</p>
+        <div class="foot"><span class="src-links"><span class="src">来源 ·</span> <a href="https://mp.weixin.qq.com/s?__biz=MzU0NzYwMzkxMA==&amp;mid=2247484027&amp;idx=1&amp;sn=0867dd43be89db5df7fb5843e56ab73f" target="_blank" rel="noopener noreferrer">机器人商业化要闻（微信公众号）</a></span><span class="tag">技术论文</span><span class="tag">12-13（要闻）</span></div>
+      </div>
+    </article>
+    <article class="news">
+      <div class="idx">14</div>
+      <div>
+        <span class="cat cat-技术">技术论文</span>
+        <span style="font-size:11px;color:var(--ink-3);margin-left:8px">12-13（要闻）</span>
+        <h3>千寻智能开源具身基础模型 Spirit v1.8，开源渠道与基准成绩待原始仓库确认（跟进）</h3>
+        <p>12 月 13 日行业要闻将千寻智能 Spirit v1.8 列为当日开源具身基础模型之一。12 月 9 日晚班已记录其发布，本条仅作跟进。此次简报未给出参数规模、训练数据、评测分数与仓库链接，开源许可与复现条件均待确认。</p>
+        <div class="foot"><span class="src-links"><span class="src">来源 ·</span> <a href="https://mp.weixin.qq.com/s?__biz=MzU0NzYwMzkxMA==&amp;mid=2247484027&amp;idx=1&amp;sn=0867dd43be89db5df7fb5843e56ab73f" target="_blank" rel="noopener noreferrer">机器人商业化要闻（微信公众号）</a></span><span class="tag">技术论文</span><span class="tag">12-13（要闻）</span></div>
+      </div>
+    </article>
+    <article class="news">
+      <div class="idx">15</div>
+      <div>
+        <span class="cat cat-技术">技术论文</span>
+        <span style="font-size:11px;color:var(--ink-3);margin-left:8px">12-14 00:29（报道；论文发表于 11 月初）</span>
+        <h3>苹果 HALO 自主控制系统以宇树 G1 为测试载体，六个陌生环境累计 360 次、六类技能平均成功率 91%，需外挂算力</h3>
+        <p>12 月 14 日 00:29 深度报道记载，11 月初苹果研究团队发表 HALO 自主控制系统，测试载体选用宇树 G1，在六个未扫描过的陌生环境累计运行 360 次、覆盖六类技能，平均成功率 91%。为运行视觉语言模型与动作生成器，研究团队在 G1 背部外挂一台电脑，出厂自带算力模块仅承担底层控制。报道同时引述外部评价，称该机型尺寸偏小、无灵巧手、算力模块算力有限。91% 为论文测试口径，任务分解与失败样例未公开。</p>
+        <div class="foot"><span class="src-links"><span class="src">来源 ·</span> <a href="https://news.qq.com/rain/a/20261214A00ES100" target="_blank" rel="noopener noreferrer">腾讯新闻·观点新媒体</a>、<a href="https://caifuhao.eastmoney.com/news/20261214021712930015090" target="_blank" rel="noopener noreferrer">东方财富·财富号</a></span><span class="tag">技术论文</span><span class="tag">12-14 00:29（报道；论文发表于 11 月初）</span></div>
+      </div>
+    </article>
+    <article class="news">
+      <div class="idx">16</div>
+      <div>
+        <span class="cat cat-技术">技术论文</span>
+        <span style="font-size:11px;color:var(--ink-3);margin-left:8px">12-13（收官）</span>
+        <h3>ATEC2026 中国香港山地实景决赛收官，主办方称将开放全程真实场景数据集（跟进）</h3>
+        <p>海外简报显示，ATEC2026 人工智能与机器人实景极限挑战赛总决赛于 12 月 12 日至 13 日在中国香港麦理浩径附近举行并收官，约 1 公里山地路线、20 支队伍参赛。12 月 12 日晚班已列开幕与赛制，本条仅保留收官信息。最终名次、成绩与数据集开放时间截至采集时未公布。</p>
+        <div class="foot"><span class="src-links"><span class="src">来源 ·</span> <a href="https://pharma.intelligence-synthesis.com/en/ai-physical/news/2026-12-14.html" target="_blank" rel="noopener noreferrer">Physical Intelligence News（聚合）</a></span><span class="tag">技术论文</span><span class="tag">12-13（收官）</span></div>
+      </div>
+    </article>
+    <article class="news">
+      <div class="idx">17</div>
+      <div>
+        <span class="cat cat-产品发布">产品发布</span>
+        <span style="font-size:11px;color:var(--ink-3);margin-left:8px">12-12 至 12-13（公告；12-14 07:00 报道）</span>
+        <h3>LG Display 宣布 CES 2027 首发人形机器人专用&quot;Real-Face Display&quot;，8 英寸光场屏配眼球追踪，参数与首发客户未公开</h3>
+        <p>当地时间 12 月 12 日至 13 日，LG Display 公告将于 2027 年 1 月在 CES 2027 全球首发专为人形机器人设计的 Real-Face Display，称已获 CES 2027 机器人类别创新奖。产品为 8 英寸光场显示屏，可用软件调整面部表情、以内置眼球追踪维持视线交流，并在社交人脸与信息显示为高清晰度模式之间切换。公司未公布分辨率、亮度、功耗、定价与首发客户；业内分析称仍处概念验证与小批量导入阶段，装机节奏取决于终端厂商量产。</p>
+        <div class="foot"><span class="src-links"><span class="src">来源 ·</span> <a href="https://finance.sina.com.cn/wm/2026-12-14/doc-inkczzwt3087701.shtml" target="_blank" rel="noopener noreferrer">新浪财经</a>、<a href="https://kingdominsight.co.kr/" target="_blank" rel="noopener noreferrer">Kingdom Insight（韩文报道）</a></span><span class="tag">产品发布</span><span class="tag">12-12 至 12-13（公告；12-14 07:00 报道）</span></div>
+      </div>
+    </article>
+    <article class="news">
+      <div class="idx">18</div>
+      <div>
+        <span class="cat cat-订单量产">订单与量产</span>
+        <span style="font-size:11px;color:var(--ink-3);margin-left:8px">12-11（原报道）／12-14（转述）</span>
+        <h3>Anduril 引入 Path Robotics 物理 AI 焊接，已在加州工厂使用并计划扩展至马里兰州&quot;Arsenal-2&quot;船厂</h3>
+        <p>12 月 11 日海外报道、12 月 14 日行业简报转述，国防科技企业 Anduril Industries 与 Path Robotics 合作，将 AI 驱动的机器人焊接技术用于制造流程；该技术已在加州奥兰治县设施使用，计划在美国马里兰州巴尔的摩县的软件定义船厂 Arsenal-2 扩大部署，目标是把焊接等工序改为可通过软件更新的自动化流程。部署台数、节拍提升与成本节省均未披露，效果为合作方口径。</p>
+        <div class="foot"><span class="src-links"><span class="src">来源 ·</span> <a href="https://technewsreel.com/artificial-intelligence/anduril-deploys-path-robotics-physical-ai-to-automate-shipbuilding" target="_blank" rel="noopener noreferrer">TechNewsReel</a>、<a href="https://mp.weixin.qq.com/s?__biz=MzU5ODI1MjgxMA==&amp;mid=2247485325&amp;idx=2&amp;sn=ddd25b56d565a97eb524c3c903e542cc" target="_blank" rel="noopener noreferrer">硅基纵横（微信公众号）</a></span><span class="tag">订单与量产</span><span class="tag">12-11（原报道）／12-14（转述）</span></div>
+      </div>
+    </article>
+    <article class="news">
+      <div class="idx">19</div>
+      <div>
+        <span class="cat cat-政策">政策标准</span>
+        <span style="font-size:11px;color:var(--ink-3);margin-left:8px">12-11（开放）／12-14（报道）</span>
+        <h3>新加坡榜鹅数码园区开放首个机器人试验街区，称 30 多家企业将部署 50 多台机器人</h3>
+        <p>12 月 14 日全球 AI 产业每日资讯记载，新加坡榜鹅数码园区于 12 月 11 日正式开放，并将建设该国首个机器人试验街区，30 多家企业将部署 50 多台机器人。部署时间表、机型清单与运营规则未披露，数量为企业与园区计划口径。</p>
+        <div class="foot"><span class="src-links"><span class="src">来源 ·</span> <a href="https://mp.weixin.qq.com/s?__biz=MzU5ODI1MjgxMA==&amp;mid=2247485325&amp;idx=2&amp;sn=ddd25b56d565a97eb524c3c903e542cc" target="_blank" rel="noopener noreferrer">硅基纵横（微信公众号）</a></span><span class="tag">政策标准</span><span class="tag">12-11（开放）／12-14（报道）</span></div>
+      </div>
+    </article>
+    <article class="news">
+      <div class="idx">20</div>
+      <div>
+        <span class="cat cat-融资">融资</span>
+        <span style="font-size:11px;color:var(--ink-3);margin-left:8px">12-13 11:43 UTC（简报时点）</span>
+        <h3>LatentWorlds 获 3100 万美元种子轮，用于建设物理 AI 数据基础设施</h3>
+        <p>海外简报显示，12 月 13 日 LatentWorlds 宣布完成 3100 万美元种子轮融资，方向是为物理 AI 建设数据基础设施。投资方名单、估值与数据规模未在该简报中披露，金额与用途为单一聚合来源转述。</p>
+        <div class="foot"><span class="src-links"><span class="src">来源 ·</span> <a href="https://pharma.intelligence-synthesis.com/en/ai-physical/news/2026-12-14.html" target="_blank" rel="noopener noreferrer">Physical Intelligence News（引 Wowtale）</a></span><span class="tag">融资</span><span class="tag">12-13 11:43 UTC（简报时点）</span></div>
+      </div>
+    </article>
+    <article class="news">
+      <div class="idx">21</div>
+      <div>
+        <span class="cat cat-融资">融资</span>
+        <span style="font-size:11px;color:var(--ink-3);margin-left:8px">12-13 06:30 UTC（简报时点）</span>
+        <h3>Reflection Robotics 获 1200 万美元种子轮，面向精密制造机器人 AI</h3>
+        <p>海外简报显示，12 月 13 日 Reflection Robotics 完成 1200 万美元种子轮融资，用于精密制造场景的机器人 AI。投资方、产品形态与客户验证情况未披露，金额与方向为单一聚合来源转述。</p>
+        <div class="foot"><span class="src-links"><span class="src">来源 ·</span> <a href="https://pharma.intelligence-synthesis.com/en/ai-physical/news/2026-12-14.html" target="_blank" rel="noopener noreferrer">Physical Intelligence News（引 AI Funding Tracker）</a></span><span class="tag">融资</span><span class="tag">12-13 06:30 UTC（简报时点）</span></div>
+      </div>
+    </article>
+    <article class="news">
+      <div class="idx">22</div>
+      <div>
+        <span class="cat cat-订单量产">订单与量产</span>
+        <span style="font-size:11px;color:var(--ink-3);margin-left:8px">12-13 07:05 UTC（简报时点）</span>
+        <h3>AI46 与约旦签署谅解备忘录，拟共建物理 AI 数据基础设施，尚无落地部署</h3>
+        <p>12 月 13 日海外简报显示，AI46 签署谅解备忘录，计划为约旦建设物理 AI 数据基础设施。简报明确该消息为签约而非已投运部署，投资额、建设周期与数据规模均未披露。</p>
+        <div class="foot"><span class="src-links"><span class="src">来源 ·</span> <a href="https://pharma.intelligence-synthesis.com/en/ai-physical/news/2026-12-14.html" target="_blank" rel="noopener noreferrer">Physical Intelligence News（引 Unite.AI）</a></span><span class="tag">订单与量产</span><span class="tag">12-13 07:05 UTC（简报时点）</span></div>
+      </div>
+    </article>
+    <article class="news">
+      <div class="idx">23</div>
+      <div>
+        <span class="cat cat-产品发布">产品发布</span>
+        <span style="font-size:11px;color:var(--ink-3);margin-left:8px">12-14（报道；航展 12-13 闭幕）</span>
+        <h3>中国兵器工业集团在珠海航展展示装甲人形机器人，企业代表称距投入实战仍有较长距离</h3>
+        <p>12 月 14 日行业简报引路透社报道，中国兵器工业集团在珠海航展展示一款装甲人形机器人，现场演示敬礼、下蹲与爬行等动作；企业代表与受访分析人士均指出，此类机器人距离真正投入战场仍有较长距离，复杂地形、能源供给、通信稳定性、可靠性与成本均待解决。报道为展会演示，非部署信息。</p>
+        <div class="foot"><span class="src-links"><span class="src">来源 ·</span> <a href="https://mp.weixin.qq.com/s?__biz=MzU5ODI1MjgxMA==&amp;mid=2247485325&amp;idx=2&amp;sn=ddd25b56d565a97eb524c3c903e542cc" target="_blank" rel="noopener noreferrer">硅基纵横（微信公众号，引路透社）</a></span><span class="tag">产品发布</span><span class="tag">12-14（报道；航展 12-13 闭幕）</span></div>
+      </div>
+    </article>
+    <article class="news">
+      <div class="idx">24</div>
+      <div>
+        <span class="cat cat-政策">政策标准</span>
+        <span style="font-size:11px;color:var(--ink-3);margin-left:8px">12-14 08:05（解读发布；通知&quot;近日&quot;印发）</span>
+        <h3>工信部与国务院国资委联合印发实景实训专项行动通知，覆盖十省市与有关央企，落地工业制造、民生服务、特种作业三大方向</h3>
+        <p>12 月 14 日 08:05 发布的政策解读显示，工业和信息化部、国务院国资委联合印发《关于联合开展 2026 年度人形机器人与具身智能实景实训专项行动的通知》，行动主体覆盖北京、天津、上海、江苏、浙江、山东、湖北、湖南、广东、四川及有关中央企业，依托国家人工智能创新应用先导区先行先试，支持产业基础较好的地方参考报送与实施。落地场景聚焦工业制造、民生服务、特种作业三大方向，覆盖生产制造、检测分析、维修维护、仓储物流、餐饮零售、医疗康养、安全生产、应急救援、防灾减灾等领域。六项重点任务包括打造实景实训空间、组建创新应用联合体、攻关实用作业技能、推动成熟方案拓展应用、强化标准与人才等要素保障、沉淀可复制路径。对成效突出的区域与企业，在政策、标准、项目上予以倾斜支持。通知印发日期在解读中记为&quot;近日&quot;，具体文号与申报截止时间未披露。</p>
+        <div class="foot"><span class="src-links"><span class="src">来源 ·</span> <a href="https://www.sjds.net/a/584173.html" target="_blank" rel="noopener noreferrer">数智网·政策解读</a></span><span class="tag">政策标准</span><span class="tag">12-14 08:05（解读发布；通知&quot;近日&quot;印发）</span></div>
+      </div>
+    </article>
+    <article class="news">
+      <div class="idx">25</div>
+      <div>
+        <span class="cat cat-政策">政策标准</span>
+        <span style="font-size:11px;color:var(--ink-3);margin-left:8px">12-14（报道）</span>
+        <h3>首批 6 项人形机器人推荐性国家标准将于 2027 年 4 月 1 日实施，宇树主导编制 3 项、参与编制 3 项（跟进）</h3>
+        <p>12 月 14 日《中国市场监管报》报道，市场监管总局近日发布我国首批 6 项人形机器人推荐性国家标准，自 2027 年 4 月 1 日起实施，其中宇树科技主导编制 3 项、参与编制 3 项。报道还称宇树主导制定的《仿生人形智能体设计指南》国际标准已立项，为其累计主导立项的第 1 项国际标准；此前已推动全国首个人形机器人行业质量管理体系成熟度评价标准发布实施。11 月至 12 月初已有多份简报提及五项行业标准，本条保留新增的实施日期、6 项口径与宇树承担数量。标准全文与首批认证名单未公开。</p>
+        <div class="foot"><span class="src-links"><span class="src">来源 ·</span> <a href="https://k.sina.com.cn/article_7517400647_1c0126e4705909giqo.html" target="_blank" rel="noopener noreferrer">新浪新闻·中国市场监管报</a></span><span class="tag">政策标准</span><span class="tag">12-14（报道）</span></div>
+      </div>
+    </article>
+    <article class="news">
+      <div class="idx">26</div>
+      <div>
+        <span class="cat cat-融资">融资</span>
+        <span style="font-size:11px;color:var(--ink-3);margin-left:8px">12-14（披露；融资金额与轮次见待核实）</span>
+        <h3>智元旗下具身智能数据平台觅蜂科技完成数亿元种子轮与天使轮融资，红杉中国领投</h3>
+        <p>12 月 14 日多家财经媒体披露，智元机器人旗下具身智能数据平台觅蜂科技（Maniformer）完成数亿元种子轮与天使轮融资，由红杉中国领投，鼎晖 VGC、BV 百度风投、云锋基金、慕华科创等跟投，均普智能、灵初智能等产业机构参与；资金拟用于技术研发、产能扩充、全球化布局以及数据质量管理体系与数据联盟建设。同日另一英文快讯给出不同口径，称该轮由电信运营商领投、张江集团参与，红杉中国与元启创投为老股东加注；两版口径矛盾，详见待核实区。</p>
+        <div class="foot"><span class="src-links"><span class="src">来源 ·</span> <a href="http://www.lanyu-group.com.cn/news/140206.html" target="_blank" rel="noopener noreferrer">投资家网（蓝宇集团转载）</a>、<a href="https://e.15386.cn/a/462570.html" target="_blank" rel="noopener noreferrer">投资促进简讯（引投资界）</a></span><span class="tag">融资</span><span class="tag">12-14（披露；融资金额与轮次见待核实）</span></div>
+      </div>
+    </article>
+    <article class="news">
+      <div class="idx">27</div>
+      <div>
+        <span class="cat cat-融资">融资</span>
+        <span style="font-size:11px;color:var(--ink-3);margin-left:8px">12-14（简讯；融资&quot;近日&quot;完成）</span>
+        <h3>通用具身智能机器人公司无界动力完成超 2 亿元天使加轮融资，新老股东共同加注</h3>
+        <p>12 月 14 日投资促进简讯披露，通用具身智能机器人公司无界动力宣布完成超 2 亿元天使加轮融资，引入深创投、创新工场、普华资本、钧山资本、雅瑞资本等新股东，老股东红杉中国、线性资本、高瓴创投、华业天成、中金资本旗下基金、BV 百度风投持续追投。资金拟用于机器人通用大脑与硬件本体迭代，并推动工业与商业场景规模化部署。公告原始日期记为&quot;近日&quot;，估值与产品出货台数未披露。</p>
+        <div class="foot"><span class="src-links"><span class="src">来源 ·</span> <a href="https://e.15386.cn/a/462570.html" target="_blank" rel="noopener noreferrer">投资促进简讯（引投资界）</a></span><span class="tag">融资</span><span class="tag">12-14（简讯；融资&quot;近日&quot;完成）</span></div>
+      </div>
+    </article>
+    <article class="news">
+      <div class="idx">28</div>
+      <div>
+        <span class="cat cat-融资">融资</span>
+        <span style="font-size:11px;color:var(--ink-3);margin-left:8px">12-14（简讯；融资&quot;近日&quot;完成）</span>
+        <h3>机器科学完成数亿元 Pre-A 轮融资，资金投向 VLOA 大模型</h3>
+        <p>12 月 14 日投资促进简讯披露，机器科学宣布完成数亿元 Pre-A 轮融资，由普华资本领投，达晨财智、长石资本、香港慧科科创、天启资本跟投，老股东招商局创投、零一创投等持续加码；资金将用于深化其核心 VLOA 大模型技术。融资原始日期记为&quot;近日&quot;，产品形态、客户与出货数据未披露，金额为简讯口径。</p>
+        <div class="foot"><span class="src-links"><span class="src">来源 ·</span> <a href="https://e.15386.cn/a/462570.html" target="_blank" rel="noopener noreferrer">投资促进简讯（引投资界）</a></span><span class="tag">融资</span><span class="tag">12-14（简讯；融资&quot;近日&quot;完成）</span></div>
+      </div>
+    </article>
+    <article class="news">
+      <div class="idx">29</div>
+      <div>
+        <span class="cat cat-融资">融资</span>
+        <span style="font-size:11px;color:var(--ink-3);margin-left:8px">12-14（简讯；融资&quot;近日&quot;完成）</span>
+        <h3>星海图完成 10 亿元 B 轮融资、累计融资近 30 亿元并称估值百亿元，时间点与条目归属待核实</h3>
+        <p>12 月 14 日投资家网简讯称，星海图完成 10 亿元 B 轮融资，投资方包括金鼎资本、北汽产投、碧鸿投资、正心谷资本、前海方舟、毅峰资本，五位老股东凯辉基金、美团龙珠、今日资本、襄禾资本和高瓴创投超额或满额追加；截至本轮累计融资额近 30 亿元、估值百亿元。同一简讯在相邻段落将 part of 数据归于览锐光电的数亿元 C 轮，条目归属与具体完成时间均需原始公告确认。</p>
+        <div class="foot"><span class="src-links"><span class="src">来源 ·</span> <a href="http://www.lanyu-group.com.cn/news/140206.html" target="_blank" rel="noopener noreferrer">投资家网（蓝宇集团转载）</a></span><span class="tag">融资</span><span class="tag">12-14（简讯；融资&quot;近日&quot;完成）</span></div>
+      </div>
+    </article>
+    <article class="news">
+      <div class="idx">30</div>
+      <div>
+        <span class="cat cat-融资">融资</span>
+        <span style="font-size:11px;color:var(--ink-3);margin-left:8px">12-14（简讯；融资&quot;近日&quot;完成）</span>
+        <h3>灵心巧手完成近 15 亿元 B 轮融资，仅见聚合简讯单一来源</h3>
+        <p>12 月 14 日投资促进简讯称，灵心巧手完成近 15 亿元 B 轮融资，资金拟用于核心产品技术研发、产能提升与全栈基座能力打造。投资方、估值、完成日期与产品出货数据均未列出，目前仅见该聚合简讯一处来源，已同步列入待核实区。</p>
+        <div class="foot"><span class="src-links"><span class="src">来源 ·</span> <a href="https://e.15386.cn/a/462570.html" target="_blank" rel="noopener noreferrer">投资促进简讯（引投资界）</a></span><span class="tag">融资</span><span class="tag">12-14（简讯；融资&quot;近日&quot;完成）</span></div>
+      </div>
+    </article>
+    <article class="news">
+      <div class="idx">31</div>
+      <div>
+        <span class="cat cat-融资">融资</span>
+        <span style="font-size:11px;color:var(--ink-3);margin-left:8px">12-13（复核报道；融资&quot;近日&quot;完成）</span>
+        <h3>鹿明机器人数据亿元 A 加轮新增投资方名单，累计融资突破十亿元（跟进）</h3>
+        <p>12 月 13 日行业报道复核鹿明机器人近日完成的数亿元 A 加轮融资，新增投资方包括中泰资本、锡洲国际、柯力传感、盛堃投资、雄安未来产业基金等，资金用于技能生产系统研发、本体量产、新产品开发与高价值产业场景拓展；公司称合作客户含三菱电机智造、中远海运，并与京东约定未来三年全系列产品累计销售额突破 10 亿元的目标。11 日与 12 日晚班已列该轮，本条仅补入投资方与销售目标。融资与客户数据为企业及行业媒体口径。</p>
+        <div class="foot"><span class="src-links"><span class="src">来源 ·</span> <a href="https://gu.qq.com/resources/shy/news/detail-v2/index.html?t=1#/index?_tentrees_trans=0&amp;id=SN2026121315440194fc557e" target="_blank" rel="noopener noreferrer">腾讯证券·盖世具身智能</a></span><span class="tag">融资</span><span class="tag">12-13（复核报道；融资&quot;近日&quot;完成）</span></div>
+      </div>
+    </article>
+    <article class="news">
+      <div class="idx">32</div>
+      <div>
+        <span class="cat cat-财经">宏观数据</span>
+        <span style="font-size:11px;color:var(--ink-3);margin-left:8px">12-14 07:00（报道）</span>
+        <h3>Counterpoint 三季度全球人形机器人出货破 1.6 万台，前五名由中国厂商包揽、合计份额 85%</h3>
+        <p>12 月 14 日 07:00 报道引 Counterpoint Research 三季度全球人形机器人追踪报告：当季全球出货突破 1.6 万台，前三季度累计突破 3.8 万台；前五厂商合计份额 85% 且均为中国企业，依次为智元 28.8%、宇树 26.1%、优必选 19.8%、加速进化 5.3% 与银河通用。报告称商业服务场景贡献当季大部分新增销量，预计 2027 年上半年物流、消费电子与汽车供应链部署将更明显放量，均为机构预测。另一机构口径给出当季 1.65 万台、宇树约 4400 台份额 26.7% 且排名第三，与本报告矛盾，详见待核实区。</p>
+        <div class="foot"><span class="src-links"><span class="src">来源 ·</span> <a href="https://finance.sina.com.cn/wm/2026-12-14/doc-inkczzwm1720578.shtml" target="_blank" rel="noopener noreferrer">新浪财经</a>、<a href="https://www.163.com/dy/article/LE3F719L05568W0A.html" target="_blank" rel="noopener noreferrer">网易财经</a></span><span class="tag">宏观数据</span><span class="tag">12-14 07:00（报道）</span></div>
+      </div>
+    </article>
+    <article class="news">
+      <div class="idx">33</div>
+      <div>
+        <span class="cat cat-融资">融资</span>
+        <span style="font-size:11px;color:var(--ink-3);margin-left:8px">12-14（报道）</span>
+        <h3>DeepSeek 母公司以约 1.41 亿元参与宇树科技 IPO 战略配售并签联合研发备忘录，锁定期 36 个月</h3>
+        <p>12 月 14 日深度报道与券商周报记载，深度求索以战略投资者身份参与宇树科技 IPO 配售，认购金额约 1.41 亿元、锁定期 36 个月；双方签署战略合作备忘录，覆盖通用人工智能研发、高性能通用机器人与 AI 大模型三个方向，并约定 DeepSeek 开展具身智能业务时同等条件优先采购宇树机器人、宇树推进具身大模型时同等条件优先调用 DeepSeek 模型与算力。券商周报另称 DeepSeek 三个月内第三次落子具身智能、入股温宇瓦力。配售金额与条款为媒体引述招股书与备忘录口径。</p>
+        <div class="foot"><span class="src-links"><span class="src">来源 ·</span> <a href="https://news.qq.com/rain/a/20261214A00ES100" target="_blank" rel="noopener noreferrer">腾讯新闻·观点新媒体</a>、<a href="https://m.10jqka.com.cn/20261214/c682825607.shtml" target="_blank" rel="noopener noreferrer">同花顺财经·开源证券周报</a></span><span class="tag">融资</span><span class="tag">12-14（报道）</span></div>
+      </div>
+    </article>
+    <article class="news">
+      <div class="idx">34</div>
+      <div>
+        <span class="cat cat-订单量产">订单与量产</span>
+        <span style="font-size:11px;color:var(--ink-3);margin-left:8px">12-14 07:00（报道）</span>
+        <h3>优必选管理层将 2026 年全年出货量指引上调至 5000 台，属公司指引口径</h3>
+        <p>12 月 14 日报道引 Counterpoint 报告称，优必选三季度份额升至 19.8%，其仿生 U1 系列在接待、导览与展览展示场景放量，与面向汽车和 3C 制造的 Walker S 系列形成互补；管理层已将 2026 年全年出货量指引上调至 5000 台。5000 台为管理层计划口径，截至采集时未见完成进度或分季度拆分。</p>
+        <div class="foot"><span class="src-links"><span class="src">来源 ·</span> <a href="https://finance.sina.com.cn/wm/2026-12-14/doc-inkczzwm1720578.shtml" target="_blank" rel="noopener noreferrer">新浪财经</a></span><span class="tag">订单与量产</span><span class="tag">12-14 07:00（报道）</span></div>
+      </div>
+    </article>
+    <article class="news">
+      <div class="idx">35</div>
+      <div>
+        <span class="cat cat-财经">宏观数据</span>
+        <span style="font-size:11px;color:var(--ink-3);margin-left:8px">12-14（报道）</span>
+        <h3>今年前三季度国内 AI 与机器人领域投资项目超 2000 个、金额超 4000 亿元，同比增长 212%</h3>
+        <p>12 月 14 日中国青年报报道，在第二十六届中国股权投资年度大会上披露，今年前三季度信息技术、半导体及电子设备、生物技术与医疗健康领域投资金额居前，分别为 3285.26 亿元、2115.62 亿元、920.11 亿元；AI 与机器人领域投资项目超过 2000 个、投资金额超过 4000 亿元，同比增长 212%。融资额前 5 名项目合计吸纳超 1300 亿元、占全市场 14.4%。数据为大会与行业统计口径，与本项目此前记录的月度融资额统计口径不同，不宜直接比较。</p>
+        <div class="foot"><span class="src-links"><span class="src">来源 ·</span> <a href="https://news.youth.cn/jsxw/202612/t20261214_17013610.htm" target="_blank" rel="noopener noreferrer">中国青年报·中青在线</a></span><span class="tag">宏观数据</span><span class="tag">12-14（报道）</span></div>
+      </div>
+    </article>
+  </section>
+
+  <section class="panel" id="panel-qa">
+    <div class="qa-wrap"><h2>热点问答</h2><div class="qa-tip">以下问答根据当日收录的内容整理。</div>
+    <div class="qa-item">
+      <div class="qa-q"><span class="qn">Q1</span>星动纪元半身人形机器人 M7 复刻顺丰与中国邮政真实场景，演示供包每小时约 1500 件，已在 5 个省级区域 10 余个集散中心常态化运营，这件事具体是怎么回事？</div>
+      <div class="qa-a"><span class="an">A</span><div>12 月 14 日 05:35 转载报道，星动纪元董事长石选阳介绍，身高 1.7 米且高度可调的半身人形机器人 M7 搭载自研具身智能模型，在传送带旁完成包裹识别、抓取、面单识别、翻转与供包连续作业，平均每小时约 1500 件（约 0.4 件/秒）；另一套演示可无人干预完成纸盒折叠、整理与打包。演示按顺丰和中国邮政真实客户现场场景复刻，采用其他企业制造的双臂夹爪平台搭载其自研模型，用以说明跨本体泛化能力。公司称 2026 年在物流行业实现产品市场匹配，已与中国邮政、顺丰合作，在全国 5 个省级区域、10 余个物流集散中心部署并常态化运营。节拍为现场演示口径，累计台数、单机连续运行时长与统计口径未披露。（来源：新浪财经·中华工商时报）</div></div>
+    </div>
+    <div class="qa-item">
+      <div class="qa-q"><span class="qn">Q2</span>优必选联合天翼电信终端发布营业厅人形机器人&quot;小优&quot;，计划逐步拓展至全国数万家电信营业厅，值得关注的原因是什么？</div>
+      <div class="qa-a"><span class="an">A</span><div>开源证券 12 月 13 日发布、12 月 14 日见报的电力设备行业周报记载，优必选联合天翼电信终端发布营业厅人形机器人&quot;小优&quot;，计划逐步拓展至全国数万家电信营业厅。周报将此事列为头部厂商场景落地的证据之一。首发台数、单点部署节奏、采购金额与是否为框架性安排均未披露，&quot;数万家&quot;为计划口径。（来源：同花顺财经·开源证券周报、东方财富·研报数据中心）</div></div>
+    </div>
+    <div class="qa-item">
+      <div class="qa-q"><span class="qn">Q3</span>今天具身智能领域，成都&quot;鸿鹄贰号&quot;全尺寸双足人形机器人新增 74 自由度与 0.005 牛电子皮肤参数，重载能力为展会与厂商口径（跟进）释放了什么信号？</div>
+      <div class="qa-a"><span class="an">A</span><div>12 月 13 日行业要闻与 12 月 14 日四川日报报道再次披露成都人形机器人创新中心&quot;鸿鹄贰号&quot;：身高 2.05 米、自重超过 100 公斤、74 个自由度，配合自研多层级全向旋转重载运控模型，称可 360 度关节、肢体与躯干全向回转；负载大于 50 公斤，灵巧手搭载自研电子皮肤，感知精度标称 0.005 牛。12 月 7 日晚班已列其正式发布与 2.05 米、负载超 50 公斤信息，本条仅补入自由度、电子皮肤与全向回转细节。上述参数为主办方与研发方口径，未见第三方测试报告，量产台数与售价未披露。（来源：四川日报、机器人商业化要闻（微信公众号））</div></div>
+    </div></div>
+  </section>
+
+  <section class="panel" id="panel-verify">
+    <div class="extra-box"><h4>待核实区（单一来源 / 口径未明）</h4><ol><li>星动纪元 M7 每小时约 1500 件为现场演示口径，未见连续运行时长、统计窗口与第三方计时。</li><li>星动纪元已部署&quot;5 个省级区域、10 余个物流集散中心&quot;，台数、单中心规模与是否含试点未披露。</li><li>优必选&quot;小优&quot;&quot;数万家电信营业厅&quot;为计划口径，首发台数、采购合同与是否为框架安排未披露。</li><li>鸿鹄贰号 2.05 米、74 自由度、负载大于 50 公斤、0.005 牛感知精度均为主办方与研发方口径，暂无第三方测试。</li><li>富临精工&quot;在手订单覆盖至 2027 年&quot;和&quot;2027 年下半年 200 万台套产能&quot;均为公司口径，按每台约 25 套换算的 8 万台整机仅为产能测算，不是订单。</li><li>因时科技 RH5MK1 系列灵巧手仅见一处聚合简讯，负载、时延、量产时间与客户均未披露。</li><li>麦迪克智行与长春净月高新区协议为战略合作，金额、产能与时间表缺失。</li><li>达明机器人与泰雷兹合作的导入台数、合同金额与是否为长期供货安排未披露。</li><li>启元机器人累计第 10000 台下线日为 11 月 8 日，销量拆分、退货率与产能利用率未披露。</li><li>费莫一近美元首轮融资为创始人自述，轮次命名、投资方与原始公告均未见。</li><li>苹果 HALO 在宇树 G1 上六类技能平均成功率 91% 为论文测试口径，任务分解与失败样例未公开。</li><li>ATEC2026 最终名次、成绩与数据集开放时间未公布。</li><li>LG Display Real-Face Display 的分辨率、亮度、功耗、定价与首发客户均未公开。</li><li>LatentWorlds 3100 万美元、Reflection Robotics 1200 万美元种子轮均来自单一海外聚合简报，投资方与估值缺失。</li><li>AI46 与约旦为谅解备忘录，非已投运部署，投资额与周期未披露。</li><li>觅蜂科技融资存在两套口径：一说数亿元种子轮与天使轮、红杉中国领投；另一说由电信运营商领投、张江集团参与，红杉为老股东加注。金额与投资方需以公司公告为准。</li><li>星海图 10 亿元 B 轮与览锐光电数亿元 C 轮在同一简讯中相邻出现，条目归属混排，完成时间记为&quot;近日&quot;，需原始公告确认。</li><li>灵心巧手近 15 亿元 B 轮仅见一处聚合简讯，投资方、估值与完成日期均缺失。</li><li>鹿明机器人与京东约定三年累计销售额突破 10 亿元为目标口径，与已完成融资不可混算。</li><li>三季度出货口径矛盾：Counterpoint 为 1.6 万台、宇树 26.1% 列第二；另一机构为 1.65 万台、宇树约 4400 台、26.7% 列第三。两份报告的统计范围与出货定义需以原文核对。</li><li>&quot;约 250 台进入生产性试点或部署&quot;为第三方机构估算，未给出统计方法与截止日。</li><li>优必选 5000 台全年指引为管理层计划口径，完成进度未披露。</li><li>首批 6 项推荐性国标全文、编号与首批通过认证的企业名单未公开。</li><li>中央经济工作会议相关媒体解读称&quot;六张网&quot;&quot;十五五&quot;预计投资约 26 万亿元，属规划口径；由于对应会议内容在部分早报中重复出现，具体出处与口径未逐一回查原文，本版未列入正文。</li></ol></div>
+    <div class="extra-box"><h4>明日关注</h4><ol><li>实景实训专项行动的申报范围、联合体名单与截止时间是否由工信部或国资委正式发布，以及首批入选省市与央企。</li><li>首批 6 项人形机器人推荐性国家标准的全文与编号，以及 2027 年 4 月 1 日实施前的首批认证或试点名单。</li><li>CES 2027 展前中国整机厂商参展清单，与 LG Display Real-Face Display 的首发客户及参数是否补披露。</li><li>觅蜂科技、星海图与灵心巧手三笔融资是否出现公司原始公告，用于消解当前口径矛盾。</li></ol></div>
+  </section>
+
+  <footer>
+    <div class="row"><span>具身热点早晚报 · 内容摘编自公开媒体报道，来源可点击查看原文</span><span>2026 年 12 月 14 日</span></div>
+    <div class="row"><span>早班快讯 / 晚班全景每日自动更新 · 限定词按原文保留</span><span><a href="archive.html">历史目录</a> · 如有出入，以官方发布为准</span></div>
+  </footer>
+</div>
+<script>
+(function(){
+  var tabs=[].slice.call(document.querySelectorAll('.tab'));
+  var panels=[].slice.call(document.querySelectorAll('.panel'));
+  function show(name){
+    tabs.forEach(function(t){t.classList.toggle('active',t.getAttribute('data-panel')===name);});
+    panels.forEach(function(p){p.classList.toggle('active',p.id==='panel-'+name);});
+  }
+  tabs.forEach(function(t){t.addEventListener('click',function(){show(t.getAttribute('data-panel'));});});
+  var h=(location.hash||'').replace('#','');
+  if(h==='morning'||h==='evening'||h==='qa'||h==='verify') show(h);
+})();
+</script>
+</body>
+</html>
