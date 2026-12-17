@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>具身热点早晚报 · 2026-12-17 · 早班/晚班</title>
+<meta name="description" content="2026-12-17 人形机器人与具身智能简报，早班快讯 12 条、晚班全景 0 条，附原始新闻链接。">
+<style>
+:root{--paper:#f7f5f0;--surface:#fff;--ink:#1c1b19;--ink-2:#5c584f;--ink-3:#928d82;--line:#e8e3d9;--accent:#b23a2e;--accent-soft:#fbece9;--gold:#a8812c;--gold-soft:#f7f0dd;--blue:#2f5d8a;--blue-soft:#e9f0f7;--green:#2f6b4f;--green-soft:#e7f2ec;--purple:#6b4a8c;--purple-soft:#f0eaf7;--shadow:0 1px 2px rgba(30,25,15,.04),0 8px 24px rgba(30,25,15,.05);--serif:"Songti SC","Noto Serif CJK SC","Source Han Serif SC",STSong,SimSun,serif;--sans:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei","Segoe UI",Roboto,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:15px;line-height:1.75;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:920px;margin:0 auto;padding:0 20px}
+header.masthead{padding:34px 0 0}
+.topline{display:flex;justify-content:space-between;font-size:12px;color:var(--ink-3);letter-spacing:.08em;border-top:3px double var(--ink);padding-top:10px}
+.brand{text-align:center;padding:18px 0 14px;border-bottom:1px solid var(--ink)}
+.brand h1{font-family:var(--serif);font-size:50px;letter-spacing:.18em;font-weight:700;line-height:1.1}
+.brand .en{font-size:11px;letter-spacing:.42em;color:var(--accent);margin-top:8px;text-transform:uppercase}
+.brand .tagline{font-size:13px;color:var(--ink-2);margin-top:12px}
+.metaline{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;font-size:12px;color:var(--ink-3);padding:10px 0;border-bottom:1px solid var(--line)}
+.live i{width:7px;height:7px;border-radius:50%;background:#3a9e63;display:inline-block;margin-right:6px}
+.metaline .navlinks{display:flex;gap:14px;margin-left:auto}
+.metaline .navlinks a{color:var(--ink-2);border-bottom:1px solid var(--line);padding-bottom:1px}
+.metaline .navlinks a:hover{color:var(--accent);border-color:var(--accent)}
+.pagenav{padding:20px 0 4px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.datechip{font-family:var(--serif);font-size:24px;font-weight:700}
+.datechip small{font-family:var(--sans);font-size:12px;color:var(--ink-3);font-weight:400;margin-left:8px}
+.compiled-badge{display:inline-block;font-family:var(--sans);font-size:12.5px;font-weight:700;color:#fff;background:var(--accent);border-radius:20px;padding:4px 13px;margin-left:12px;vertical-align:middle;letter-spacing:.03em;box-shadow:0 2px 6px rgba(178,58,46,.22);white-space:nowrap}
+.pn-right{margin-left:auto;display:flex;gap:14px;flex-wrap:wrap;font-size:12px;color:var(--ink-3)}
+.pn-right a{color:var(--blue);border-bottom:1px dashed var(--line)}
+.pn-right a:hover{border-color:var(--blue)}
+.pn-right .disabled{color:var(--ink-3);opacity:.5}
+.homebar{margin-top:12px;background:var(--gold-soft);border:1px solid #efe4c6;border-radius:5px;padding:10px 14px;font-size:12.5px;color:#7a6320;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.homebar a{color:var(--accent);font-weight:600;border-bottom:1px solid var(--accent)}
+.summary{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:4px;padding:18px 20px;margin:14px 0 24px;box-shadow:var(--shadow)}
+.summary .label{font-size:11px;letter-spacing:.2em;color:var(--accent);font-weight:600}
+.summary p{font-family:var(--serif);font-size:16px;line-height:1.85;margin-top:6px}
+.tabs{display:flex;gap:4px;border-bottom:1px solid var(--line);margin-bottom:22px}
+.tab{appearance:none;background:none;border:none;border-bottom:2px solid transparent;padding:11px 20px;font-size:15px;font-family:var(--sans);color:var(--ink-2);cursor:pointer;transition:.18s;display:flex;align-items:center;gap:8px}
+.tab:hover{color:var(--ink)}
+.tab.active{color:var(--accent);border-bottom-color:var(--accent);font-weight:600}
+.tab .num{font-size:11px;background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:0 7px;color:var(--ink-3)}
+.panel{display:none;animation:fade .3s ease}
+.panel.active{display:block}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.sec-intro{display:flex;align-items:baseline;gap:14px;margin:4px 0 16px}
+.sec-intro .big{font-family:var(--serif);font-size:26px;font-weight:700}
+.sec-intro .sub{font-size:12px;color:var(--ink-3)}
+.sec-intro .rule{flex:1;height:1px;background:var(--line)}
+.news{display:grid;grid-template-columns:40px 1fr;gap:16px;padding:18px 8px;border-bottom:1px solid var(--line)}
+.news .idx{font-family:var(--serif);font-size:29px;font-weight:700;color:var(--line);line-height:1}
+.cat{display:inline-block;font-size:11px;letter-spacing:.05em;padding:2px 9px;border-radius:3px;font-weight:600}
+.cat-财经,.cat-融资{background:var(--gold-soft);color:var(--gold)}.cat-科技,.cat-技术{background:var(--blue-soft);color:var(--blue)}.cat-民生,.cat-订单量产{background:var(--green-soft);color:var(--green)}.cat-体育,.cat-产品发布{background:var(--purple-soft);color:var(--purple)}.cat-娱乐,.cat-观点{background:var(--accent-soft);color:var(--accent)}.cat-航天,.cat-政策{background:var(--green-soft);color:var(--green)}.cat-时政{background:var(--accent-soft);color:var(--accent)}
+.src-links{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.src-links a{color:var(--blue);border-bottom:1px dashed var(--line);font-size:11.5px}
+.src-links a:hover{border-color:var(--blue)}
+.extra-box{background:var(--gold-soft);border:1px solid #efe4c6;border-radius:5px;padding:12px 16px;margin:16px 0;font-size:12.5px;color:#6d5820}
+.extra-box h4{font-family:var(--serif);font-size:15px;margin-bottom:6px;color:#5a4818}
+.extra-box ol,.extra-box ul{margin:4px 0 0 18px;line-height:1.8}
+.extra-box li{margin:2px 0}
+.news h3{font-family:var(--serif);font-size:19px;line-height:1.5;font-weight:700;margin:8px 0 6px}
+.news p{font-size:14px;color:var(--ink-2);line-height:1.8}
+.news .foot{margin-top:9px;display:flex;align-items:center;gap:9px;flex-wrap:wrap;font-size:11.5px;color:var(--ink-3)}
+.news .foot .tag{background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:1px 9px}
+.qa-wrap{background:var(--surface);border:1px solid var(--line);border-radius:8px;box-shadow:var(--shadow);padding:18px 22px}
+.qa-wrap h2{font-family:var(--serif);font-size:22px;margin-bottom:4px}
+.qa-tip{font-size:12px;color:var(--ink-3);margin-bottom:16px}
+.qa-item{padding:14px 0;border-top:1px dashed var(--line)}
+.qa-q{font-weight:600;font-size:15px;display:flex;gap:10px;align-items:flex-start}
+.qn{color:var(--accent);font-size:12px;flex:0 0 auto;margin-top:3px}
+.qa-a{display:flex;gap:10px;margin-top:8px;color:var(--ink-2);font-size:14px;line-height:1.8}
+.an{flex:0 0 auto;width:20px;height:20px;border-radius:5px;background:var(--accent);color:#fff;font-size:11px;display:flex;align-items:center;justify-content:center;margin-top:2px}
+.arch-head{padding:22px 0 8px}
+.arch-head h2{font-family:var(--serif);font-size:27px}
+.arch-head p{font-size:12px;color:var(--ink-3);margin-top:4px}
+.arch-item{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:16px 18px;margin:12px 0;box-shadow:var(--shadow)}
+.arch-item .arch-date{font-family:var(--serif);font-size:19px;font-weight:700;display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.arch-item .arch-date a:hover{color:var(--accent)}
+.arch-item .arch-date small{font-family:var(--sans);font-size:12px;color:var(--ink-3);font-weight:400}
+.badge-new{font-family:var(--sans);font-size:10px;background:var(--accent);color:#fff;border-radius:20px;padding:2px 8px;font-weight:600;letter-spacing:.05em}
+.arch-item .arch-sum{font-size:13.5px;color:var(--ink-2);line-height:1.75;margin:8px 0 10px}
+.arch-item .arch-meta{display:flex;align-items:center;gap:12px;flex-wrap:wrap;font-size:11.5px;color:var(--ink-3)}
+.arch-item .arch-links{margin-left:auto;display:flex;gap:12px}
+.arch-item .arch-links a{color:var(--blue);border-bottom:1px dashed var(--line)}
+.arch-item .arch-links a:hover{border-color:var(--blue)}
+.empty{text-align:center;color:var(--ink-3);padding:40px 0}
+footer{margin-top:50px;padding:24px 0 40px;border-top:3px double var(--ink);font-size:12px;color:var(--ink-3);line-height:1.9}
+footer .row{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+@media(max-width:640px){.brand h1{font-size:34px}.news{grid-template-columns:26px 1fr;gap:10px;padding:14px 2px}.news .idx{font-size:21px}.news h3{font-size:17px}.tab{padding:10px 12px;font-size:14px}.qa-wrap{padding:14px}.arch-item .arch-links{margin-left:0}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="masthead">
+    <div class="topline"><span>每日热点 · 早晚上新</span><span>往期回顾 · 第 028 期</span></div>
+    <div class="brand">
+      <h1><a href="index.html">热点早晚报</a></h1>
+      <div class="en">Morning &amp; Evening Brief</div>
+      <div class="tagline">人形机器人与具身智能 · 每日早班快讯与晚班全景</div>
+    </div>
+    <div class="metaline">
+      <span class="live"><i></i>每日更新</span>
+      <span>最近更新：2026-12-17 09:13</span>
+      <span>已收录 28 天</span>
+      <span class="navlinks"><a href="index.html">首页</a><a href="archive.html">目录</a></span>
+    </div>
+  </header>
+
+  <nav class="pagenav">
+    <div class="datechip">2026 年 12 月 17 日<small>星期四</small><span class="compiled-badge">整理 2026-12-17 09:13</span></div>
+    <div class="pn-right">
+      <a href="2026-12-16.html">← 更早一期 · 12月16日</a>
+      <span class="disabled">已是最新 →</span>
+      <a href="archive.html">全部期数 →</a>
+    </div>
+  </nav>
+
+  
+
+  <section class="summary">
+    <div class="label">今 日 速 览</div>
+    <p>机器人大脑融资与长程能力同日刷新上限，字节世界模型登场，物理AI升温。</p>
+    <div style="margin-top:10px;font-size:11.5px;color:var(--ink-3)">关键词 · 融资 · 12-16（美东时间） · 技术论文 · 产品发布 · 12-16 · 人事观点</div>
+  </section>
+
+  <div class="tabs" role="tablist">
+    <button class="tab active" data-panel="morning" role="tab">早班快讯<span class="num">12</span></button>
+    <button class="tab" data-panel="evening" role="tab">晚班全景<span class="num">0</span></button>
+    <button class="tab" data-panel="qa" role="tab">热点问答<span class="num">3</span></button>
+    <button class="tab" data-panel="verify" role="tab">核实与跟踪<span class="num">15</span></button>
+  </div>
+
+  <section class="panel active" id="panel-morning">
+    <div class="sec-intro"><span class="big">早班快讯</span><span class="sub">具身智能领域，隔夜与今晨的重要动态</span><span class="rule"></span></div>
+    
+    <article class="news">
+      <div class="idx">01</div>
+      <div>
+        <span class="cat cat-融资">融资</span>
+        <span style="font-size:11px;color:var(--ink-3);margin-left:8px">12-16（美东时间）</span>
+        <h3>Physical Intelligence 完成超15亿美元新一轮融资，估值达206亿美元，Avenir与Lux Capital领投</h3>
+        <p>据《财富》、CNA 援引路透 12 月 16 日消息，机器人基础模型公司 Physical Intelligence（PI）完成超 15 亿美元融资，投后估值 206 亿美元，由两家老股东 Avenir、Lux Capital 领投，累计融资额升至约 35 亿美元。此前公司已融资约 20 亿美元，早期投资方包括杰夫·贝索斯、Thrive Capital 与 CapitalG。估值较 2026 年年初约 115 亿美元近乎翻倍，为本年度机器人与物理 AI 领域最大单笔交易。融资金额与估值来自媒体援引知情人士，公司未正式公告，公司称研究导向优先于商业化，尚无规模营收。 【关注点】老股东集中加注把估值一年近乎翻倍，资本正为&quot;通用机器人大脑&quot;这一尚未兑现营收的类别定价，未来退出路径与商业化验证压力同步抬升。</p>
+        <div class="foot"><span class="src-links"><span class="src">来源 ·</span> <a href="https://channelnewsasia.com/business/physical-intelligence-launches-new-model-after-raising-15-billion-in-new-round-source-says-6721376" target="_blank" rel="noopener noreferrer">CNA／路透</a>、<a href="https://m.10jqka.com.cn/20261217/c682968305.shtml" target="_blank" rel="noopener noreferrer">机器之心（同花顺转载）</a>、<a href="https://chipdispatch.com/articles/1-5-billion-lifts-physical-intelligence-to-20-6-billion-valuation" target="_blank" rel="noopener noreferrer">Chip Dispatch（援引福布斯）</a>、<a href="https://businessbearings.com/articles/1-5-billion-round-values-physical-intelligence-at-20-6-billion" target="_blank" rel="noopener noreferrer">Business Bearings</a></span><span class="tag">融资</span><span class="tag">12-16（美东时间）</span></div>
+      </div>
+    </article>
+    <article class="news">
+      <div class="idx">02</div>
+      <div>
+        <span class="cat cat-技术">技术论文</span>
+        <span style="font-size:11px;color:var(--ink-3);margin-left:8px">12-16（美东时间）</span>
+        <h3>PI 发布新一代机器人基础模型 π1，自主完成物理任务时长达 6 分 53 秒，较 π0.7 的 39 秒提升近十倍</h3>
+        <p>12 月 16 日，Physical Intelligence 发布 π1，采用 8B 参数、以阿里 Qwen3-8B 为语言起点、视觉编码器从零训练，把机器人动作与图像、视频、语言一起做&quot;动作原生&quot;多模态预训练，并配双层推理与价值评估专家。在参照 METR 建立的&quot;物理任务时间跨度&quot;评测中，300 多条陌生指令、超 1 万轮、约 600 小时测试下，π1 完成 50% 进度的时长为 6 分 53 秒（π0.7 为 39 秒、π0.5 为 8 秒）；在陌生机器人 Dexmate Vega-1P、FANUC CRX-30iA 上分别取得 94%、96% 任务进度。模型不开源权重，仅通过 API Beta 向合作伙伴开放。全部指标为公司自建评测与自报口径，非独立第三方基准。 【关注点】竞争标尺从&quot;单项抓取成功率&quot;转向&quot;能独立扛多久的完整工作&quot;，长程任务与中途纠错成为下一阶段机器人模型的核心比拼点。</p>
+        <div class="foot"><span class="src-links"><span class="src">来源 ·</span> <a href="https://m.10jqka.com.cn/20261217/c682968305.shtml" target="_blank" rel="noopener noreferrer">机器之心（同花顺转载）</a>、<a href="https://www.163.com/dy/article/LEB91GN50511DSSR.html" target="_blank" rel="noopener noreferrer">网易（机器之心）</a>、<a href="https://finance.sina.com.cn/roll/2026-12-17/doc-inkekxiu6551843.shtml" target="_blank" rel="noopener noreferrer">新浪财经</a>、<a href="https://www.pi.website/blog/pi1" target="_blank" rel="noopener noreferrer">PI 官方博客</a></span><span class="tag">技术论文</span><span class="tag">12-16（美东时间）</span></div>
+      </div>
+    </article>
+    <article class="news">
+      <div class="idx">03</div>
+      <div>
+        <span class="cat cat-产品发布">产品发布</span>
+        <span style="font-size:11px;color:var(--ink-3);margin-left:8px">12-16</span>
+        <h3>字节跳动在火山引擎 FORCE 大会首发豆包世界模型 Seed-World 1.0 Preview，可实时生成可交互动态世界</h3>
+        <p>12 月 16 日，2026 火山引擎 FORCE 原动力大会在上海举行，字节跳动首次官方发布世界模型 Seed-World 1.0 Preview，属生成式世界模型：输入一段文字（中文最多 500 字）或一张首帧图，模型理解时空与物理关系，实时生成可键鼠走入、对话或拖拽干预的动态世界，还原重力、流体、折射与碰撞，并按交互输出约 1 分钟 MP4 与 JSONL 事件记录。同场发布 Seed3D 3.0，支持 2 至 6 张多视图、最高 8K 纹理与物理一致 PBR 材质，官方明确面向工业、游戏、3D 打印、自动驾驶与机器人仿真，API 已上线火山方舟邀测。Seed-World 目前仍为预览版、处于邀测阶段。 【关注点】世界模型被视为具身智能的&quot;数据模拟器&quot;，字节以生成式路线切入并明确对接机器人仿真，有望压低真机数据采集与长尾工况覆盖成本。</p>
+        <div class="foot"><span class="src-links"><span class="src">来源 ·</span> <a href="https://paper.cnstock.com/html/2026-12/17/content_2303330.htm" target="_blank" rel="noopener noreferrer">上海证券报</a>、<a href="https://www.cnfin.com/yw-lb/detail/20261217/4510141_1.html" target="_blank" rel="noopener noreferrer">新华财经</a>、<a href="https://www.163.com/dy/article/LEAERCB805568W0A.html" target="_blank" rel="noopener noreferrer">网易（雷科技）</a>、<a href="https://wap.eastmoney.com/a/202612173957301896.html" target="_blank" rel="noopener noreferrer">东方财富</a></span><span class="tag">产品发布</span><span class="tag">12-16</span></div>
+      </div>
+    </article>
+    <article class="news">
+      <div class="idx">04</div>
+      <div>
+        <span class="cat cat-观点">人事观点</span>
+        <span style="font-size:11px;color:var(--ink-3);margin-left:8px">12-16</span>
+        <h3>马斯克称 Optimus 明年将在特斯拉超充站清洁 Cybercab，应用场景首次延至运营端</h3>
+        <p>12 月 16 日，特斯拉投资者 Dave Lee 在社交平台 X 称，明年 Optimus 人形机器人将在特斯拉私人超级充电站为 Cybercab 提供清洁服务，马斯克回复&quot;100&quot;予以确认。这一表态将 Optimus 的应用场景从工厂生产与展示，延伸至 Robotaxi 车队的日常运维体系。财联社援引华源证券观点称，机器人模型在真实场景的规模化部署有望推动数据积累与模型迭代形成闭环，产业或从小批量验证迈向&quot;1-10&quot;阶段。市场传闻特斯拉明年一季度 Optimus 周产目标 1 万台，未经公司确认；清洁作业的效率、可靠性与是否外包均未披露，仍属高管表态。 【关注点】把机器人接进自有车队运维闭环，是特斯拉为 Optimus 找真实工位、积累运维数据的一条内部路径，&quot;先内部打磨再对外商业化&quot;节奏清晰。</p>
+        <div class="foot"><span class="src-links"><span class="src">来源 ·</span> <a href="https://www.cls.cn/detail/xk/2564369" target="_blank" rel="noopener noreferrer">财联社</a>、<a href="https://finance.sina.com.cn/jjxw/2026-12-17/doc-inkekxit1542058.shtml" target="_blank" rel="noopener noreferrer">新浪财经（财联社）</a>、<a href="https://www.nbd.com.cn/articles/2026-12-17/4680406.html" target="_blank" rel="noopener noreferrer">每日经济新闻</a></span><span class="tag">人事观点</span><span class="tag">12-16</span></div>
+      </div>
+    </article>
+    <article class="news">
+      <div class="idx">05</div>
+      <div>
+        <span class="cat cat-技术">技术论文</span>
+        <span style="font-size:11px;color:var(--ink-3);margin-left:8px">12-16（报道 12-17）</span>
+        <h3>清华叉院联合千寻智能、MIT 等提出 E2EWAM 端到端世界动作模型训练配方，1.6B 参数登两项基准帕累托前沿</h3>
+        <p>12 月 17 日报道，清华大学交叉信息院联合千寻智能、MIT 等团队系统研究世界动作模型（WAM）从冻结表征到端到端学习的范式，提出统一训练配方 E2EWAM：把多步未来预测残差从时域映射到频域、显式调高动态分量权重，迫使潜空间保留高频物理运动信息。模型扩展至 1.6B 参数、约 6400 小时跨具身机器人与第一视角人类数据预训练，在 LIBERO-Plus 取得 84.46%、RoboTwin 2.0（Clean→Randomized）取得 56.78%；双臂真机五项任务稳定超越 OpenWAM-α 与 π0.5，真机平均 OOD 成功率随数据规模从 8.00% 升至 37.34%。指标为论文口径。 【关注点】以更小参数量和预训练数据量站上性能帕累托前沿，为&quot;数据不够能否靠训练配方补&quot;提供了正向证据，降低换场景再训练成本。</p>
+        <div class="foot"><span class="src-links"><span class="src">来源 ·</span> <a href="https://m.10jqka.com.cn/20261217/c682968258.shtml" target="_blank" rel="noopener noreferrer">同花顺财经</a></span><span class="tag">技术论文</span><span class="tag">12-16（报道 12-17）</span></div>
+      </div>
+    </article>
+    <article class="news">
+      <div class="idx">06</div>
+      <div>
+        <span class="cat cat-技术">技术论文</span>
+        <span style="font-size:11px;color:var(--ink-3);margin-left:8px">12-16</span>
+        <h3>地平线发布 HoloAgent-1 技术报告，导航成功率 93%、HoloAgent 操作增益 54.9%</h3>
+        <p>12 月 16 日，地平线机器人团队在开源仓库提交&quot;add HoloAgent-1 README&quot;，同步上线技术报告 PDF 与项目主页。报告显示：导航用 HoloNav-0（4B）配合 GPT-6.2 Astra（max）档，在 R2R-CE Rand100 取得 93.00% 成功率、71.08% SPL、1.65 米导航误差；操作侧 HWM-0 中训版成功率从 25.50% 提升至 39.50%（相对提升 54.9%），后训版从 43.50% 升至 53.33%，权重未改动。需注意仓库现有部署说明对应旧版 HoloAgent-0，HoloBrain、HoloMotion、HoloNav-0 等四项代码标注&quot;准备中&quot;，官方未给出开源日期。指标为团队自报。 【关注点】把导航与全身操作拆成可组合的模型组件并公布可核对数字，但代码仍&quot;准备中&quot;，实际可复现性待开源后再验证。</p>
+        <div class="foot"><span class="src-links"><span class="src">来源 ·</span> <a href="https://www.onlinedown.net/article/10051117.htm" target="_blank" rel="noopener noreferrer">华军软件园</a></span><span class="tag">技术论文</span><span class="tag">12-16</span></div>
+      </div>
+    </article>
+    <article class="news">
+      <div class="idx">07</div>
+      <div>
+        <span class="cat cat-产品发布">产品发布</span>
+        <span style="font-size:11px;color:var(--ink-3);margin-left:8px">12-16（预告），计划 12-17 发布</span>
+        <h3>赛力斯物理 AI 品牌 AIROB 首款消费级四足机器人 Brio 定于 12 月 17 日发布</h3>
+        <p>12 月 16 日至 17 日多家媒体报道，赛力斯物理 AI 品牌 AIROB 将于 12 月 17 日在火山引擎 FORCE 大会&quot;AI+具身智能&quot;论坛发布首款消费级四足机器人 Brio。AIROB 运营主体为全资子公司重庆凤凰技术，覆盖工业、服务、消费三类场景；赛力斯超级工厂已划出独立机器人组装产线，人形机器人年设计产能 6000 台、核心部件国产化率 75%（公司口径），工业人形 W11 已进入整车总装外观与底盘检测。截至本简报整理时该机器人尚未正式发布，定价、续航与开售时间待确认；凤凰技术此前与火山引擎签署具身智能合作框架协议。 【关注点】车企把整车工程与供应链能力迁移到消费级四足，是&quot;先有工厂场景、再向外供货&quot;的路径，能否跑通家庭真实付费场景仍看价格与任务能力。</p>
+        <div class="foot"><span class="src-links"><span class="src">来源 ·</span> <a href="http://www.zqrb.cn/auto/qichedongtai/2026-12-17/A1797439497627.html" target="_blank" rel="noopener noreferrer">证券日报网</a>、<a href="https://www.cs.com.cn/ssgs/01/2026/12/16/detail_2026121610059627.html" target="_blank" rel="noopener noreferrer">中国证券网</a>、<a href="https://m.10jqka.com.cn/20261217/c682966216.shtml" target="_blank" rel="noopener noreferrer">同花顺财经</a></span><span class="tag">产品发布</span><span class="tag">12-16（预告），计划 12-17 发布</span></div>
+      </div>
+    </article>
+    <article class="news">
+      <div class="idx">08</div>
+      <div>
+        <span class="cat cat-政策">政策标准</span>
+        <span style="font-size:11px;color:var(--ink-3);margin-left:8px">12-16</span>
+        <h3>重庆璧山发布首批场景清单，13 项场景合作项目集中签约覆盖具身智能</h3>
+        <p>12 月 16 日，&quot;场景璧山·智创未来&quot;重庆市璧山区场景清单发布暨具身智能专场供需对接活动举行，会上发布首批《璧山区场景机会清单》《璧山区场景能力清单》，璧山区场景促进中心、场景运营公司揭牌，13 项场景合作项目集中签约，覆盖具身智能、先进制造、生物医药等领域。机会清单含 6 大板块、12 个综合场景与 35 个微场景，重点开放&quot;具身智能+制造&quot;应用示范区；能力清单汇集 60 项新产品、新技术与解决方案，银河通用、傅利叶智能等现场发布整机配套需求。签约项目能否形成复购与常态化部署仍待观察。 【关注点】地方从&quot;给政策&quot;转向&quot;给订单&quot;，把机会清单与能力清单成对发布，为供需双方各发一张地图，是场景开放落到项目层面的具体动作。</p>
+        <div class="foot"><span class="src-links"><span class="src">来源 ·</span> <a href="https://www.chinanews.com/cj/2026/12-16/10749964.shtml" target="_blank" rel="noopener noreferrer">中国新闻网</a></span><span class="tag">政策标准</span><span class="tag">12-16</span></div>
+      </div>
+    </article>
+    <article class="news">
+      <div class="idx">09</div>
+      <div>
+        <span class="cat cat-政策">政策标准</span>
+        <span style="font-size:11px;color:var(--ink-3);margin-left:8px">12-16</span>
+        <h3>北京科技大学成立具身智能研究院，宇树、启元新创等 45 家企业参会</h3>
+        <p>12 月 16 日消息，北京科技大学召开具身智能研究院成立大会，来自启元新创、宇树科技、北京人形机器人创新中心等 45 家企业代表参会。校长吕昭平称成立研究院是服务国家战略与产业需求的主动布局；中国科学院院士乔红指出具身智能核心要义在于&quot;机理与数据融合&quot;，希望研究院成为原创理论策源地与真实场景验证试验田。大会同期举行合作伙伴集中签约，研究院将构建&quot;龙头企业牵引、专精特新协同、校友企业参与&quot;的产业协同矩阵。 【关注点】高校研究院密集落地补&quot;机理+数据&quot;交叉人才与原创理论短板，能否把企业真实设备与场景嵌进研发闭环，决定其是科研平台还是又一块挂牌。</p>
+        <div class="foot"><span class="src-links"><span class="src">来源 ·</span> <a href="https://news.qq.com/rain/a/20261216A0EKPA0004" target="_blank" rel="noopener noreferrer">中新网（腾讯新闻转载）</a></span><span class="tag">政策标准</span><span class="tag">12-16</span></div>
+      </div>
+    </article>
+    <article class="news">
+      <div class="idx">10</div>
+      <div>
+        <span class="cat cat-产品发布">产品发布</span>
+        <span style="font-size:11px;color:var(--ink-3);margin-left:8px">12-16</span>
+        <h3>港股翼菲科技发布&quot;鸿钧&quot;人形机器人，新设两家全资子公司，今年预计约 1000 万元确收</h3>
+        <p>12 月 16 日消息，港股翼菲科技（06871.HK）控股子公司赛博创想已发布&quot;鸿钧&quot;人形机器人，系列产品在十多个客户场景开展 POC 验证，总经理李祥明称今年预计完成约 1000 万元确收。企查查显示，苏州翼菲物流机器人有限公司、苏州翼菲半导体设备有限公司近日成立，注册资本均为 1000 万元，经营范围含工业机器人制造与销售、智能机器人研发，由翼菲科技全资持股。约千万元确收与十余个 POC 说明仍处早期验证，规模化复购尚未跑出。 【关注点】在物流与半导体两个明确工况旁分别落子子公司，是把机器人业务按场景拆开做交付的信号，但规模仍小、处 POC 阶段。</p>
+        <div class="foot"><span class="src-links"><span class="src">来源 ·</span> <a href="https://news.qq.com/rain/a/20261216A09ST70" target="_blank" rel="noopener noreferrer">腾讯新闻</a></span><span class="tag">产品发布</span><span class="tag">12-16</span></div>
+      </div>
+    </article>
+    <article class="news">
+      <div class="idx">11</div>
+      <div>
+        <span class="cat cat-订单量产">订单与量产</span>
+        <span style="font-size:11px;color:var(--ink-3);margin-left:8px">12-16</span>
+        <h3>丝路视觉与湖北人形机器人创新中心签署共建训练能力协议，以光谷为首个试点</h3>
+        <p>12 月 16 日，丝路视觉与湖北人形机器人创新中心在武汉签署《机器人训练能力建设合作协议》，以光谷科技成果转化中心为首个试点，共筑机器人训练场景。湖北人形机器人创新中心由湖北省科技投资集团牵头建设运营，建有动作训练场、数据采集场、应用实践场；双方将围绕训练场景数字化与仿真、示教与动作数据采集、训练过程可视化与验证等五大方向协同，丝路视觉提供三维场景建模、场景变体制作与动作数据采集支持。合作金额与训练数据产出规模未披露。 【关注点】把数字视觉与数字孪生能力迁移到机器人训练场景，是&quot;用虚拟环境换真实数据成本&quot;的一条路径，关键看场景变体覆盖长尾工况与数据跨本体复用能力。</p>
+        <div class="foot"><span class="src-links"><span class="src">来源 ·</span> <a href="https://finance.sina.com.cn/stock/s/2026-12-16/doc-inkeirqq1228158.shtml" target="_blank" rel="noopener noreferrer">新浪财经</a></span><span class="tag">订单与量产</span><span class="tag">12-16</span></div>
+      </div>
+    </article>
+    <article class="news">
+      <div class="idx">12</div>
+      <div>
+        <span class="cat cat-技术">技术论文</span>
+        <span style="font-size:11px;color:var(--ink-3);margin-left:8px">12-16</span>
+        <h3>天数智芯完成 π0.5 两阶段训练验证，跨平台协同后训练单回合成功率由 71.4% 升至 89.6%</h3>
+        <p>12 月 16 日，《中国经营报》报道，天数智芯（09903.HK）宣布完成对具身智能大规模强化学习框架 RLinf 的适配，其 AI4Sci 团队完成 VLA 模型 π0.5 两阶段训练验证：在单台多卡服务器连续完成 20000 步监督微调，并以微调模型为起点，在两种硬件平台组成的跨机环境完成 600 步强化学习后训练。相同数据、参数与随机种子下，两种 GPU 平台 2 万步损失曲线相关系数达 0.99964；跨平台方案训练侧单回合成功率由前 100 步均值 71.4% 提升至末 50 步均值 89.6%，国际主流 GPU 单机对照由 69.5% 升至 90.6%，全程均值分别为 84.6% 与 83.2%。数据为团队公布口径。 【关注点】国产通用 GPU 与国际主流芯片在 VLA 微调上损失曲线高度吻合、跨机协同后训练效果接近，为具身训练算力自主可控提供了可量化的验证样本。</p>
+        <div class="foot"><span class="src-links"><span class="src">来源 ·</span> <a href="https://finance.sina.cn/2026-12-17/detail-inkekszw6639221.d.html" target="_blank" rel="noopener noreferrer">新浪财经（中国经营报）</a></span><span class="tag">技术论文</span><span class="tag">12-16</span></div>
+      </div>
+    </article>
+  </section>
+
+  <section class="panel" id="panel-evening">
+    <div class="sec-intro"><span class="big">晚班全景</span><span class="sub">当日全天新增披露与趋势观察</span><span class="rule"></span></div>
+    <div class="empty">这一栏暂无内容（该时段简报尚未生成）</div>
+  </section>
+
+  <section class="panel" id="panel-qa">
+    <div class="qa-wrap"><h2>热点问答</h2><div class="qa-tip">以下问答根据当日收录的内容整理。</div>
+    <div class="qa-item">
+      <div class="qa-q"><span class="qn">Q1</span>Physical Intelligence 完成超15亿美元新一轮融资，估值达206亿美元，Avenir与Lux Capital领投，这件事具体是怎么回事？</div>
+      <div class="qa-a"><span class="an">A</span><div>据《财富》、CNA 援引路透 12 月 16 日消息，机器人基础模型公司 Physical Intelligence（PI）完成超 15 亿美元融资，投后估值 206 亿美元，由两家老股东 Avenir、Lux Capital 领投，累计融资额升至约 35 亿美元。此前公司已融资约 20 亿美元，早期投资方包括杰夫·贝索斯、Thrive Capital 与 CapitalG。估值较 2026 年年初约 115 亿美元近乎翻倍，为本年度机器人与物理 AI 领域最大单笔交易。融资金额与估值来自媒体援引知情人士，公司未正式公告，公司称研究导向优先于商业化，尚无规模营收。 【关注点】老股东集中加注把估值一年近乎翻倍，资本正为&quot;通用机器人大脑&quot;这一尚未兑现营收的类别定价，未来退出路径与商业化验证压力同步抬升。（来源：CNA／路透、机器之心（同花顺转载）、Chip Dispatch（援引福布斯）、Business Bearings）</div></div>
+    </div>
+    <div class="qa-item">
+      <div class="qa-q"><span class="qn">Q2</span>PI 发布新一代机器人基础模型 π1，自主完成物理任务时长达 6 分 53 秒，较 π0.7 的 39 秒提升近十倍，值得关注的原因是什么？</div>
+      <div class="qa-a"><span class="an">A</span><div>12 月 16 日，Physical Intelligence 发布 π1，采用 8B 参数、以阿里 Qwen3-8B 为语言起点、视觉编码器从零训练，把机器人动作与图像、视频、语言一起做&quot;动作原生&quot;多模态预训练，并配双层推理与价值评估专家。在参照 METR 建立的&quot;物理任务时间跨度&quot;评测中，300 多条陌生指令、超 1 万轮、约 600 小时测试下，π1 完成 50% 进度的时长为 6 分 53 秒（π0.7 为 39 秒、π0.5 为 8 秒）；在陌生机器人 Dexmate Vega-1P、FANUC CRX-30iA 上分别取得 94%、96% 任务进度。模型不开源权重，仅通过 API Beta 向合作伙伴开放。全部指标为公司自建评测与自报口径，非独立第三方基准。 【关注点】竞争标尺从&quot;单项抓取成功率&quot;转向&quot;能独立扛多久的完整工作&quot;，长程任务与中途纠错成为下一阶段机器人模型的核心比拼点。（来源：机器之心（同花顺转载）、网易（机器之心）、新浪财经、PI 官方博客）</div></div>
+    </div>
+    <div class="qa-item">
+      <div class="qa-q"><span class="qn">Q3</span>今天具身智能领域，字节跳动在火山引擎 FORCE 大会首发豆包世界模型 Seed-World 1.0 Preview，可实时生成可交互动态世界释放了什么信号？</div>
+      <div class="qa-a"><span class="an">A</span><div>12 月 16 日，2026 火山引擎 FORCE 原动力大会在上海举行，字节跳动首次官方发布世界模型 Seed-World 1.0 Preview，属生成式世界模型：输入一段文字（中文最多 500 字）或一张首帧图，模型理解时空与物理关系，实时生成可键鼠走入、对话或拖拽干预的动态世界，还原重力、流体、折射与碰撞，并按交互输出约 1 分钟 MP4 与 JSONL 事件记录。同场发布 Seed3D 3.0，支持 2 至 6 张多视图、最高 8K 纹理与物理一致 PBR 材质，官方明确面向工业、游戏、3D 打印、自动驾驶与机器人仿真，API 已上线火山方舟邀测。Seed-World 目前仍为预览版、处于邀测阶段。 【关注点】世界模型被视为具身智能的&quot;数据模拟器&quot;，字节以生成式路线切入并明确对接机器人仿真，有望压低真机数据采集与长尾工况覆盖成本。（来源：上海证券报、新华财经、网易（雷科技）、东方财富）</div></div>
+    </div></div>
+  </section>
+
+  <section class="panel" id="panel-verify">
+    <div class="extra-box"><h4>待核实区（单一来源 / 口径未明）</h4><ol><li>星曜同谐完成数亿元天使+轮融资、蚂蚁集团领投（科创板日报 16 日讯、东方财富财富号 12-17 02:49），与 12-16 简报已收录的&quot;天使轮+天使+轮合计数亿元&quot;为同一事件延续报道；本窗口新增的&quot;财联社创投通预测后续 2 年融资概率 71.7%&quot;为模型预测口径。</li><li>Physical Intelligence 超 15 亿美元融资、206 亿美元估值来自 Forbes／CNA 援引知情人士，公司未正式公告；&quot;估值较年初 115 亿美元近乎翻倍&quot;&quot;累计融资超 35 亿美元&quot;为媒体测算。</li><li>π1 的性能指标（任务时长 6 分 53 秒、每小时完成任务数、陌生机器人 94%／96% 进度等）均为 PI 自建&quot;物理任务时间跨度&quot;评测与公司自报，非独立第三方基准；每小时成功任务数机器之心报 9.8 次、网易报 30.6 次，因评测集不同口径不一。</li><li>亚马逊 FAR、UC Berkeley 与 CMU 开源 Ora（ROMA 系列 9B 双臂模型，仿真 29 任务 45.3%→72.6%、YAM 榜零微调 31%），数据来自 Dean on AI 每日简报转述团队口径，原始论文与权重链接待核验，暂为单一来源。</li><li>马斯克称 Optimus 明年清洁 Cybercab 系社交平台表态（投资者 Dave Lee 称、马斯克回复&quot;100&quot;），作业效率、可靠性与是否外包均未披露；&quot;T 链明年一季度周产 1 万台&quot;为市场传闻，未经特斯拉确认。</li><li>宇树科技拟用不超 35 亿元闲置募集资金现金管理，原始公告为 12-15（窗口外）；12-16 证券部回应&quot;只是最大授权额度&quot;、当日股价 778.15 元涨 6.17%、Q3 研发投入同比增 249.58%，属资本动态延续，非具身产品／订单事件。</li><li>高盛研报预测 2027 年全球人形机器人出货约 15 万至 20 万台、宇树 12 个月目标价 347.1 元并给予&quot;卖出&quot;评级，研报原始日 12-14（窗口外），属机构预测口径。</li><li>Tera AI 完成 A 轮（累计融资 2400 万美元、估值 9600 万美元）、日本 Hakuou Robotics 完成 6 亿日元 A 轮，均仅 EarlyTip 简报单一来源，未见公司公告原文。</li><li>赛力斯首款消费级四足机器人 Brio 定于 12 月 17 日下午发布，截至本简报整理时尚未正式发布，定价、续航与开售时间待确认。</li><li>武汉数创大厦&quot;荆楚人形机器人&quot;上月 40 多台集中交付、公司今年营收有望突破 4000 万元，12-17 腾讯新闻报道，为地方楼宇招商与公司口径，交付客户与订单金额未披露。</li><li>赛微电子子公司赛莱克斯北京 MEMS-IMU 于 12-16 收到客户批量采购订单、开始规模量产，可应用于人形机器人，但属 MEMS 器件而非机器人本体，订单客户与金额未披露。</li><li>&quot;上半年我国四足机器人占全球销量近 70%、人形机器人整机 400 余款超全球半数&quot;为央视《焦点访谈》12-16／17 引工信部数据的宏观统计，非本窗口新增产业事件。</li></ol></div>
+    <div class="extra-box"><h4>明日关注</h4><ol><li>12 月 17 日下午火山引擎 FORCE 原动力大会&quot;AI+具身智能&quot;论坛 11 场物理 AI 活动，关注赛力斯 Brio 四足机器人实际定价、续航与是否复用车规供应链，以及字节 Seed-World 是否开放面向机器人仿真的接口。</li><li>12 月 17 日 2026RCAP 亚太机器人世界杯长沙国际邀请赛在湖南大学开赛，设全自主人形足球、工业场景、家庭场景等赛项，关注自主化表现与产线落地信号。</li><li>关注 PI π1 通过 API Beta 向合作伙伴开放的进度，以及超 15 亿美元融资是否正式公告、206 亿美元估值能否获第三方或公司层面确认。</li></ol></div>
+  </section>
+
+  <footer>
+    <div class="row"><span>具身热点早晚报 · 内容摘编自公开媒体报道，来源可点击查看原文</span><span>2026 年 12 月 17 日</span></div>
+    <div class="row"><span>早班快讯 / 晚班全景每日自动更新 · 限定词按原文保留</span><span><a href="archive.html">历史目录</a> · 如有出入，以官方发布为准</span></div>
+  </footer>
+</div>
+<script>
+(function(){
+  var tabs=[].slice.call(document.querySelectorAll('.tab'));
+  var panels=[].slice.call(document.querySelectorAll('.panel'));
+  function show(name){
+    tabs.forEach(function(t){t.classList.toggle('active',t.getAttribute('data-panel')===name);});
+    panels.forEach(function(p){p.classList.toggle('active',p.id==='panel-'+name);});
+  }
+  tabs.forEach(function(t){t.addEventListener('click',function(){show(t.getAttribute('data-panel'));});});
+  var h=(location.hash||'').replace('#','');
+  if(h==='morning'||h==='evening'||h==='qa'||h==='verify') show(h);
+})();
+</script>
+</body>
+</html>
