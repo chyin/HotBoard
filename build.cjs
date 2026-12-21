@@ -223,7 +223,7 @@ function renderDayPage(d, opts) {
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="alternate icon" href="favicon.ico" sizes="any">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<meta name="theme-color" content="#b23a2e">
+<meta name="theme-color" content="#1f4e79">
 <title>具身热点早晚报 · ${esc(d.date)} · 早班/晚班</title>
 <meta name="description" content="${esc(d.date)} 人形机器人与具身智能简报，早班快讯 ${mCount} 条、晚班全景 ${eCount} 条，附原始新闻链接。">
 <style>${STYLE}</style>
@@ -323,7 +323,7 @@ function renderArchive() {
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="alternate icon" href="favicon.ico" sizes="any">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<meta name="theme-color" content="#b23a2e">
+<meta name="theme-color" content="#1f4e79">
 <title>历史目录 · 具身热点早晚报</title>
 <meta name="description" content="具身热点早晚报历史目录，按日期索引每一期的早班快讯、晚班全景与核实跟踪，每日更新。">
 <style>${STYLE}</style>
