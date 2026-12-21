@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="alternate icon" href="favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#1f4e79">
+<title>具身热点早晚报 · 2026-12-20 · 早班/晚班</title>
+<meta name="description" content="2026-12-20 人形机器人与具身智能简报，早班快讯 0 条、晚班全景 30 条，附原始新闻链接。">
+<style>
+:root{--paper:#f7f5f0;--surface:#fff;--ink:#1c1b19;--ink-2:#5c584f;--ink-3:#928d82;--line:#e8e3d9;--accent:#1668c8;--accent-soft:#e8f2fc;--gold:#a8812c;--gold-soft:#f7f0dd;--blue:#2f5d8a;--blue-soft:#e9f0f7;--green:#2f6b4f;--green-soft:#e7f2ec;--purple:#6b4a8c;--purple-soft:#f0eaf7;--shadow:0 1px 2px rgba(30,25,15,.04),0 8px 24px rgba(30,25,15,.05);--serif:"Songti SC","Noto Serif CJK SC","Source Han Serif SC",STSong,SimSun,serif;--sans:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei","Segoe UI",Roboto,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:15px;line-height:1.75;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:920px;margin:0 auto;padding:0 20px}
+header.masthead{padding:34px 0 0}
+.topline{display:flex;justify-content:space-between;font-size:12px;color:var(--ink-3);letter-spacing:.08em;border-top:3px double var(--ink);padding-top:10px}
+.brand{text-align:center;padding:18px 0 14px;border-bottom:1px solid var(--ink)}
+.brand h1{font-family:var(--serif);font-size:50px;letter-spacing:.18em;font-weight:700;line-height:1.1}
+.brand .en{font-size:11px;letter-spacing:.42em;color:var(--accent);margin-top:8px;text-transform:uppercase}
+.brand .tagline{font-size:13px;color:var(--ink-2);margin-top:12px}
+.metaline{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;font-size:12px;color:var(--ink-3);padding:10px 0;border-bottom:1px solid var(--line)}
+.live i{width:7px;height:7px;border-radius:50%;background:#3a9e63;display:inline-block;margin-right:6px}
+.metaline .navlinks{display:flex;gap:14px;margin-left:auto}
+.metaline .navlinks a{color:var(--ink-2);border-bottom:1px solid var(--line);padding-bottom:1px}
+.metaline .navlinks a:hover{color:var(--accent);border-color:var(--accent)}
+.pagenav{padding:20px 0 4px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.datechip{font-family:var(--serif);font-size:24px;font-weight:700}
+.datechip small{font-family:var(--sans);font-size:12px;color:var(--ink-3);font-weight:400;margin-left:8px}
+.compiled-badge{display:inline-block;font-family:var(--sans);font-size:12.5px;font-weight:700;color:#fff;background:var(--accent);border-radius:20px;padding:4px 13px;margin-left:12px;vertical-align:middle;letter-spacing:.03em;box-shadow:0 2px 6px rgba(22,104,200,.22);white-space:nowrap}
+.pn-right{margin-left:auto;display:flex;gap:14px;flex-wrap:wrap;font-size:12px;color:var(--ink-3)}
+.pn-right a{color:var(--blue);border-bottom:1px dashed var(--line)}
+.pn-right a:hover{border-color:var(--blue)}
+.pn-right .disabled{color:var(--ink-3);opacity:.5}
+.homebar{margin-top:12px;background:var(--gold-soft);border:1px solid #efe4c6;border-radius:5px;padding:10px 14px;font-size:12.5px;color:#7a6320;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.homebar a{color:var(--accent);font-weight:600;border-bottom:1px solid var(--accent)}
+.summary{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:4px;padding:18px 20px;margin:14px 0 24px;box-shadow:var(--shadow)}
+.summary .label{font-size:11px;letter-spacing:.2em;color:var(--accent);font-weight:600}
+.summary p{font-family:var(--serif);font-size:16px;line-height:1.85;margin-top:6px}
+.tabs{display:flex;gap:4px;border-bottom:1px solid var(--line);margin-bottom:22px}
+.tab{appearance:none;background:none;border:none;border-bottom:2px solid transparent;padding:11px 20px;font-size:15px;font-family:var(--sans);color:var(--ink-2);cursor:pointer;transition:.18s;display:flex;align-items:center;gap:8px}
+.tab:hover{color:var(--ink)}
+.tab.active{color:var(--accent);border-bottom-color:var(--accent);font-weight:600}
+.tab .num{font-size:11px;background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:0 7px;color:var(--ink-3)}
+.panel{display:none;animation:fade .3s ease}
+.panel.active{display:block}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.sec-intro{display:flex;align-items:baseline;gap:14px;margin:4px 0 16px}
+.sec-intro .big{font-family:var(--serif);font-size:26px;font-weight:700}
+.sec-intro .sub{font-size:12px;color:var(--ink-3)}
+.sec-intro .rule{flex:1;height:1px;background:var(--line)}
+.news{display:grid;grid-template-columns:40px 1fr;gap:16px;padding:18px 8px;border-bottom:1px solid var(--line)}
+.news .idx{font-family:var(--serif);font-size:29px;font-weight:700;color:var(--line);line-height:1}
+.cat{display:inline-block;font-size:11px;letter-spacing:.05em;padding:2px 9px;border-radius:3px;font-weight:600}
+.cat-财经,.cat-融资{background:var(--gold-soft);color:var(--gold)}.cat-科技,.cat-技术{background:var(--blue-soft);color:var(--blue)}.cat-民生,.cat-订单量产{background:var(--green-soft);color:var(--green)}.cat-体育,.cat-产品发布{background:var(--purple-soft);color:var(--purple)}.cat-娱乐,.cat-观点{background:var(--accent-soft);color:var(--accent)}.cat-航天,.cat-政策{background:var(--green-soft);color:var(--green)}.cat-时政{background:var(--accent-soft);color:var(--accent)}
+.src-links{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.src-links a{color:var(--blue);border-bottom:1px dashed var(--line);font-size:11.5px}
+.src-links a:hover{border-color:var(--blue)}
+.extra-box{background:var(--gold-soft);border:1px solid #efe4c6;border-radius:5px;padding:12px 16px;margin:16px 0;font-size:12.5px;color:#6d5820}
+.extra-box h4{font-family:var(--serif);font-size:15px;margin-bottom:6px;color:#5a4818}
+.extra-box ol,.extra-box ul{margin:4px 0 0 18px;line-height:1.8}
+.extra-box li{margin:2px 0}
+.news h3{font-family:var(--serif);font-size:19px;line-height:1.5;font-weight:700;margin:8px 0 6px}
+.news p{font-size:14px;color:var(--ink-2);line-height:1.8}
+.news .foot{margin-top:9px;display:flex;align-items:center;gap:9px;flex-wrap:wrap;font-size:11.5px;color:var(--ink-3)}
+.news .foot .tag{background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:1px 9px}
+.qa-wrap{background:var(--surface);border:1px solid var(--line);border-radius:8px;box-shadow:var(--shadow);padding:18px 22px}
+.qa-wrap h2{font-family:var(--serif);font-size:22px;margin-bottom:4px}
+.qa-tip{font-size:12px;color:var(--ink-3);margin-bottom:16px}
+.qa-item{padding:14px 0;border-top:1px dashed var(--line)}
+.qa-q{font-weight:600;font-size:15px;display:flex;gap:10px;align-items:flex-start}
+.qn{color:var(--accent);font-size:12px;flex:0 0 auto;margin-top:3px}
+.qa-a{display:flex;gap:10px;margin-top:8px;color:var(--ink-2);font-size:14px;line-height:1.8}
+.an{flex:0 0 auto;width:20px;height:20px;border-radius:5px;background:var(--accent);color:#fff;font-size:11px;display:flex;align-items:center;justify-content:center;margin-top:2px}
+.arch-head{padding:22px 0 8px}
+.arch-head h2{font-family:var(--serif);font-size:27px}
+.arch-head p{font-size:12px;color:var(--ink-3);margin-top:4px}
+.arch-item{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:16px 18px;margin:12px 0;box-shadow:var(--shadow)}
+.arch-item .arch-date{font-family:var(--serif);font-size:19px;font-weight:700;display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.arch-item .arch-date a:hover{color:var(--accent)}
+.arch-item .arch-date small{font-family:var(--sans);font-size:12px;color:var(--ink-3);font-weight:400}
+.badge-new{font-family:var(--sans);font-size:10px;background:var(--accent);color:#fff;border-radius:20px;padding:2px 8px;font-weight:600;letter-spacing:.05em}
+.arch-item .arch-sum{font-size:13.5px;color:var(--ink-2);line-height:1.75;margin:8px 0 10px}
+.arch-item .arch-meta{display:flex;align-items:center;gap:12px;flex-wrap:wrap;font-size:11.5px;color:var(--ink-3)}
+.arch-item .arch-links{margin-left:auto;display:flex;gap:12px}
+.arch-item .arch-links a{color:var(--blue);border-bottom:1px dashed var(--line)}
+.arch-item .arch-links a:hover{border-color:var(--blue)}
+.empty{text-align:center;color:var(--ink-3);padding:40px 0}
+footer{margin-top:50px;padding:24px 0 40px;border-top:3px double var(--ink);font-size:12px;color:var(--ink-3);line-height:1.9}
+footer .row{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+@media(max-width:640px){.brand h1{font-size:34px}.news{grid-template-columns:26px 1fr;gap:10px;padding:14px 2px}.news .idx{font-size:21px}.news h3{font-size:17px}.tab{padding:10px 12px;font-size:14px}.qa-wrap{padding:14px}.arch-item .arch-links{margin-left:0}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="masthead">
+    <div class="topline"><span>每日热点 · 早晚上新</span><span>往期回顾 · 第 031 期</span></div>
+    <div class="brand">
+      <h1><a href="index.html">热点早晚报</a></h1>
+      <div class="en">Morning &amp; Evening Brief</div>
+      <div class="tagline">人形机器人与具身智能 · 每日早班快讯与晚班全景</div>
+    </div>
+    <div class="metaline">
+      <span class="live"><i></i>每日更新</span>
+      <span>最近更新：2026-12-21 09:54</span>
+      <span>已收录 31 天</span>
+      <span class="navlinks"><a href="index.html">首页</a><a href="archive.html">目录</a></span>
+    </div>
+  </header>
+
+  <nav class="pagenav">
+    <div class="datechip">2026 年 12 月 20 日<small>星期日</small><span class="compiled-badge">整理 2026-12-21 09:53</span></div>
+    <div class="pn-right">
+      <a href="2026-12-18.html">← 更早一期 · 12月18日</a>
+      <a href="2026-12-21.html">更新一期 · 12月21日 →</a>
+      <a href="archive.html">全部期数 →</a>
+    </div>
+  </nav>
+
+  
+
+  <section class="summary">
+    <div class="label">今 日 速 览</div>
+    <p>当天主线是&quot;生态底座与标准尺子同时落地&quot;：北京人形&quot;万物生&quot;大会集中发布天轶 3.0 量产本体、30 亿元&quot;共生计划&quot;与三项模型技术，中试平台演示&quot;机器人造机器人&quot;；九部门《人形机器人产业标准体系建设指南（2026 版）》持续发酵。事实是本体、生态、标准、融资同日推进；判断是行业重心正从&quot;单点炫技&quot;转向&quot;可交付、可计量的秩序建设&quot;。</p>
+    <div style="margin-top:10px;font-size:11.5px;color:var(--ink-3)">关键词 · 产品发布 · 12-19（发布），12-21 集中见报 · 订单与量产 · 12-19（演示），12-21 见报 · 12-19（场景披露），12-21 见报 · 12-18 至 12-20（报道与核查）</div>
+  </section>
+
+  <div class="tabs" role="tablist">
+    <button class="tab active" data-panel="morning" role="tab">早班快讯<span class="num">0</span></button>
+    <button class="tab" data-panel="evening" role="tab">晚班全景<span class="num">30</span></button>
+    <button class="tab" data-panel="qa" role="tab">热点问答<span class="num">3</span></button>
+    <button class="tab" data-panel="verify" role="tab">核实与跟踪<span class="num">21</span></button>
+  </div>
+
+  <section class="panel active" id="panel-morning">
+    <div class="sec-intro"><span class="big">早班快讯</span><span class="sub">具身智能领域，隔夜与今晨的重要动态</span><span class="rule"></span></div>
+    <div class="empty">这一栏暂无内容（该时段简报尚未生成）</div>
+  </section>
+
+  <section class="panel" id="panel-evening">
+    <div class="sec-intro"><span class="big">晚班全景</span><span class="sub">当日全天新增披露与趋势观察</span><span class="rule"></span></div>
+    
+    <article class="news">
+      <div class="idx">01</div>
+      <div>
+        <span class="cat cat-产品发布">产品发布</span>
+        <span style="font-size:11px;color:var(--ink-3);margin-left:8px">12-19（发布），12-21 集中见报</span>
+        <h3>北京人形发布量产级通用轮式人形机器人天轶 3.0，单臂负载 11 公斤、平均无故障工作时间达千小时级</h3>
+        <p>12 月 19 日，在&quot;万物生&quot;2026 北京人形全球生态伙伴大会暨品牌焕新发布活动上，北京人形机器人创新中心正式发布最新款量产级通用轮式人形机器人天轶 3.0。产品面向工业制造、物流仓储、电力运检、科研实验等真实产业场景，主打高可靠性、强操作能力、低部署门槛与规模化交付能力，被定位为支撑具身智能从演示验证走向常态化产业作业的核心本体。该机单臂最高负载 11 公斤、全空间作业覆盖 2 米、平均无故障工作时间达千小时级（厂商口径），搭配开箱即用的开物工具链与自主标定方案。售价与具体交付计划未披露。</p>
+        <div class="foot"><span class="src-links"><span class="src">来源 ·</span> <a href="https://finance.sina.cn/2026-12-21/detail-inkevxux7672931.d.html" target="_blank" rel="noopener noreferrer">新浪财经（机器人全球资讯）</a>、<a href="https://www.nbd.com.cn/articles/2026-12-20/4682749.html" target="_blank" rel="noopener noreferrer">每日经济新闻·数智早参</a>、<a href="https://finance.sina.com.cn/money/bond/2026-12-21/doc-inkevxve3077278.shtml?froms=pccs" target="_blank" rel="noopener noreferrer">新华财经早报</a></span><span class="tag">产品发布</span><span class="tag">12-19（发布），12-21 集中见报</span></div>
+      </div>
+    </article>
+    <article class="news">
+      <div class="idx">02</div>
+      <div>
+        <span class="cat cat-订单量产">订单与量产</span>
+        <span style="font-size:11px;color:var(--ink-3);margin-left:8px">12-19（演示），12-21 见报</span>
+        <h3>北京人形中试验证平台演示&quot;机器人造机器人&quot;，天轶轮臂机器人完成天工 3.0 部件组装</h3>
+        <p>12 月 19 日大会现场连线中试验证平台，天轶轮臂机器人正在进行天工 3.0 人形机器人部件组装任务，涉及芯片插入、备物提手安装、精细螺丝抓取放置、背部电池安装等工序，难点在长程、复杂、精细操作对精度力控与长时间稳定运行的要求。工作人员称机器人需准确感知零件位置，并通过实时接触与受力变化调整策略模型动作输出。另据北京日报，北京人形生产线已能自主完成 7 项装配工艺。 以上为现场演示口径，稳定节拍与良率未披露。</p>
+        <div class="foot"><span class="src-links"><span class="src">来源 ·</span> <a href="https://news.cyol.com/gb/news/articles/2026-12/21/content_qbWJllcZbg.html" target="_blank" rel="noopener noreferrer">中国青年报·中青在线</a>、<a href="https://society.yunnan.cn/system/2026/12/21/034226502.shtml" target="_blank" rel="noopener noreferrer">千龙网（北京日报）</a></span><span class="tag">订单与量产</span><span class="tag">12-19（演示），12-21 见报</span></div>
+      </div>
+    </article>
+    <article class="news">
+      <div class="idx">03</div>
+      <div>
+        <span class="cat cat-订单量产">订单与量产</span>
+        <span style="font-size:11px;color:var(--ink-3);margin-left:8px">12-19（场景披露），12-21 见报</span>
+        <h3>北京人形布局能源运检、计量检测、物流分拣、商业服务、泛电子工业五大场景，红外测温仪检测单件约 6 分钟</h3>
+        <p>12 月 19 日大会现场连线江苏省计量科学研究院，北京人形机器人进行红外测温仪计量检测，动作涵盖精准抓取、仪器识别、瞄准定位、读取数据；工程师称目前机器人单件检测约 6 分钟、效率最高可达人工的 6 倍（厂商口径），并正推进全天候作业与自动充电补能。北京人形具身智能产业应用工程师许盛辉表示，现阶段先聚焦跑通垂直细分领域，已布局能源运检、计量检测、物流分拣、商业服务、泛电子工业五大&quot;3D&quot;（脏污、高危、枯燥）场景，选择从增量价值高的环节切入。规模化复制节奏待观察。</p>
+        <div class="foot"><span class="src-links"><span class="src">来源 ·</span> <a href="https://www.bjnews.com.cn/detail/1797804263189921.html" target="_blank" rel="noopener noreferrer">新京报网</a>、<a href="https://society.yunnan.cn/system/2026/12/21/034226545.shtml" target="_blank" rel="noopener noreferrer">千龙网（北京日报）</a></span><span class="tag">订单与量产</span><span class="tag">12-19（场景披露），12-21 见报</span></div>
+      </div>
+    </article>
+    <article class="news">
+      <div class="idx">04</div>
+      <div>
+        <span class="cat cat-订单量产">订单与量产</span>
+        <span style="font-size:11px;color:var(--ink-3);margin-left:8px">12-18 至 12-20（报道与核查）</span>
+        <h3>国家电网约 68 亿元具身智能集采定标消息持续发酵，但中标口径存在明显矛盾</h3>
+        <p>12 月 18 日至 19 日多家财经媒体报道称，国家电网约 68 亿元机器人集采定标并集中披露中标结果，优必选、云深处、宇树科技、智元机器人等合计中标约 8500 台设备，包括四足巡检机器狗 5000 台、双臂巡检机器人 3000 台、人形带电作业机器人 500 台。但虎嗅网 12 月 20 日核查指出，该 8500 台来自国网 2026 年 4 月内部规划（文件未公开、单源），截至 12 月 14 日国网电商平台可查的公开中标公示仅两笔——约 7000 万元配网带电作业机器人框架协议、云深处四足机器狗试点 1.28 亿元；宇树、智元、优必选等仅为&quot;规划层面核心供应商&quot;，具体份额尚待招标公告。两类口径不可混用，详见待核实区。</p>
+        <div class="foot"><span class="src-links"><span class="src">来源 ·</span> <a href="https://epaper.stcn.com/con/202612/19/content_3008538.html" target="_blank" rel="noopener noreferrer">证券时报电子报</a>、<a href="https://m.10jqka.com.cn/20261218/c683046694.shtml" target="_blank" rel="noopener noreferrer">同花顺财经</a>、<a href="https://m.huxiu.com/article/4914518.html" target="_blank" rel="noopener noreferrer">虎嗅网</a></span><span class="tag">订单与量产</span><span class="tag">12-18 至 12-20（报道与核查）</span></div>
+      </div>
+    </article>
+    <article class="news">
+      <div class="idx">05</div>
+      <div>
+        <span class="cat cat-订单量产">订单与量产</span>
+        <span style="font-size:11px;color:var(--ink-3);margin-left:8px">12-21（报道）</span>
+        <h3>湖南&quot;湖南模式&quot;瞄准场景突围，蓝思科技规划年产 2000 套定制工业机器人、视比特焊接机器人年底进船厂实测</h3>
+        <p>12 月 21 日《湖南日报》报道，湖南机器人产业立足工程机械、轨道交通等先进制造集群的场景优势差异化突围。蓝思科技布局液冷机柜与机器人产线，其泉塘园区项目建成后可年产 2000 套定制工业机器人，董事长周群飞称将构建从机型原型验证、核心模组配套到整机集成的完整链路。湖南视比特双足人形焊接机器人 W1 于 11 月发布当天即有 10 余家船厂主动接洽，年底将进入船厂实地测试。规划到 2028 年湖南智能机器人产业链营收力争突破 1000 亿元、2030 年突破 2000 亿元（规划口径）。同期 2026 智能机器人湘江产融大会上，12 家投资机构组建湖南未来产业投资联盟。</p>
+        <div class="foot"><span class="src-links"><span class="src">来源 ·</span> <a href="https://hnrb.hunantoday.cn/hnrb_epaper/images/2026-12/21/02/2026122102_pdf.pdf" target="_blank" rel="noopener noreferrer">湖南日报</a></span><span class="tag">订单与量产</span><span class="tag">12-21（报道）</span></div>
+      </div>
+    </article>
+    <article class="news">
+      <div class="idx">06</div>
+      <div>
+        <span class="cat cat-订单量产">订单与量产</span>
+        <span style="font-size:11px;color:var(--ink-3);margin-left:8px">12-21（报道，作业为上个月）</span>
+        <h3>小米人形机器人在小米汽车工厂首次挑战 8 小时稳定作业，满足工站全天生产需求</h3>
+        <p>12 月 21 日北京日报报道，在北京人形机器人创新中心生产线上，机器人已能自主完成 7 项装配工艺；在小米汽车工厂总装车间，人形机器人能给中控台侧盖板排序，上个月在该工站首次挑战 8 小时稳定作业，满足了工站全天生产需求，作业中遇到异常还能自主纠偏（报道口径）。报道未披露具体台数、节拍与接管率数据。</p>
+        <div class="foot"><span class="src-links"><span class="src">来源 ·</span> <a href="https://society.yunnan.cn/system/2026/12/21/034226502.shtml" target="_blank" rel="noopener noreferrer">千龙网（北京日报）</a></span><span class="tag">订单与量产</span><span class="tag">12-21（报道，作业为上个月）</span></div>
+      </div>
+    </article>
+    <article class="news">
+      <div class="idx">07</div>
+      <div>
+        <span class="cat cat-订单量产">订单与合作</span>
+        <span style="font-size:11px;color:var(--ink-3);margin-left:8px">12-17（公告），12-18 至 12-19 见报</span>
+        <h3>速腾聚创与深圳曦元订立产品及服务框架协议，提供具身机器人动力及感知模组</h3>
+        <p>12 月 17 日速腾聚创在港交所公告，与深圳曦元订立产品及服务框架协议，将提供具身机器人动力及感知模组、工程服务等。该协议为框架协议，具体采购数量、金额与交付周期未披露。</p>
+        <div class="foot"><span class="src-links"><span class="src">来源 ·</span> <a href="https://epaper.stcn.com/con/202612/19/content_3008538.html" target="_blank" rel="noopener noreferrer">证券时报电子报</a>、<a href="https://news.china.com/socialgd/10000169/20261218/50061599_1.html" target="_blank" rel="noopener noreferrer">中华网新闻</a></span><span class="tag">订单与合作</span><span class="tag">12-17（公告），12-18 至 12-19 见报</span></div>
+      </div>
+    </article>
+    <article class="news">
+      <div class="idx">08</div>
+      <div>
+        <span class="cat cat-技术">技术论文</span>
+        <span style="font-size:11px;color:var(--ink-3);margin-left:8px">12-21（报道）</span>
+        <h3>国产 GPU 开启具身智能训练验证，天数智芯完成 π0.5 两阶段训练 2 万步零中断</h3>
+        <p>12 月 21 日《上海证券报》报道，天数智芯近日宣布完成对具身智能大规模强化学习框架 RLinf 的适配、相关代码合入 RLinf 官方主线，并完成视觉语言动作模型 π0.5 的两阶段训练验证，单台多卡服务器连续 2 万步监督微调零中断。沐曦股份此前基于曦云 C 系列 GPU 集群完成从千卡监督微调到多场景强化学习后训练的全流程验证，其与优必选成立的合资公司曦选创智于 11 月完成 5 亿元天使轮融资、投后估值 40 亿元，首颗自研面向机器人的&quot;大小脑一体&quot;SoC 芯片计划 2027 年下半年流片、2028 年量产（公司计划）。受访人士称整体生态仍处早期验证阶段，仿真交互、工具链适配、云边协同等环节仍存待解难题。</p>
+        <div class="foot"><span class="src-links"><span class="src">来源 ·</span> <a href="https://finance.sina.com.cn/stock/hyyj/2026-12-21/doc-inkevhxk8861133.shtml.md" target="_blank" rel="noopener noreferrer">上海证券报（新浪财经）</a></span><span class="tag">技术论文</span><span class="tag">12-21（报道）</span></div>
+      </div>
+    </article>
+    <article class="news">
+      <div class="idx">09</div>
+      <div>
+        <span class="cat cat-技术">零部件</span>
+        <span style="font-size:11px;color:var(--ink-3);margin-left:8px">12-20（研报）</span>
+        <h3>券商研报梳理人形机器人供应链指标，高擎动力关节模组堵转扭矩最高提升 33%</h3>
+        <p>12 月 20 日多份券商行业周报梳理，供给端高擎动力新一代关节模组堵转扭矩最高提升 33%、力矩控制精度 ±5%（厂商口径）；坤维科技六维力传感器占 BOM 比重达 10%—19%（研报测算）。研报认为技术突破正从&quot;大脑&quot;向&quot;小脑&quot;和执行层下沉，开源框架降低整机厂开发门槛，核心零部件厂商有望受益于量产前夜的订单前置。相关指标为研报与厂商口径，非独立第三方验证。</p>
+        <div class="foot"><span class="src-links"><span class="src">来源 ·</span> <a href="https://stock.cfi.cn/p20261220000527.html" target="_blank" rel="noopener noreferrer">中财网</a>、<a href="https://vip.stock.finance.sina.com.cn/q/go.php/vReport_Show/kind/lastest/rptid/851109720191/index.phtml" target="_blank" rel="noopener noreferrer">新浪财经（机器人行业双周报）</a></span><span class="tag">零部件</span><span class="tag">12-20（研报）</span></div>
+      </div>
+    </article>
+    <article class="news">
+      <div class="idx">10</div>
+      <div>
+        <span class="cat cat-技术">零部件</span>
+        <span style="font-size:11px;color:var(--ink-3);margin-left:8px">12-21（报道）</span>
+        <h3>宁苏常锡机器人集群形成全谱系供给，2025 年人形机器人产量超 2000 台约占全国 10%</h3>
+        <p>12 月 21 日《科技日报》&quot;国家人工智能应用中试基地观察&quot;系列报道披露，南京、苏州、常州、无锡四市 2025 年工业机器人产量 15.5 万套（约占全国 20%）、服务机器人产量 1057 万套（约占全国 57%）、人形机器人产量超 2000 台（约占全国 10%）。集群内苏州钧舵、知行机器人、无锡灵掌、中科硅纪等企业在灵巧手领域形成支点，支撑特斯拉、埃斯顿、优必选、智元、宇树等国内外整机企业的核心部件供应。报道另指灵足时代机器人关节模组日均出货超千台（北京日报口径）。</p>
+        <div class="foot"><span class="src-links"><span class="src">来源 ·</span> <a href="https://www.stdaily.com/web/gdxw/2026-12/21/content_633329.html" target="_blank" rel="noopener noreferrer">科技日报</a>、<a href="https://society.yunnan.cn/system/2026/12/21/034226502.shtml" target="_blank" rel="noopener noreferrer">千龙网（北京日报）</a></span><span class="tag">零部件</span><span class="tag">12-21（报道）</span></div>
+      </div>
+    </article>
+    <article class="news">
+      <div class="idx">11</div>
+      <div>
+        <span class="cat cat-政策">政策标准</span>
+        <span style="font-size:11px;color:var(--ink-3);margin-left:8px">12-21（报道）</span>
+        <h3>河北推进京津冀人形机器人产业链协进工程，支持建设共享工厂与&quot;科创飞地&quot;</h3>
+        <p>12 月 21 日《光明日报》报道，河北将深入推进京津冀人形机器人产业链协进工程，支持建设一批共享工厂，加快提升三地核心零部件配套率；深化&quot;北京大脑、河北转化&quot;实践，支持在北京、深圳等地设立&quot;科创飞地&quot;，探索建立税收分享等创新机制；并推进&quot;机器人+&quot;产业园区共建、编制京津冀智能机器人产业链图谱、开展&quot;小团组&quot;协同招商。为规划方向，具体项目与投资规模未披露。</p>
+        <div class="foot"><span class="src-links"><span class="src">来源 ·</span> <a href="https://news.yunnan.cn/system/2026/12/21/034226404.shtml" target="_blank" rel="noopener noreferrer">光明日报（云南网）</a></span><span class="tag">政策标准</span><span class="tag">12-21（报道）</span></div>
+      </div>
+    </article>
+    <article class="news">
+      <div class="idx">12</div>
+      <div>
+        <span class="cat cat-技术">技术论文</span>
+        <span style="font-size:11px;color:var(--ink-3);margin-left:8px">12-20（发布）</span>
+        <h3>优必选发布 Thinker-RSI 人形机器人自进化框架，Walker C1 抓放成功率据称由 6% 提升至 44%</h3>
+        <p>12 月 20 日优必选推出 Thinker-RSI 框架，将递归自我改进引入人形机器人全身控制：机器人行动前预测世界变化、执行中按实测结果纠错，智能体 Astra 可借多模态记忆调取过去成功操作画面指导下一次行动。框架采用 S2 智能体层、S1 技能层、S0 控制器三层架构，核心为 Harness RSI 与 Policy RSI 双环递归机制。官方称结合世界模型 Thinker-WM，VLA+Thinker-WM 在 RoboDojo、RoboColiseum、DexJoCo 三项基准成功率提升均超 15%；叠碗倒球双闭环测试 20 次中从单独 VLA 成功 5 次提升至更新后 18 次；Walker C1 抓放成功率从 6% 提升至 44%，Cruzr S2 导航放置 20 次中 17 次成功；多模态记忆结合世界模型预演可削减约 90% 上下文 Token 消耗。以上均为官方口径，未见第三方复现。</p>
+        <div class="foot"><span class="src-links"><span class="src">来源 ·</span> <a href="https://www.163.com/dy/article/LELFVINK05568W0A.html" target="_blank" rel="noopener noreferrer">网易（机器人全球资讯）</a></span><span class="tag">技术论文</span><span class="tag">12-20（发布）</span></div>
+      </div>
+    </article>
+    <article class="news">
+      <div class="idx">13</div>
+      <div>
+        <span class="cat cat-技术">技术论文</span>
+        <span style="font-size:11px;color:var(--ink-3);margin-left:8px">12-19（发布），12-21 见报</span>
+        <h3>北京人形发布 Pelican-VL 3.0、TG-WGI、Pelican-Unify 2.0 三项技术，主张双技术路线并行</h3>
+        <p>12 月 19 日大会上，北京人形 CTO 唐剑发布三项技术，并称未来具身智能将长期呈现双技术路线并行：一是大小脑分层架构（VLM 加 VLA），适合专用技能与结构化、半结构化工业及特种场景；二是世界模型（WFM 和 WAM），适合泛化技能与非结构化商业、家庭场景。官方称 Pelican-Unify 系列模型已实现五大权威榜单登顶、TG-WGI 登顶英伟达 RoboLab 机器人基础模型全球榜单、Pelican-VL 3.0 以百 B 级参数规模跻身行业第一梯队。榜单与参数为厂商口径，测试条件未完整披露。</p>
+        <div class="foot"><span class="src-links"><span class="src">来源 ·</span> <a href="https://www.163.com/dy/article/LEKR0GUR0514R9KQ.html" target="_blank" rel="noopener noreferrer">网易（北京青年报）</a>、<a href="https://finance.sina.cn/2026-12-21/detail-inkevxux7672931.d.html" target="_blank" rel="noopener noreferrer">新浪财经（机器人全球资讯）</a></span><span class="tag">技术论文</span><span class="tag">12-19（发布），12-21 见报</span></div>
+      </div>
+    </article>
+    <article class="news">
+      <div class="idx">14</div>
+      <div>
+        <span class="cat cat-技术">技术论文</span>
+        <span style="font-size:11px;color:var(--ink-3);margin-left:8px">12-18（发布），12-20 持续发酵</span>
+        <h3>英伟达开源 SuperSONIC 人形控制框架，宇树 G1 陌生楼梯一次通过率 97.2%</h3>
+        <p>12 月 18 日英伟达 GEAR 实验室发布并宣布开源 SuperSONIC，以单一摄像头视觉策略统一移动、抓放、开关柜门与上下楼梯，并用 32 维意图 token 驱动 50Hz 全身控制器控制 29 个关节。官方真机结果（宇树 G1 + Jetson Thor）：野外楼梯 176 次成功 171 次（97.2%）、陌生房间导航 184 次完成 178 次（约 97%）、桌面抓取 94%、地面抓取 78%、开门开柜开抽屉 105 次成功 78%；GPT-6 Astra 经 API 在约 16×7 米空间 7.5 分钟完成 5 次配送。均为英伟达自测、未经独立第三方验证；截至核对时官网仍标注&quot;Code Coming soon&quot;，代码、权重与平板应用尚未放出。接入的是 GPT-6 Astra，非 GPT-6.3。</p>
+        <div class="foot"><span class="src-links"><span class="src">来源 ·</span> <a href="https://vip.stock.finance.sina.com.cn/q/go.php/vReport_Show/kind/lastest/rptid/851109720191/index.phtml" target="_blank" rel="noopener noreferrer">新浪财经（机器人行业双周报）</a>、<a href="https://thespecialtynews.com/article/nvidia-supersonic-camera-only-humanoid-policy" target="_blank" rel="noopener noreferrer">The Specialty News</a>、<a href="https://emergent.sh/news/nvidia-supersonic-one-vision-policy-unitree-g1" target="_blank" rel="noopener noreferrer">Emergent</a></span><span class="tag">技术论文</span><span class="tag">12-18（发布），12-20 持续发酵</span></div>
+      </div>
+    </article>
+    <article class="news">
+      <div class="idx">15</div>
+      <div>
+        <span class="cat cat-技术">技术论文</span>
+        <span style="font-size:11px;color:var(--ink-3);margin-left:8px">12-16（发布），12-20 至 12-21 持续解读</span>
+        <h3>Physical Intelligence 发布 π1，将长程任务跨度推至近 7 分钟，仅 API 内测开放</h3>
+        <p>12 月 16 日 Physical Intelligence 发布新一代机器人基础模型 π1，将动作作为原生模态与图像、视频、语言联合预训练，物理任务时间跨度由 π0.7 的 39 秒升至 6 分 53 秒（近 7 分钟），同场 GPT-6.2 Astra 为 32 秒；80 亿参数主干在任务规划得 77.6 分、跨本体零样本任务进度超 90%（厂商口径），演示包括按陌生菜谱做饭、线束焊接、连续 5 小时电商打包。目前仅 API Beta 开放，指标为厂商自测、无独立基准复现。同期公司被报道完成超 15 亿美元融资、估值 206 亿美元（媒体援引，公司未正式公告）。</p>
+        <div class="foot"><span class="src-links"><span class="src">来源 ·</span> <a href="https://vip.stock.finance.sina.com.cn/q/go.php/vReport_Show/kind/lastest/rptid/851109720191/index.phtml" target="_blank" rel="noopener noreferrer">新浪财经（机器人行业双周报）</a>、<a href="https://caifuhao.eastmoney.com/news/20261221082313689940490" target="_blank" rel="noopener noreferrer">东方证券财富号</a></span><span class="tag">技术论文</span><span class="tag">12-16（发布），12-20 至 12-21 持续解读</span></div>
+      </div>
+    </article>
+    <article class="news">
+      <div class="idx">16</div>
+      <div>
+        <span class="cat cat-技术">技术论文</span>
+        <span style="font-size:11px;color:var(--ink-3);margin-left:8px">12-19（发布）</span>
+        <h3>云深处科技公开 DR02 Pro 人形机器人深度图强化学习越障训练代码与部署流程</h3>
+        <p>12 月 19 日云深处科技发布&quot;具身智能第十期&quot;技术视频，介绍 DR02 Pro 人形机器人融合深度图的越障强化学习策略：公开 rl_training 仓库新增的深度图训练代码、仿真相机配置与可视化，编译仿真部署环境并在 MuJoCo 中部署策略实现上下楼梯，同时说明实物端相机配置与部署流程，可用手柄控制机器人上下楼梯，相关项目与文档已开放（厂商口径）。实物端可靠性与多次运行数据待验证。</p>
+        <div class="foot"><span class="src-links"><span class="src">来源 ·</span> <a href="https://roboairadar.com/?view=top" target="_blank" rel="noopener noreferrer">RoboAIRadar（聚合云深处 B 站发布）</a></span><span class="tag">技术论文</span><span class="tag">12-19（发布）</span></div>
+      </div>
+    </article>
+    <article class="news">
+      <div class="idx">17</div>
+      <div>
+        <span class="cat cat-技术">模型与技术</span>
+        <span style="font-size:11px;color:var(--ink-3);margin-left:8px">12-21（研报援引）</span>
+        <h3>开普勒接入 GPT-6.3 Astra，称工业装配作业时长由 16 秒压缩至 8 秒</h3>
+        <p>据开普勒公众号 12 月 21 日东方证券研报援引，公司已接入 GPT-6.3 Astra，相关具身智能能力实现提升，例如将工业装配作业所需时长由 16 秒压缩至 8 秒，作业连续性及同步性同步提升（厂商口径）。研报未披露测试样本、任务定义与第三方验证情况。</p>
+        <div class="foot"><span class="src-links"><span class="src">来源 ·</span> <a href="https://caifuhao.eastmoney.com/news/20261221082313689940490" target="_blank" rel="noopener noreferrer">东方证券财富号</a></span><span class="tag">模型与技术</span><span class="tag">12-21（研报援引）</span></div>
+      </div>
+    </article>
+    <article class="news">
+      <div class="idx">18</div>
+      <div>
+        <span class="cat cat-产品发布">产品发布</span>
+        <span style="font-size:11px;color:var(--ink-3);margin-left:8px">12-19（预告）</span>
+        <h3>Astribot 计划 CES 2027 展示 T1 与观众对打气垫球、S1 调制饮品，宣称反应时间约 0.3 秒</h3>
+        <p>12 月 19 日多家海外媒体报道，中国机器人公司 Astribot（星尘智能）计划在 2027 年 1 月 6 日至 9 日拉斯维加斯 CES 展位展示两项全自主操作：T1 人形与观众对打桌式气垫球、S1 调制饮品，宣称 T1 反应时间约 0.3 秒（厂商口径、未经独立验证）。两台机器人采用类人肌腱的缆绳驱动硬件、Lumo-2 具身基础模型与 Astribot OS 应用商店；公司称 2025 年 6 月开始量产、2026 年 6 月起发货 T1 开发者平台，持有包括金马游乐、SEER Robotics 在内的千台级订单（自报，未披露交付量）。展台实测表现将是关键检验。</p>
+        <div class="foot"><span class="src-links"><span class="src">来源 ·</span> <a href="https://www.ai-market-watch.com/news/astribot-plans-two-autonomous-robot-manipulation-demos-at-ces-2027-bnzbem" target="_blank" rel="noopener noreferrer">AI Market Watch</a>、<a href="https://www.singularity.kiwi/astribot-ces-2027-cable-driven-humanoid" target="_blank" rel="noopener noreferrer">Singularity.Kiwi</a>、<a href="https://therobotdaily.com/astribot-t1-s1-ces-2027-air-hockey" target="_blank" rel="noopener noreferrer">The Robot Daily</a></span><span class="tag">产品发布</span><span class="tag">12-19（预告）</span></div>
+      </div>
+    </article>
+    <article class="news">
+      <div class="idx">19</div>
+      <div>
+        <span class="cat cat-订单量产">订单与量产</span>
+        <span style="font-size:11px;color:var(--ink-3);margin-left:8px">12-19（报道）</span>
+        <h3>波士顿动力 Atlas 试点后将目标定为作业速度提升一倍</h3>
+        <p>12 月 19 日 The Robot Report 报道，波士顿动力在 Atlas 人形机器人完成试点部署后，将目标设定为把作业速度提升至当前的两倍。原文信息有限，未披露试点客户、具体任务与工时数据；反映人形机器人竞争从动作演示转向真实场景的节拍与效率指标。</p>
+        <div class="foot"><span class="src-links"><span class="src">来源 ·</span> <a href="https://roboairadar.com/?view=top" target="_blank" rel="noopener noreferrer">RoboAIRadar（聚合 The Robot Report）</a></span><span class="tag">订单与量产</span><span class="tag">12-19（报道）</span></div>
+      </div>
+    </article>
+    <article class="news">
+      <div class="idx">20</div>
+      <div>
+        <span class="cat cat-订单量产">订单与量产</span>
+        <span style="font-size:11px;color:var(--ink-3);margin-left:8px">12-21（研报援引）</span>
+        <h3>特斯拉据报推进 Optimus 设备采购与供应链扩容，日本日特累计订单 239 亿日元指向北美</h3>
+        <p>12 月 21 日东方证券研报援引媒体报道，日本绕线机龙头日特近期连续公告大额订单，累计 239 亿日元、交货地全部指向北美、收入确认节点在 2027 年 4 月之后；绕线机制造的线圈是无框力矩电机、空心杯电机、微型电机等机器人关节电机的核心元件。此前韩国零部件企业 PIM 确认获美国头部人形机器人厂商量产准入、供应减速器及 MIM 精密件、2027 年 1 月起分批交付。研报推断两家企业客户&quot;大概率为特斯拉&quot;（机构推断，非当事方确认），认为意味着 Optimus 规模化量产实质推进，国内供应链凭成本与爬坡优势确定性较强。</p>
+        <div class="foot"><span class="src-links"><span class="src">来源 ·</span> <a href="https://caifuhao.eastmoney.com/news/20261221082313689940490" target="_blank" rel="noopener noreferrer">东方证券财富号</a></span><span class="tag">订单与量产</span><span class="tag">12-21（研报援引）</span></div>
+      </div>
+    </article>
+    <article class="news">
+      <div class="idx">21</div>
+      <div>
+        <span class="cat cat-订单量产">订单与量产</span>
+        <span style="font-size:11px;color:var(--ink-3);margin-left:8px">12-21（报道）</span>
+        <h3>特斯拉招聘 22 个 Optimus 数据采集职位，在加州托伦斯服务中心开展数据训练</h3>
+        <p>12 月 21 日财联社报道，有车主称特斯拉正在加州托伦斯服务中心为 Optimus 进行数据训练，员工已在此工作数月；截至当地时间周四，特斯拉招聘网站列出 22 个 Optimus 数据采集相关职位。马斯克 2026 年 2 月提出&quot;Optimus 学院&quot;构想——部署至少 1 万至 2 万台 Optimus 在真实世界反复练习、开展自博弈，二季度业绩会披露弗里蒙特早期产出将投放该学院。海天瑞声称某头部机器人公司明年将采购百万甚至千万小时级数据（公司口径）。</p>
+        <div class="foot"><span class="src-links"><span class="src">来源 ·</span> <a href="https://www.cls.cn/detail/xk/2567176" target="_blank" rel="noopener noreferrer">财联社</a></span><span class="tag">订单与量产</span><span class="tag">12-21（报道）</span></div>
+      </div>
+    </article>
+    <article class="news">
+      <div class="idx">22</div>
+      <div>
+        <span class="cat cat-观点">人事观点</span>
+        <span style="font-size:11px;color:var(--ink-3);margin-left:8px">12-20（研报）</span>
+        <h3>太平洋证券梳理特斯拉&quot;物理 AI 时刻&quot;，马斯克称 Optimus 长期或贡献约八成收入</h3>
+        <p>12 月 20 日太平洋证券研报梳理，特斯拉在得州奥斯汀举行 2026 年度股东大会，Optimus 瞄准 2027 年第四季度规模化生产、弗里蒙特产线正在启动、最终目标年产 100 万台；马斯克长期设想 Optimus 可能贡献特斯拉约 80% 收入、Cybercab 约 15%、其余业务约 5%（高管预测）。研报称灵巧手、可靠性与零部件供应共同制约量产，特斯拉正设计&quot;制造机器的机器&quot;、部分齿轮加工效率较现有方式高出一个数量级以上并达微米级精度，德国自动化工程团队发挥重要作用、未来可能继续收购（公司与研报口径）。同期 Generalist 发布 GEN-1.6，称仅用此前 1.4% 计算量、1 天即超越 GEN-1.5。</p>
+        <div class="foot"><span class="src-links"><span class="src">来源 ·</span> <a href="https://data.eastmoney.com/report/zw_industry.jshtml?encodeUrl=RLhKXXI6x2ZjeDuY2f/VvWJjTvQ97SsTo5aCsUrV8aY=" target="_blank" rel="noopener noreferrer">太平洋证券研报（东方财富）</a>、<a href="https://wap.microbell.com/data/fce9857855a8333de2814e6921e75ee0.html" target="_blank" rel="noopener noreferrer">迈博汇金</a></span><span class="tag">人事观点</span><span class="tag">12-20（研报）</span></div>
+      </div>
+    </article>
+    <article class="news">
+      <div class="idx">23</div>
+      <div>
+        <span class="cat cat-融资">融资</span>
+        <span style="font-size:11px;color:var(--ink-3);margin-left:8px">12-19（报道）</span>
+        <h3>中国人形机器人公司 ROBOTERA 完成超 2 亿美元融资，投资方与量产计划未披露</h3>
+        <p>12 月 19 日 The Robot Report 报道，中国人形机器人开发商 ROBOTERA 融资规模超过 2 亿美元。报道未披露具体投资方、产品形态、量产计划与估值等细节，需以公司及投资方正式公告进一步核实；已列入待核实区。</p>
+        <div class="foot"><span class="src-links"><span class="src">来源 ·</span> <a href="https://roboairadar.com/?view=top" target="_blank" rel="noopener noreferrer">RoboAIRadar（聚合 The Robot Report）</a></span><span class="tag">融资</span><span class="tag">12-19（报道）</span></div>
+      </div>
+    </article>
+    <article class="news">
+      <div class="idx">24</div>
+      <div>
+        <span class="cat cat-融资">融资</span>
+        <span style="font-size:11px;color:var(--ink-3);margin-left:8px">12-20（披露）</span>
+        <h3>戴盟机器人完成数亿元战略轮融资，半年三笔累计约 10 亿元</h3>
+        <p>12 月 20 日触觉感知企业戴盟机器人宣布完成数亿元战略轮融资，投资方包括某全球光模块龙头、鲲鹏资本、湖南能源集团等产业资本，以及国信资本、天启资本等财务机构，老股东国中资本超额追投；资金将用于触觉基础模型研发、Physical AI Data Infra 体系建设及全球市场生态拓展。此前报道称其半年三笔融资累计约 10 亿元（研报口径）。</p>
+        <div class="foot"><span class="src-links"><span class="src">来源 ·</span> <a href="https://news.qq.com/rain/a/20261220A05VXN00" target="_blank" rel="noopener noreferrer">腾讯新闻（智通财经）</a>、<a href="https://vip.stock.finance.sina.com.cn/q/go.php/vReport_Show/kind/lastest/rptid/851109720191/index.phtml" target="_blank" rel="noopener noreferrer">新浪财经（机器人行业双周报）</a></span><span class="tag">融资</span><span class="tag">12-20（披露）</span></div>
+      </div>
+    </article>
+    <article class="news">
+      <div class="idx">25</div>
+      <div>
+        <span class="cat cat-融资">融资</span>
+        <span style="font-size:11px;color:var(--ink-3);margin-left:8px">12-19 至 12-20（报道）</span>
+        <h3>理格万物首轮投资方浮出水面，DeepSeek、红杉中国、Monolith、逐际动力在列</h3>
+        <p>12 月 19 日至 20 日多家媒体报道，由国家企业信用信息公示系统显示，俞涛创立的通用具身智能公司理格万物（Grid Robotics）完成工商变更，首轮投资方穿透后为 Monolith 砺思资本、DeepSeek、红杉中国、逐际动力，聚焦具身原生基础模型；融资金额未公开，有报道称本轮投后估值约 7000 万美元（媒体口径、未确认）。这是 DeepSeek 继宇树 IPO 战略配售 1.408 亿元、温宇瓦力天使轮之后，12 月内对具身智能的又一笔布局。多位投资人对梁文锋的投资逻辑表示&quot;看不懂&quot;（观点）。</p>
+        <div class="foot"><span class="src-links"><span class="src">来源 ·</span> <a href="https://news.qq.com/rain/a/20261219A0C60T00" target="_blank" rel="noopener noreferrer">腾讯新闻</a>、<a href="https://m.jrj.com.cn/madapter/stock/2026/12/20172159582219.shtml" target="_blank" rel="noopener noreferrer">金融界（投资界 AI 周报）</a></span><span class="tag">融资</span><span class="tag">12-19 至 12-20（报道）</span></div>
+      </div>
+    </article>
+    <article class="news">
+      <div class="idx">26</div>
+      <div>
+        <span class="cat cat-政策">政策标准</span>
+        <span style="font-size:11px;color:var(--ink-3);margin-left:8px">12-18（发布），12-19 至 12-21 持续解读</span>
+        <h3>九部门《国家人形机器人产业标准体系建设指南（2026 版）》持续发酵，提出 2028 年至少完成 100 项关键标准</h3>
+        <p>12 月 18 日工信部、中央网信办、国家发展改革委等九部门联合印发《国家人形机器人产业标准体系建设指南（2026 版）》，12 月 19 日至 21 日持续见报与解读。指南提出到 2028 年建成系统科学、协调配套的人形机器人产业标准体系、完成至少 100 项关键标准制定、开展标准宣贯与实施推广的企事业单位超过 200 家。体系包括基础共性、类脑与智算、肢体与部组件、整机与系统、应用、安全伦理六部分；标委会副主任委员梁靓称其为&quot;动态体系文件&quot;，将随技术迭代滚动更新、坚持急用先行。在研及预研标准已超百项。</p>
+        <div class="foot"><span class="src-links"><span class="src">来源 ·</span> <a href="https://www.gov.cn/lianbo/202612/content_7089311.htm" target="_blank" rel="noopener noreferrer">中国政府网（新华社）</a>、<a href="https://finance.people.com.cn/n1/2026/1219/c1004-40854190.html" target="_blank" rel="noopener noreferrer">科技日报（人民网）</a>、<a href="http://mrdx.cn/h5/mrdx/content/20261221/Articel05006NR.htm" target="_blank" rel="noopener noreferrer">新华每日电讯</a></span><span class="tag">政策标准</span><span class="tag">12-18（发布），12-19 至 12-21 持续解读</span></div>
+      </div>
+    </article>
+    <article class="news">
+      <div class="idx">27</div>
+      <div>
+        <span class="cat cat-政策">政策标准</span>
+        <span style="font-size:11px;color:var(--ink-3);margin-left:8px">12-21（征求意见）</span>
+        <h3>国家数据局就《国家数据基础设施建设行动计划》征求意见，提出构建 AI 就绪数据服务体系</h3>
+        <p>12 月 21 日新华财经早报等报道，国家数据局综合司就《国家数据基础设施建设行动计划（公开征求意见稿）》公开征求意见，明确&quot;十五五&quot;分两步实施：三年夯基到 2028 年，开展试点试验、完善标准、培育示范场景；两年提质到 2030 年，建成功能完备的国家数据基础设施体系。意见稿提出加快构建适配人工智能的数据服务能力，推进数据基础设施技术标准与业务流程改造，规范数据筛选、校验与评级标准，提升专家标注、思维链、长程数据、任务轨迹等高质量数据构建能力，构建基于数据基础设施的智能体运行框架。仍为征求意见稿。</p>
+        <div class="foot"><span class="src-links"><span class="src">来源 ·</span> <a href="https://finance.sina.com.cn/money/bond/2026-12-21/doc-inkevxve3077278.shtml?froms=pccs" target="_blank" rel="noopener noreferrer">新华财经早报（新浪财经）</a>、<a href="https://www.nbd.com.cn/articles/2026-12-20/4682749.html" target="_blank" rel="noopener noreferrer">每日经济新闻</a></span><span class="tag">政策标准</span><span class="tag">12-21（征求意见）</span></div>
+      </div>
+    </article>
+    <article class="news">
+      <div class="idx">28</div>
+      <div>
+        <span class="cat cat-政策">政策标准</span>
+        <span style="font-size:11px;color:var(--ink-3);margin-left:8px">12-21（披露）</span>
+        <h3>市场监管总局批准发布 700 项重要国家标准，含 21 项强制性国标</h3>
+        <p>12 月 21 日新华财经早报援引市场监管总局（国家标准委）消息，近日批准发布 700 项重要国家标准及国家标准化指导性技术文件，其中强制性国家标准 21 项、推荐性国家标准 614 项、国家标准化指导性技术文件 65 项，涉及高新技术、产业发展、安全生产、百姓生活等领域。此前《机器人产品标识码》国标已明确 2027 年 2 月 1 日实施，为机器人建立&quot;一机一码&quot;数字身份。该批标准中与具身智能直接相关的具体项目需以正式目录为准。</p>
+        <div class="foot"><span class="src-links"><span class="src">来源 ·</span> <a href="https://finance.sina.com.cn/money/bond/2026-12-21/doc-inkevxve3077278.shtml?froms=pccs" target="_blank" rel="noopener noreferrer">新华财经早报（新浪财经）</a></span><span class="tag">政策标准</span><span class="tag">12-21（披露）</span></div>
+      </div>
+    </article>
+    <article class="news">
+      <div class="idx">29</div>
+      <div>
+        <span class="cat cat-观点">人事观点</span>
+        <span style="font-size:11px;color:var(--ink-3);margin-left:8px">12-19（成立），12-21 见报</span>
+        <h3>人工智能产业科协首批 47 家成员单位亮相，覆盖具身智能与自动驾驶等领域</h3>
+        <p>12 月 19 日人工智能产业科协首批成员单位共 47 家，覆盖算力与芯片、基础大模型与平台、机器视觉与语音、行业应用、具身智能与自动驾驶等领域；第一届理事会由 17 家单位组成，覆盖&quot;算力—模型—应用—研究—资本&quot;全产业链条，聘请潘云鹤、陈纯、陈十一三位院士担任顾问，阿里云智能集团资深副总裁李津当选理事长（中新网口径）。</p>
+        <div class="foot"><span class="src-links"><span class="src">来源 ·</span> <a href="https://news.10jqka.com.cn/20261221/c683069921.shtml" target="_blank" rel="noopener noreferrer">同花顺金融早报（中新网）</a></span><span class="tag">人事观点</span><span class="tag">12-19（成立），12-21 见报</span></div>
+      </div>
+    </article>
+    <article class="news">
+      <div class="idx">30</div>
+      <div>
+        <span class="cat cat-观点">人事观点</span>
+        <span style="font-size:11px;color:var(--ink-3);margin-left:8px">12-19（表态），12-21 见报</span>
+        <h3>北京人形熊友军回应&quot;具身智能寒冬&quot;：不是寒冬，是冷热分化、行业回归理性</h3>
+        <p>12 月 19 日北京人形全球生态大会期间，北京人形机器人创新中心总经理熊友军与媒体交流时回应&quot;具身智能寒冬&quot;&quot;产能过剩&quot;等说法：&quot;不觉得行业进入寒冬，更多是冷热分化，投资人变得理性，行业也在回归理性，这是产业发展到这个阶段该有的过程&quot;（高管观点）。他同时称行业面临技术体系碎片化、开放深度不足、产业价值链路不畅、标准尺度缺失四大痛点，希望通过共建通用具身智能底座降低全行业重复投入。</p>
+        <div class="foot"><span class="src-links"><span class="src">来源 ·</span> <a href="https://news.10jqka.com.cn/20261221/c683069921.shtml" target="_blank" rel="noopener noreferrer">同花顺金融早报（新浪科技）</a>、<a href="https://news.cyol.com/gb/news/articles/2026-12/21/content_qbWJllcZbg.html" target="_blank" rel="noopener noreferrer">中国青年报·中青在线</a></span><span class="tag">人事观点</span><span class="tag">12-19（表态），12-21 见报</span></div>
+      </div>
+    </article>
+  </section>
+
+  <section class="panel" id="panel-qa">
+    <div class="qa-wrap"><h2>热点问答</h2><div class="qa-tip">以下问答根据当日收录的内容整理。</div>
+    <div class="qa-item">
+      <div class="qa-q"><span class="qn">Q1</span>北京人形发布量产级通用轮式人形机器人天轶 3.0，单臂负载 11 公斤、平均无故障工作时间达千小时级，这件事具体是怎么回事？</div>
+      <div class="qa-a"><span class="an">A</span><div>12 月 19 日，在&quot;万物生&quot;2026 北京人形全球生态伙伴大会暨品牌焕新发布活动上，北京人形机器人创新中心正式发布最新款量产级通用轮式人形机器人天轶 3.0。产品面向工业制造、物流仓储、电力运检、科研实验等真实产业场景，主打高可靠性、强操作能力、低部署门槛与规模化交付能力，被定位为支撑具身智能从演示验证走向常态化产业作业的核心本体。该机单臂最高负载 11 公斤、全空间作业覆盖 2 米、平均无故障工作时间达千小时级（厂商口径），搭配开箱即用的开物工具链与自主标定方案。售价与具体交付计划未披露。（来源：新浪财经（机器人全球资讯）、每日经济新闻·数智早参、新华财经早报）</div></div>
+    </div>
+    <div class="qa-item">
+      <div class="qa-q"><span class="qn">Q2</span>北京人形中试验证平台演示&quot;机器人造机器人&quot;，天轶轮臂机器人完成天工 3.0 部件组装，值得关注的原因是什么？</div>
+      <div class="qa-a"><span class="an">A</span><div>12 月 19 日大会现场连线中试验证平台，天轶轮臂机器人正在进行天工 3.0 人形机器人部件组装任务，涉及芯片插入、备物提手安装、精细螺丝抓取放置、背部电池安装等工序，难点在长程、复杂、精细操作对精度力控与长时间稳定运行的要求。工作人员称机器人需准确感知零件位置，并通过实时接触与受力变化调整策略模型动作输出。另据北京日报，北京人形生产线已能自主完成 7 项装配工艺。 以上为现场演示口径，稳定节拍与良率未披露。（来源：中国青年报·中青在线、千龙网（北京日报））</div></div>
+    </div>
+    <div class="qa-item">
+      <div class="qa-q"><span class="qn">Q3</span>今天具身智能领域，北京人形布局能源运检、计量检测、物流分拣、商业服务、泛电子工业五大场景，红外测温仪检测单件约 6 分钟释放了什么信号？</div>
+      <div class="qa-a"><span class="an">A</span><div>12 月 19 日大会现场连线江苏省计量科学研究院，北京人形机器人进行红外测温仪计量检测，动作涵盖精准抓取、仪器识别、瞄准定位、读取数据；工程师称目前机器人单件检测约 6 分钟、效率最高可达人工的 6 倍（厂商口径），并正推进全天候作业与自动充电补能。北京人形具身智能产业应用工程师许盛辉表示，现阶段先聚焦跑通垂直细分领域，已布局能源运检、计量检测、物流分拣、商业服务、泛电子工业五大&quot;3D&quot;（脏污、高危、枯燥）场景，选择从增量价值高的环节切入。规模化复制节奏待观察。（来源：新京报网、千龙网（北京日报））</div></div>
+    </div></div>
+  </section>
+
+  <section class="panel" id="panel-verify">
+    <div class="extra-box"><h4>待核实区（单一来源 / 口径未明）</h4><ol><li>国家电网约 68 亿元具身智能集采&quot;优必选、云深处、宇树、智元合计中标约 8500 台（5000 台机器狗、3000 台双臂、500 台人形）&quot;为证券时报、同花顺等报道口径；虎嗅核查指出 8500 台源自 2026 年 4 月内部规划（文件未公开、单源），截至 12-14 公开中标公示仅约 7000 万元配网带电作业机器人框架协议与云深处 1.28 亿元试点两笔，宇树/智元/优必选仅为规划层面供应商，份额与批次待一手公告。</li><li>ROBOTERA 超 2 亿美元融资仅见 The Robot Report 单一来源，投资方、估值、产品形态、量产计划均未披露，公司公告待核验。</li><li>π1 的 6 分 53 秒、77.6 分、跨本体零样本超 90% 与&quot;超 15 亿美元融资、206 亿美元估值&quot;均为厂商自测或媒体援引，公司未正式公告融资、未见第三方基准复现。</li><li>英伟达 SuperSONIC 的 97.2% 楼梯、97% 导航、94%/78% 抓取等全部为 GEAR 实验室自测，代码与权重尚未放出（官网&quot;Code Coming soon&quot;）；长任务使用的是 GPT-6 Astra（非 GPT-6.3），且提前用带 LiDAR 的 iPhone 建图。</li><li>Astribot 的 0.3 秒反应时间、千台级订单、Lumo-2&quot;完成 20 余项家务&quot;均为公司自报，未披露交付量与商业在运台数，CES 2027 演示尚未经现场独立验证。</li><li>波士顿动力 Atlas&quot;作业速度提升一倍&quot;目标仅见 The Robot Report 简讯，试点客户、任务与工时数据未披露。</li><li>日特 239 亿日元订单、PIM 获量产准入指向特斯拉为东方证券&quot;推断&quot;，非日特、PIM 或特斯拉确认；客户归属与人形机器人关联度待核验。</li><li>特斯拉&quot;Optimus 长期贡献约 80% 收入&quot;&quot;年产 100 万台最终目标&quot;为马斯克股东大会预测（高管口径），非承诺指引；22 个数据采集职位为招聘网站快照。</li><li>优必选 Thinker-RSI 的 6%→44%、90% Token 削减、三项基准提升超 15% 等均为官方口径，未见第三方复现；开普勒&quot;16 秒压缩至 8 秒&quot;为研报援引厂商公众号，任务定义与样本未披露。</li><li>北京人形天轶 3.0 的 11 公斤负载、千小时级无故障时间、检测&quot;6 分钟/件、效率最高 6 倍&quot;、Pelican 系列&quot;五大榜单登顶&quot;等均为厂商或现场口径，测试条件与售价、交付计划未公开；&quot;30 亿元生态资源&quot;非现金投入口径。</li><li>理格万物&quot;投后估值约 7000 万美元&quot;为媒体口径、公司未确认；DeepSeek 投资逻辑为投资人观点。</li><li>高擎动力关节模组&quot;堵转扭矩提升 33%、精度 ±5%&quot;、坤维科技六维力传感器&quot;占 BOM 10%—19%&quot;为厂商与研报口径，无独立验证。</li><li>天数智芯 π0.5&quot;2 万步零中断&quot;为公司披露；沐曦&quot;大小脑一体&quot;芯片 2027 下半年流片、2028 量产为公司计划。</li><li>小米汽车工厂人形机器人 8 小时稳定作业为北京日报报道口径，台数、节拍与接管率未披露。</li><li>湖南蓝思科技&quot;年产 2000 套定制工业机器人&quot;、视比特 W1&quot;年底进船厂实测&quot;与&quot;2028 年 1000 亿、2030 年 2000 亿营收&quot;均为规划与报道口径。</li><li>速腾聚创与深圳曦元为框架协议，产品数量、金额与交付周期未披露。</li><li>国家数据局行动计划仍为公开征求意见稿，最终条款可能调整；市场监管总局 700 项国标中与具身智能直接相关的具体项目需以正式目录为准。</li></ol></div>
+    <div class="extra-box"><h4>明日关注</h4><ol><li>北京人形&quot;共生计划&quot;首批学术共创与场景悬赏项目、1000 台本体与 10 万 GPU 小时扶持的领取规则，以及天轶 3.0 的定价与首批交付客户。</li><li>国家电网具身智能集采后续招标公告，能否把约 68 亿元/8500 台规划拆成可核验的批次、品类与中标主体，澄清&quot;规划口径&quot;与&quot;已公示口径&quot;。</li><li>ROBOTERA 超 2 亿美元融资、π1 超 15 亿美元融资的投资方与公告进展，以及 SuperSONIC 代码权重何时开放、能否被第三方复现。</li><li>Astribot CES 2027（1 月 6 日至 9 日）气垫球 0.3 秒反应与调酒演示的现场表现，以及三星等厂商人形新品是否同台亮相。</li></ol></div>
+  </section>
+
+  <footer>
+    <div class="row"><span>具身热点早晚报 · 内容摘编自公开媒体报道，来源可点击查看原文</span><span>2026 年 12 月 20 日</span></div>
+    <div class="row"><span>早班快讯 / 晚班全景每日自动更新 · 限定词按原文保留</span><span><a href="archive.html">历史目录</a> · 如有出入，以官方发布为准</span></div>
+  </footer>
+</div>
+<script>
+(function(){
+  var tabs=[].slice.call(document.querySelectorAll('.tab'));
+  var panels=[].slice.call(document.querySelectorAll('.panel'));
+  function show(name){
+    tabs.forEach(function(t){t.classList.toggle('active',t.getAttribute('data-panel')===name);});
+    panels.forEach(function(p){p.classList.toggle('active',p.id==='panel-'+name);});
+  }
+  tabs.forEach(function(t){t.addEventListener('click',function(){show(t.getAttribute('data-panel'));});});
+  var h=(location.hash||'').replace('#','');
+  if(h==='morning'||h==='evening'||h==='qa'||h==='verify') show(h);
+})();
+</script>
+</body>
+</html>
