@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="alternate icon" href="favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#1f4e79">
+<title>具身热点早晚报 · 2026-12-23 · 早班/晚班</title>
+<meta name="description" content="2026-12-23 人形机器人与具身智能简报，早班快讯 12 条、晚班全景 0 条，附原始新闻链接。">
+<style>
+:root{--paper:#f7f5f0;--surface:#fff;--ink:#1c1b19;--ink-2:#5c584f;--ink-3:#928d82;--line:#e8e3d9;--accent:#1668c8;--accent-soft:#e8f2fc;--gold:#a8812c;--gold-soft:#f7f0dd;--blue:#2f5d8a;--blue-soft:#e9f0f7;--green:#2f6b4f;--green-soft:#e7f2ec;--purple:#6b4a8c;--purple-soft:#f0eaf7;--shadow:0 1px 2px rgba(30,25,15,.04),0 8px 24px rgba(30,25,15,.05);--serif:"Songti SC","Noto Serif CJK SC","Source Han Serif SC",STSong,SimSun,serif;--sans:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei","Segoe UI",Roboto,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:15px;line-height:1.75;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:920px;margin:0 auto;padding:0 20px}
+header.masthead{padding:34px 0 0}
+.topline{display:flex;justify-content:space-between;font-size:12px;color:var(--ink-3);letter-spacing:.08em;border-top:3px double var(--ink);padding-top:10px}
+.brand{text-align:center;padding:18px 0 14px;border-bottom:1px solid var(--ink)}
+.brand h1{font-family:var(--serif);font-size:50px;letter-spacing:.18em;font-weight:700;line-height:1.1}
+.brand .en{font-size:11px;letter-spacing:.42em;color:var(--accent);margin-top:8px;text-transform:uppercase}
+.brand .tagline{font-size:13px;color:var(--ink-2);margin-top:12px}
+.metaline{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;font-size:12px;color:var(--ink-3);padding:10px 0;border-bottom:1px solid var(--line)}
+.live i{width:7px;height:7px;border-radius:50%;background:#3a9e63;display:inline-block;margin-right:6px}
+.metaline .navlinks{display:flex;gap:14px;margin-left:auto}
+.metaline .navlinks a{color:var(--ink-2);border-bottom:1px solid var(--line);padding-bottom:1px}
+.metaline .navlinks a:hover{color:var(--accent);border-color:var(--accent)}
+.pagenav{padding:20px 0 4px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.datechip{font-family:var(--serif);font-size:24px;font-weight:700}
+.datechip small{font-family:var(--sans);font-size:12px;color:var(--ink-3);font-weight:400;margin-left:8px}
+.compiled-badge{display:inline-block;font-family:var(--sans);font-size:12.5px;font-weight:700;color:#fff;background:var(--accent);border-radius:20px;padding:4px 13px;margin-left:12px;vertical-align:middle;letter-spacing:.03em;box-shadow:0 2px 6px rgba(22,104,200,.22);white-space:nowrap}
+.pn-right{margin-left:auto;display:flex;gap:14px;flex-wrap:wrap;font-size:12px;color:var(--ink-3)}
+.pn-right a{color:var(--blue);border-bottom:1px dashed var(--line)}
+.pn-right a:hover{border-color:var(--blue)}
+.pn-right .disabled{color:var(--ink-3);opacity:.5}
+.homebar{margin-top:12px;background:var(--gold-soft);border:1px solid #efe4c6;border-radius:5px;padding:10px 14px;font-size:12.5px;color:#7a6320;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.homebar a{color:var(--accent);font-weight:600;border-bottom:1px solid var(--accent)}
+.summary{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:4px;padding:18px 20px;margin:14px 0 24px;box-shadow:var(--shadow)}
+.summary .label{font-size:11px;letter-spacing:.2em;color:var(--accent);font-weight:600}
+.summary p{font-family:var(--serif);font-size:16px;line-height:1.85;margin-top:6px}
+.tabs{display:flex;gap:4px;border-bottom:1px solid var(--line);margin-bottom:22px}
+.tab{appearance:none;background:none;border:none;border-bottom:2px solid transparent;padding:11px 20px;font-size:15px;font-family:var(--sans);color:var(--ink-2);cursor:pointer;transition:.18s;display:flex;align-items:center;gap:8px}
+.tab:hover{color:var(--ink)}
+.tab.active{color:var(--accent);border-bottom-color:var(--accent);font-weight:600}
+.tab .num{font-size:11px;background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:0 7px;color:var(--ink-3)}
+.panel{display:none;animation:fade .3s ease}
+.panel.active{display:block}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.sec-intro{display:flex;align-items:baseline;gap:14px;margin:4px 0 16px}
+.sec-intro .big{font-family:var(--serif);font-size:26px;font-weight:700}
+.sec-intro .sub{font-size:12px;color:var(--ink-3)}
+.sec-intro .rule{flex:1;height:1px;background:var(--line)}
+.news{display:grid;grid-template-columns:40px 1fr;gap:16px;padding:18px 8px;border-bottom:1px solid var(--line)}
+.news .idx{font-family:var(--serif);font-size:29px;font-weight:700;color:var(--line);line-height:1}
+.cat{display:inline-block;font-size:11px;letter-spacing:.05em;padding:2px 9px;border-radius:3px;font-weight:600}
+.cat-财经,.cat-融资{background:var(--gold-soft);color:var(--gold)}.cat-科技,.cat-技术{background:var(--blue-soft);color:var(--blue)}.cat-民生,.cat-订单量产{background:var(--green-soft);color:var(--green)}.cat-体育,.cat-产品发布{background:var(--purple-soft);color:var(--purple)}.cat-娱乐,.cat-观点{background:var(--accent-soft);color:var(--accent)}.cat-航天,.cat-政策{background:var(--green-soft);color:var(--green)}.cat-时政{background:var(--accent-soft);color:var(--accent)}
+.src-links{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.src-links a{color:var(--blue);border-bottom:1px dashed var(--line);font-size:11.5px}
+.src-links a:hover{border-color:var(--blue)}
+.extra-box{background:var(--gold-soft);border:1px solid #efe4c6;border-radius:5px;padding:12px 16px;margin:16px 0;font-size:12.5px;color:#6d5820}
+.extra-box h4{font-family:var(--serif);font-size:15px;margin-bottom:6px;color:#5a4818}
+.extra-box ol,.extra-box ul{margin:4px 0 0 18px;line-height:1.8}
+.extra-box li{margin:2px 0}
+.news h3{font-family:var(--serif);font-size:19px;line-height:1.5;font-weight:700;margin:8px 0 6px}
+.news p{font-size:14px;color:var(--ink-2);line-height:1.8}
+.news .foot{margin-top:9px;display:flex;align-items:center;gap:9px;flex-wrap:wrap;font-size:11.5px;color:var(--ink-3)}
+.news .foot .tag{background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:1px 9px}
+.qa-wrap{background:var(--surface);border:1px solid var(--line);border-radius:8px;box-shadow:var(--shadow);padding:18px 22px}
+.qa-wrap h2{font-family:var(--serif);font-size:22px;margin-bottom:4px}
+.qa-tip{font-size:12px;color:var(--ink-3);margin-bottom:16px}
+.qa-item{padding:14px 0;border-top:1px dashed var(--line)}
+.qa-q{font-weight:600;font-size:15px;display:flex;gap:10px;align-items:flex-start}
+.qn{color:var(--accent);font-size:12px;flex:0 0 auto;margin-top:3px}
+.qa-a{display:flex;gap:10px;margin-top:8px;color:var(--ink-2);font-size:14px;line-height:1.8}
+.an{flex:0 0 auto;width:20px;height:20px;border-radius:5px;background:var(--accent);color:#fff;font-size:11px;display:flex;align-items:center;justify-content:center;margin-top:2px}
+.arch-head{padding:22px 0 8px}
+.arch-head h2{font-family:var(--serif);font-size:27px}
+.arch-head p{font-size:12px;color:var(--ink-3);margin-top:4px}
+.arch-item{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:16px 18px;margin:12px 0;box-shadow:var(--shadow)}
+.arch-item .arch-date{font-family:var(--serif);font-size:19px;font-weight:700;display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.arch-item .arch-date a:hover{color:var(--accent)}
+.arch-item .arch-date small{font-family:var(--sans);font-size:12px;color:var(--ink-3);font-weight:400}
+.badge-new{font-family:var(--sans);font-size:10px;background:var(--accent);color:#fff;border-radius:20px;padding:2px 8px;font-weight:600;letter-spacing:.05em}
+.arch-item .arch-sum{font-size:13.5px;color:var(--ink-2);line-height:1.75;margin:8px 0 10px}
+.arch-item .arch-meta{display:flex;align-items:center;gap:12px;flex-wrap:wrap;font-size:11.5px;color:var(--ink-3)}
+.arch-item .arch-links{margin-left:auto;display:flex;gap:12px}
+.arch-item .arch-links a{color:var(--blue);border-bottom:1px dashed var(--line)}
+.arch-item .arch-links a:hover{border-color:var(--blue)}
+.empty{text-align:center;color:var(--ink-3);padding:40px 0}
+footer{margin-top:50px;padding:24px 0 40px;border-top:3px double var(--ink);font-size:12px;color:var(--ink-3);line-height:1.9}
+footer .row{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+@media(max-width:640px){.brand h1{font-size:34px}.news{grid-template-columns:26px 1fr;gap:10px;padding:14px 2px}.news .idx{font-size:21px}.news h3{font-size:17px}.tab{padding:10px 12px;font-size:14px}.qa-wrap{padding:14px}.arch-item .arch-links{margin-left:0}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="masthead">
+    <div class="topline"><span>每日热点 · 早晚上新</span><span>往期回顾 · 第 033 期</span></div>
+    <div class="brand">
+      <h1><a href="index.html">热点早晚报</a></h1>
+      <div class="en">Morning &amp; Evening Brief</div>
+      <div class="tagline">人形机器人与具身智能 · 每日早班快讯与晚班全景</div>
+    </div>
+    <div class="metaline">
+      <span class="live"><i></i>每日更新</span>
+      <span>最近更新：2026-12-23 08:32</span>
+      <span>已收录 33 天</span>
+      <span class="navlinks"><a href="index.html">首页</a><a href="archive.html">目录</a></span>
+    </div>
+  </header>
+
+  <nav class="pagenav">
+    <div class="datechip">2026 年 12 月 23 日<small>星期三</small><span class="compiled-badge">整理 2026-12-23 08:32</span></div>
+    <div class="pn-right">
+      <a href="2026-12-22.html">← 更早一期 · 12月22日</a>
+      <span class="disabled">已是最新 →</span>
+      <a href="archive.html">全部期数 →</a>
+    </div>
+  </nav>
+
+  
+
+  <section class="summary">
+    <div class="label">今 日 速 览</div>
+    <p>集群闭环学习与实时评测同日亮相，政策为具身民企重大项目开闸。</p>
+    <div style="margin-top:10px;font-size:11.5px;color:var(--ink-3)">关键词 · 技术论文 · 12-22（美东）/12-23（国内集中报道） · 政策标准·补漏 · 12-22（发布）/12-23（集中报道） · 技术论文·补漏 · 12-22 晚间/12-23（成绩集中披露）</div>
+  </section>
+
+  <div class="tabs" role="tablist">
+    <button class="tab active" data-panel="morning" role="tab">早班快讯<span class="num">12</span></button>
+    <button class="tab" data-panel="evening" role="tab">晚班全景<span class="num">0</span></button>
+    <button class="tab" data-panel="qa" role="tab">热点问答<span class="num">3</span></button>
+    <button class="tab" data-panel="verify" role="tab">核实与跟踪<span class="num">17</span></button>
+  </div>
+
+  <section class="panel active" id="panel-morning">
+    <div class="sec-intro"><span class="big">早班快讯</span><span class="sub">具身智能领域，隔夜与今晨的重要动态</span><span class="rule"></span></div>
+    
+    <article class="news">
+      <div class="idx">01</div>
+      <div>
+        <span class="cat cat-技术">技术论文</span>
+        <span style="font-size:11px;color:var(--ink-3);margin-left:8px">12-22（美东）/12-23（国内集中报道）</span>
+        <h3>Figure AI 公布&quot;The Loop&quot;：400 台 F.03 人形机器人以约 5 分钟一轮闭环开展集群级真实世界强化学习</h3>
+        <p>当地时间 12 月 22 日，Figure AI 通过官方账号及创始人兼 CEO Brett Adcock 公布研究设施&quot;The Loop&quot;，称为同类规模最大的集群级真实世界强化学习基地。400 台 Figure 03 在模拟厨房工位 24 小时全自主运行 Helix 模型装填洗碗机（开门、拉出碗篮、拾取碗杯盘并摆放、推回关门）；每约 5 分钟全队上传成功与失败经验，公司据此微调最大的共享模型，再通过 OTA 把更新策略推回全部 400 台机器人。Figure 称同楼 400 台可控条件下可分组并行测试不同学习算法与奖励机制，以获得区分真实改进与噪声的统计功效；若一栋楼内的配方跑通，计划推广到 400 个乃至数百万个家庭（官方口径，未公布成功率、学习曲线、累计尝试次数与 Helix 版本号，模拟厨房与真实家庭的可迁移性尚待验证）。 【关注点】把机器人训练从单机演示与遥操作采数推进到&quot;400 台实机并行试错＋分钟级 OTA 迭代&quot;的集群基础设施，直接瞄准真实物理经验的数据飞轮；但缺成功率与家庭迁移证据，仍属公司路线押注。</p>
+        <div class="foot"><span class="src-links"><span class="src">来源 ·</span> <a href="https://agipulse.org/e/1258?lang=zh" target="_blank" rel="noopener noreferrer">AGI Pulse</a>、<a href="https://alignednews.com/stories/pulse-x-2135405145169047564" target="_blank" rel="noopener noreferrer">Aligned News</a>、<a href="https://www.humanoidmegahub.com/news/figure-has-400-humanoid-robots-loading-dishwashers" target="_blank" rel="noopener noreferrer">Humanoid MegaHub</a>、<a href="https://singularity.kiwi/figure-the-loop-400-robot-rl-lab-2026" target="_blank" rel="noopener noreferrer">Singularity Kiwi</a>、<a href="https://www.163.com/dy/article/LEQGOPPB051183AL.html" target="_blank" rel="noopener noreferrer">网易（外媒梳理）</a></span><span class="tag">技术论文</span><span class="tag">12-22（美东）/12-23（国内集中报道）</span></div>
+      </div>
+    </article>
+    <article class="news">
+      <div class="idx">02</div>
+      <div>
+        <span class="cat cat-科技">政策标准·补漏</span>
+        <span style="font-size:11px;color:var(--ink-3);margin-left:8px">12-22（发布）/12-23（集中报道）</span>
+        <h3>八部门印发民企参与国家重大项目长效机制方案，明确支持主动谋划发起具身智能等重大项目</h3>
+        <p>12 月 22 日，国家发展改革委、科技部、工业和信息化部等八部门联合印发《关于完善民营企业参与国家重大项目建设长效机制的实施方案》，经国务院同意，从明确参与重点、健全参与机制、保障合法权益、加强规范监管四方面提出 13 项举措。在新兴产业和未来产业方向，明确支持民营企业主动谋划发起人工智能、集成电路、具身智能、生物制造等领域重大项目，符合条件的可按程序列为国家重大项目；支持建设行业共性技术平台、中试验证平台、检验检测中心、人工智能应用中试基地，推出标志性重大应用场景项目并强化场景开放协同共享；同时严禁违法违规设置参与障碍，依托国家投融资综合服务平台定期发布项目清单（政策文件口径，具体项目清单与申报细则尚未公布）。此条为 12-22 晚报未纳入的重要政策补漏。 【关注点】与 12-18 九部门标准指南形成&quot;标准＋准入&quot;组合，具身智能首次被写进民企可主动发起的国家重大项目清单，并从项目清单、中试平台到股东权益给出机制化安排；落地效果取决于后续分行业清单与场景开放力度。</p>
+        <div class="foot"><span class="src-links"><span class="src">来源 ·</span> <a href="https://news.youth.cn/gn/202612/t20261223_17028369.htm" target="_blank" rel="noopener noreferrer">中国青年报·中青在线</a>、<a href="https://epaper.cs.com.cn/zgzqb/html/2026-12/23/nw.D110000zgzqb_20261223_1-A02.htm" target="_blank" rel="noopener noreferrer">中国证券报</a>、<a href="https://paper.cnstock.com/html/2026-12/23/content_2305268.htm" target="_blank" rel="noopener noreferrer">上海证券报</a>、<a href="https://epaper.stcn.com/con/202612/23/content_3009565.html" target="_blank" rel="noopener noreferrer">证券时报</a>、<a href="http://mrdx.cn/h5/mrdx/content/20261223/Articel04003NR.htm" target="_blank" rel="noopener noreferrer">新华社答记者问（每日电讯）</a>、<a href="https://finance.eastmoney.com/a/202612233961616514.html" target="_blank" rel="noopener noreferrer">经济参考报（东方财富转载）</a></span><span class="tag">政策标准·补漏</span><span class="tag">12-22（发布）/12-23（集中报道）</span></div>
+      </div>
+    </article>
+    <article class="news">
+      <div class="idx">03</div>
+      <div>
+        <span class="cat cat-科技">技术论文·补漏</span>
+        <span style="font-size:11px;color:var(--ink-3);margin-left:8px">12-22 晚间/12-23（成绩集中披露）</span>
+        <h3>GPT-Ada 在 RoboColiseum II 零练习获 58.4 分位列公布方案第一，BEHAVIOR-1K 完整成功率 60.8%</h3>
+        <p>12 月 22 日晚至 23 日早间，OpenAI 披露 GPT-Ada 在具身评测平台 RoboColiseum 第二赛季的成绩：采用 Open-RUA 框架、正式评测前未经事先练习取得 58.4 分，在已公布的五套方案中居首，Gemini 4 Neon 与 Claude Fable 5.2 分别为 24.4 分和 18.3 分；该平台由 Hugging Face、英伟达、清华大学等近 20 家高校、企业及科研机构联合发起，第二赛季涵盖灵巧操作、全身协同、精细操作与本体迁移四大赛道共 50 项任务。同期披露的内部基准显示，50 项家庭与工厂任务最高平均奖励由约 0.513 升至 0.785，BEHAVIOR-1K 100 项家务基准完整任务成功率由 40.4% 升至 60.8%（OpenAI 官方测试与平台早期成绩口径，评测主要基于高保真仿真，仅公布五套方案、已有逾百支团队注册，尚无完整横向对比与独立复现）。此为对 12-22 晚报待核实第 8 项与明日跟踪第 3 项的补漏。 【关注点】为&quot;通用模型接管机器人大脑&quot;补上跨本体统一评测的量化参照，且零练习成绩与定制框架方案拉开明显差距；但仿真为主、参赛条件不同，不能等同于真实产线成熟度。</p>
+        <div class="foot"><span class="src-links"><span class="src">来源 ·</span> <a href="https://www.36kr.com/p/4124060129824775" target="_blank" rel="noopener noreferrer">36氪 8点1氪（转证券时报）</a>、<a href="https://m.21jingji.com/article/20261223/50277026c47082a0e5d5fee756d35856.html" target="_blank" rel="noopener noreferrer">21世纪经济报道</a>、<a href="https://finance.eastmoney.com/a/202612233961745169.html" target="_blank" rel="noopener noreferrer">东方财富研究中心</a>、<a href="https://finance.sina.com.cn/roll/2026-12-23/doc-inkfamzm1154341.shtml" target="_blank" rel="noopener noreferrer">新浪财经（21世纪经济报道）</a></span><span class="tag">技术论文·补漏</span><span class="tag">12-22 晚间/12-23（成绩集中披露）</span></div>
+      </div>
+    </article>
+    <article class="news">
+      <div class="idx">04</div>
+      <div>
+        <span class="cat cat-订单量产">订单与量产</span>
+        <span style="font-size:11px;color:var(--ink-3);margin-left:8px">12-22</span>
+        <h3>京东物流披露&quot;异狼&quot;具身灵巧臂真实仓库累计抓取 1700 万件快递，后续计划完成 1000 台部署</h3>
+        <p>12 月 22 日，京东物流发布最新数据称，自研&quot;异狼&quot;具身灵巧臂在真实仓库累计抓取 1700 万件快递，已在多地园区规模化部署并实现 7×24 小时常态化运行，可处理纸箱、软袋、异形件等多达 167 万种 SKU；抓取精度 99.9%，单件全流程操作不到 10 秒，每小时稳定处理超 300 件、单台单日峰值突破 5000 件，每秒完成 1000 次状态感知与 125 次运动控制，结合 3D 深度视觉、触觉与力觉做吸夹切换；公司称后续还将完成 1000 台&quot;异狼&quot;部署（厂商口径，统计区间、客户园区与独立验证未披露）。 【关注点】在物流分拣这一高频刚需场景给出千万件级真实作业量，比展台演示更能检验末端执行机构的可靠性与经济性；但 1000 台仍为后续部署计划，精度与效率均为厂商口径。</p>
+        <div class="foot"><span class="src-links"><span class="src">来源 ·</span> <a href="https://www.xkb.com.cn/articleDetail/546846" target="_blank" rel="noopener noreferrer">新快报</a>、<a href="https://english.ebrun.com/20261223/731160.shtml" target="_blank" rel="noopener noreferrer">亿邦动力（英文版）</a>、<a href="https://www.163.com/dy/article/LEPUM88B0519DDQ2.html" target="_blank" rel="noopener noreferrer">第一财经资讯（大咖星选）</a></span><span class="tag">订单与量产</span><span class="tag">12-22</span></div>
+      </div>
+    </article>
+    <article class="news">
+      <div class="idx">05</div>
+      <div>
+        <span class="cat cat-技术">技术论文</span>
+        <span style="font-size:11px;color:var(--ink-3);margin-left:8px">12-23（开源披露）</span>
+        <h3>清华等 20 余家机构开源 RUABench 全实时动态具身评测基准，73 项动态任务专考&quot;来不来得及&quot;</h3>
+        <p>12 月 23 日早间披露，清华大学团队联合正行创新、Sharpa、腾讯 Robotics X 等 20 余家机构开源面向具身操作智能体（Robot-Use Agent）的全实时动态评测基准 RUABench。基准含 73 个动态任务配置、57 条独立工作流、36 项操作技能，覆盖家居、工业产线与实验室三大场景，横跨 Franka 单臂（42 项）、ARX5 双臂（18 项）、22 自由度 Sharpa Wave W01 灵巧手（8 项）与双臂灵巧手（5 项）四类本体；动态挑战包括物体在动、状态在变、目标在改及 10 步不回退长流程。与&quot;思考时暂停仿真&quot;的停表评测不同，设 Offline、1/8×、1/4×、1× 四档时间压力，推理耗时直接计入任务时间，以区分&quot;不会做&quot;与&quot;来不及&quot;；底层基于 NVIDIA Isaac Sim 优化，仿真峰值延迟降低 96%，单张工作站显卡可跑全部 73 项、RTX 4090 可跑 72 项，代码、数据集与中英双语文档已开源，论文见 arXiv 2612.25287（团队开源基准口径，未见第三方复现）。 【关注点】直指真机部署最容易被实验室榜单掩盖的&quot;实时性&quot;瓶颈，把推理延迟纳入评分并压低到单卡可复现成本，与 GPT-Ada 的仿真榜单形成互补；需等更多团队打榜验证区分度。</p>
+        <div class="foot"><span class="src-links"><span class="src">来源 ·</span> <a href="https://www.cnblogs.com/itech/p/24051953" target="_blank" rel="noopener noreferrer">AI 技术日报（2026-12-23）</a>、<a href="https://ai.gpt.com.cn/news" target="_blank" rel="noopener noreferrer">GPT中文·AI行业情报</a></span><span class="tag">技术论文</span><span class="tag">12-23（开源披露）</span></div>
+      </div>
+    </article>
+    <article class="news">
+      <div class="idx">06</div>
+      <div>
+        <span class="cat cat-技术">技术论文</span>
+        <span style="font-size:11px;color:var(--ink-3);margin-left:8px">12-22（公布）/12-23（集中报道）</span>
+        <h3>清华 NICS-EFC 团队开源 UltraFast-Embodied 实时推理引擎，RTX 5090 上 GR00T N1.7 全网络延迟 4.72 毫秒</h3>
+        <p>12 月 22 日公布、23 日集中传播，清华大学 NICS-EFC 实验室团队开源面向具身模型的专用推理引擎 UltraFast-Embodied，提供 VLA 与 RUA 两条实现。在 GR00T-N1.7-LIBERO 权重、批大小 1、双 256×256 RGB 图像与 4 步去噪设置下，单张 RTX 5090 端到端延迟 4.7207 毫秒，较 PyTorch Eager 的 125.50 毫秒快 26.58 倍、较 FlashRT NVFP4 的 11.64 毫秒快 2.47 倍；RTX 4090 为 10.20 毫秒（较 FlashRT 快 1.79 倍）。LIBERO-10 仿真闭环 4090 成功率 89.6%、5090 为 89.4%，5090 独立数值检查 20 帧通过 15 帧；RUA 路线在 8 张 A800 上使 Lento 1.0 平均动作间隔由 1594.5 毫秒降至 778.1 毫秒（团队与开源仓库基准口径，真机部署仍在与 Lento 团队推进）。 【关注点】不改模型精度、靠 GPU 常驻运行时与 Agent 自动调优算子把重型 VLA 压进个位数毫秒，直接缓解&quot;慢半拍&quot;这一动态作业硬约束；但数值检查未全通过、真机验证未完成，工程落地仍需逐任务复核。</p>
+        <div class="foot"><span class="src-links"><span class="src">来源 ·</span> <a href="https://github.com/ultrafast-embodied/ultrafast-embodied" target="_blank" rel="noopener noreferrer">开源仓库（GitHub）</a>、<a href="https://www.cnblogs.com/tensorflownews/p/24052222" target="_blank" rel="noopener noreferrer">博客园·TensorFlowNews</a>、<a href="http://www.fendouai.com/" target="_blank" rel="noopener noreferrer">奋斗AI</a></span><span class="tag">技术论文</span><span class="tag">12-22（公布）/12-23（集中报道）</span></div>
+      </div>
+    </article>
+    <article class="news">
+      <div class="idx">07</div>
+      <div>
+        <span class="cat cat-融资">融资</span>
+        <span style="font-size:11px;color:var(--ink-3);margin-left:8px">12-23（披露/近日变更）</span>
+        <h3>智元创新入股东方电热旗下温擎智控，注册资本由 2000 万元增至 2100 万元</h3>
+        <p>12 月 23 日披露，天眼查显示温擎智控（上海）机器人有限公司近日发生工商变更，新增智元机器人核心主体智元创新（上海）科技股份有限公司为股东，注册资本由 2000 万元人民币增至 2100 万元人民币。该公司成立于 2025 年 4 月，法定代表人谭伟，经营范围包括工业机器人制造、特殊作业机器人制造、智能控制系统集成等，现由镇江东方电热科技股份有限公司、镇江市温创科技合伙企业（有限合伙）及新增股东等共同持股（工商登记口径，出资额、持股比例与变更具体日期未披露）。 【关注点】头部本体厂以参股方式绑定上市电热企业的工业与特殊作业场景及系统集成能力，延续&quot;资本＋场景&quot;换交付的扩张路径；但出资额与业务协同细则未公开，不宜推断订单规模。</p>
+        <div class="foot"><span class="src-links"><span class="src">来源 ·</span> <a href="https://news.qq.com/rain/a/20261223A04JRR00" target="_blank" rel="noopener noreferrer">每日经济新闻·数智早参（腾讯新闻）</a></span><span class="tag">融资</span><span class="tag">12-23（披露/近日变更）</span></div>
+      </div>
+    </article>
+    <article class="news">
+      <div class="idx">08</div>
+      <div>
+        <span class="cat cat-科技">订单与量产·补漏</span>
+        <span style="font-size:11px;color:var(--ink-3);margin-left:8px">12-23（披露）</span>
+        <h3>苏州具身智能创新峰会第二日披露江苏上半年产业规模 597.8 亿元、整机出货超 6000 台</h3>
+        <p>12 月 23 日，第三届中国具身智能与人形机器人创新峰会（12 月 22 日至 23 日，苏州）进入第二日，同步披露产业数据：2026 年上半年江苏具身智能机器人产业规模达 597.8 亿元、同比增长 28.3%，整机出货量由 2025 年全年的 2000 台跃升至超 6000 台，产业链企业增至 334 家，苏州工业园区集聚相关企业 150 余家；市场研究机构数据称 2026 年全球人形机器人出货量预计突破 3.8 万台（地方产业统计与机构预计口径，非公司公告）。此为 12-22 晚报&quot;明日跟踪&quot;第 1 项的数据补漏，峰会开幕消息本身不重复计条。 【关注点】用省级出货量从 2000 台到超 6000 台的跃升，为&quot;从样机到批量下线&quot;提供区域统计注脚；但产业规模与全球 3.8 万台预计分属不同统计口径，订单与复购仍是下一道验证关。</p>
+        <div class="foot"><span class="src-links"><span class="src">来源 ·</span> <a href="https://news.qq.com/rain/a/20261223A04MVO00" target="_blank" rel="noopener noreferrer">腾讯新闻（券商观点速递）</a></span><span class="tag">订单与量产·补漏</span><span class="tag">12-23（披露）</span></div>
+      </div>
+    </article>
+    <article class="news">
+      <div class="idx">09</div>
+      <div>
+        <span class="cat cat-科技">人事观点·补漏</span>
+        <span style="font-size:11px;color:var(--ink-3);margin-left:8px">12-23（刊发）</span>
+        <h3>多家头部企业年度口径集中披露：北京人形称 2027 年模型泛化能力有望大幅提升，千觉付费客户近 400 家</h3>
+        <p>12 月 23 日刊发的&quot;22 家企业话发展&quot;专题中，多家具身企业负责人给出年度进展与来年判断：北京人形 CTO 唐剑称聚焦能源运检、计量检测、泛电子工业、物流分拣、商业服务五大场景，在真实产线完成标杆项目，部分场景作业效率较人工提升 3 至 6 倍，并预测 2027 年具身智能模型泛化能力有望大幅提升、泛工业场景有望规模化常态化落地、家庭场景仍需时间打磨；浙江人形总经理熊蓉称与中石化联合打造的压力表全自动检定装置为国内计量领域首个由具身机器人独立完成指针压力表全流程检定案例；千觉机器人 CEO 马道林称付费客户已接近 400 家；章鱼动力 CEO 都大龙称 2026 年累计融资近 10 亿元（均为企业自述与预测，未见第三方核验）。此条为 12-22 晚报未纳入的企业一手口径补漏。 【关注点】在通用模型冲击专用&quot;大脑&quot;叙事的当口，头部企业把年度答卷落到检定、产线效率与付费客户等经营指标上；但效率倍数与客户数均为企业口径，尚不能替代可核验的营收与复购数据。</p>
+        <div class="foot"><span class="src-links"><span class="src">来源 ·</span> <a href="https://lib.cet.com.cn/paper/szb_con/546086.html" target="_blank" rel="noopener noreferrer">中国经济时报·中国经济新闻网</a></span><span class="tag">人事观点·补漏</span><span class="tag">12-23（刊发）</span></div>
+      </div>
+    </article>
+    <article class="news">
+      <div class="idx">10</div>
+      <div>
+        <span class="cat cat-订单量产">订单与量产</span>
+        <span style="font-size:11px;color:var(--ink-3);margin-left:8px">12-23（披露）</span>
+        <h3>华之杰披露机器人关节三合一电机模组与特种应急具身底盘已获订单并小批量交付</h3>
+        <p>12 月 23 日机构调研信息显示，华之杰自主研发的可用于机器人关节的一体化三合一电机模组、特种应急具身机器人移动底盘已取得订单并开始小批量交付，目前相关收入占公司总营业收入比重较小。公司称机器人移动底盘是其核心布局赛道，已研发割草机器人、智能随行负重机器人、特种应急具身机器人移动底盘等系列产品；割草机器人仍处于向北美、欧洲客户送样测试验证阶段，存在一定不确定性（公司调研口径，订单金额、客户与台数未披露）。 【关注点】在板块情绪回暖、概念炒作降温并存的背景下，提供了&quot;小批量交付＋收入占比仍小&quot;的清醒样本，提示区分送样、订单与规模收入。</p>
+        <div class="foot"><span class="src-links"><span class="src">来源 ·</span> <a href="https://news.10jqka.com.cn/field/20261223/683162737.shtml" target="_blank" rel="noopener noreferrer">同花顺财经</a></span><span class="tag">订单与量产</span><span class="tag">12-23（披露）</span></div>
+      </div>
+    </article>
+    <article class="news">
+      <div class="idx">11</div>
+      <div>
+        <span class="cat cat-政策">政策标准</span>
+        <span style="font-size:11px;color:var(--ink-3);margin-left:8px">12-22（公示披露）</span>
+        <h3>成都&quot;先投后股&quot;第四批拟立项公示：具身智能核心部件项目拟获 100 万元支持</h3>
+        <p>12 月 22 日，成都市科学技术局公示《2026 年第四批成都市&quot;先投后股&quot;拟立项项目名单》，两个拟支持项目合计 480 万元，其中成都西蒙探行机器人有限公司申报的&quot;面向具身智能机器人的感知—定位—驱控核心部件研发及产业化&quot;项目拟获 100 万元支持，另一项为低空气流预测项目拟获 380 万元。今年成都已分三批立项 10 个&quot;先投后股&quot;项目、累计立项金额 3570 万元（公示阶段，&quot;拟支持&quot;金额尚待最终立项，非已拨付资金）。 【关注点】地方财政以&quot;先投后股&quot;分担具身核心部件&quot;最初一公里&quot;风险，额度不大但指向感知—定位—驱控一体化环节；公示阶段不宜当作已到账投入。</p>
+        <div class="foot"><span class="src-links"><span class="src">来源 ·</span> <a href="https://scnews.newssc.org/system/20261222/001663135.html" target="_blank" rel="noopener noreferrer">四川新闻网</a></span><span class="tag">政策标准</span><span class="tag">12-22（公示披露）</span></div>
+      </div>
+    </article>
+    <article class="news">
+      <div class="idx">12</div>
+      <div>
+        <span class="cat cat-技术">技术论文</span>
+        <span style="font-size:11px;color:var(--ink-3);margin-left:8px">12-23（报道）</span>
+        <h3>Memryoshka 提出嵌套记忆压缩，SimpleMemVLA 用 256KB 存储替代 23.4MB 且 10 项任务成功率 95%</h3>
+        <p>12 月 23 日报道，多伦多大学、Vector Institute、斯坦福等机构联合团队提出流式视频记忆框架 Memryoshka，以&quot;像套娃一样层层拆解、按需取用&quot;的嵌套编码与共享定价机制，在固定记忆预算下动态决定保留哪些信息及保留多细。团队将其用于机器人视觉语言动作模型 SimpleMemVLA：原本 60 秒操作窗口需存储 23.4MB 视觉特征，接入后仅用 256KB（约 1/56），10 项任务成功率达 95%，略高于原始方案的 94%；在音视频联合记忆任务上以 7.2MB 达到 33.7% 准确率（团队论文自报，未见公开权重与独立复现，流式近因检索仍依赖&quot;强制包含最近四帧&quot;补丁）。 【关注点】长程操作与实时推理对机载记忆带宽提出硬约束，把视觉特征存储压缩约 56 倍而不掉点，为端侧长时程 VLA 提供了可行路径；仍待开源复现与真机长程检验。</p>
+        <div class="foot"><span class="src-links"><span class="src">来源 ·</span> <a href="https://news.qq.com/rain/a/20261223A052BQ00" target="_blank" rel="noopener noreferrer">腾讯新闻（论文解读）</a></span><span class="tag">技术论文</span><span class="tag">12-23（报道）</span></div>
+      </div>
+    </article>
+  </section>
+
+  <section class="panel" id="panel-evening">
+    <div class="sec-intro"><span class="big">晚班全景</span><span class="sub">当日全天新增披露与趋势观察</span><span class="rule"></span></div>
+    <div class="empty">这一栏暂无内容（该时段简报尚未生成）</div>
+  </section>
+
+  <section class="panel" id="panel-qa">
+    <div class="qa-wrap"><h2>热点问答</h2><div class="qa-tip">以下问答根据当日收录的内容整理。</div>
+    <div class="qa-item">
+      <div class="qa-q"><span class="qn">Q1</span>Figure AI 公布&quot;The Loop&quot;：400 台 F.03 人形机器人以约 5 分钟一轮闭环开展集群级真实世界强化学习，这件事具体是怎么回事？</div>
+      <div class="qa-a"><span class="an">A</span><div>当地时间 12 月 22 日，Figure AI 通过官方账号及创始人兼 CEO Brett Adcock 公布研究设施&quot;The Loop&quot;，称为同类规模最大的集群级真实世界强化学习基地。400 台 Figure 03 在模拟厨房工位 24 小时全自主运行 Helix 模型装填洗碗机（开门、拉出碗篮、拾取碗杯盘并摆放、推回关门）；每约 5 分钟全队上传成功与失败经验，公司据此微调最大的共享模型，再通过 OTA 把更新策略推回全部 400 台机器人。Figure 称同楼 400 台可控条件下可分组并行测试不同学习算法与奖励机制，以获得区分真实改进与噪声的统计功效；若一栋楼内的配方跑通，计划推广到 400 个乃至数百万个家庭（官方口径，未公布成功率、学习曲线、累计尝试次数与 Helix 版本号，模拟厨房与真实家庭的可迁移性尚待验证）。 【关注点】把机器人训练从单机演示与遥操作采数推进到&quot;400 台实机并行试错＋分钟级 OTA 迭代&quot;的集群基础设施，直接瞄准真实物理经验的数据飞轮；但缺成功率与家庭迁移证据，仍属公司路线押注。（来源：AGI Pulse、Aligned News、Humanoid MegaHub、Singularity Kiwi、网易（外媒梳理））</div></div>
+    </div>
+    <div class="qa-item">
+      <div class="qa-q"><span class="qn">Q2</span>八部门印发民企参与国家重大项目长效机制方案，明确支持主动谋划发起具身智能等重大项目，值得关注的原因是什么？</div>
+      <div class="qa-a"><span class="an">A</span><div>12 月 22 日，国家发展改革委、科技部、工业和信息化部等八部门联合印发《关于完善民营企业参与国家重大项目建设长效机制的实施方案》，经国务院同意，从明确参与重点、健全参与机制、保障合法权益、加强规范监管四方面提出 13 项举措。在新兴产业和未来产业方向，明确支持民营企业主动谋划发起人工智能、集成电路、具身智能、生物制造等领域重大项目，符合条件的可按程序列为国家重大项目；支持建设行业共性技术平台、中试验证平台、检验检测中心、人工智能应用中试基地，推出标志性重大应用场景项目并强化场景开放协同共享；同时严禁违法违规设置参与障碍，依托国家投融资综合服务平台定期发布项目清单（政策文件口径，具体项目清单与申报细则尚未公布）。此条为 12-22 晚报未纳入的重要政策补漏。 【关注点】与 12-18 九部门标准指南形成&quot;标准＋准入&quot;组合，具身智能首次被写进民企可主动发起的国家重大项目清单，并从项目清单、中试平台到股东权益给出机制化安排；落地效果取决于后续分行业清单与场景开放力度。（来源：中国青年报·中青在线、中国证券报、上海证券报、证券时报、新华社答记者问（每日电讯）、经济参考报（东方财富转载））</div></div>
+    </div>
+    <div class="qa-item">
+      <div class="qa-q"><span class="qn">Q3</span>今天具身智能领域，GPT-Ada 在 RoboColiseum II 零练习获 58.4 分位列公布方案第一，BEHAVIOR-1K 完整成功率 60.8%释放了什么信号？</div>
+      <div class="qa-a"><span class="an">A</span><div>12 月 22 日晚至 23 日早间，OpenAI 披露 GPT-Ada 在具身评测平台 RoboColiseum 第二赛季的成绩：采用 Open-RUA 框架、正式评测前未经事先练习取得 58.4 分，在已公布的五套方案中居首，Gemini 4 Neon 与 Claude Fable 5.2 分别为 24.4 分和 18.3 分；该平台由 Hugging Face、英伟达、清华大学等近 20 家高校、企业及科研机构联合发起，第二赛季涵盖灵巧操作、全身协同、精细操作与本体迁移四大赛道共 50 项任务。同期披露的内部基准显示，50 项家庭与工厂任务最高平均奖励由约 0.513 升至 0.785，BEHAVIOR-1K 100 项家务基准完整任务成功率由 40.4% 升至 60.8%（OpenAI 官方测试与平台早期成绩口径，评测主要基于高保真仿真，仅公布五套方案、已有逾百支团队注册，尚无完整横向对比与独立复现）。此为对 12-22 晚报待核实第 8 项与明日跟踪第 3 项的补漏。 【关注点】为&quot;通用模型接管机器人大脑&quot;补上跨本体统一评测的量化参照，且零练习成绩与定制框架方案拉开明显差距；但仿真为主、参赛条件不同，不能等同于真实产线成熟度。（来源：36氪 8点1氪（转证券时报）、21世纪经济报道、东方财富研究中心、新浪财经（21世纪经济报道））</div></div>
+    </div></div>
+  </section>
+
+  <section class="panel" id="panel-verify">
+    <div class="extra-box"><h4>待核实区（单一来源 / 口径未明）</h4><ol><li>Figure &quot;The Loop&quot; 的 400 台 F.03、约 5 分钟闭环、Helix 全自主装洗碗机与&quot;同类最大规模&quot;均为 Figure 官方帖文及 CEO 口径，未公布当前成功率、学习曲线、累计尝试次数与模型版本；模拟厨房向真实家庭迁移尚未验证。</li><li>GPT-Ada 的 RoboColiseum II 58.4 分、BEHAVIOR-1K 60.8%、50 项内部任务均为官方或平台早期成绩；评测主要基于高保真仿真，仅公布五套方案、参赛框架条件不同，尚无逾百支注册团队的完整横向对比与独立复现。</li><li>京东物流&quot;异狼&quot;累计抓取 1700 万件、167 万种 SKU、精度 99.9%、每小时超 300 件、单台单日峰值超 5000 件及后续 1000 台部署计划均为公司口径，统计区间与独立验证未披露。</li><li>清华等 RUABench 的 73 项动态任务、仿真峰值延迟降 96%、RTX 4090 跑 72 项为团队开源基准口径，论文 arXiv 2612.25287 刚公开，未见第三方复现。</li><li>清华 UltraFast-Embodied 的 4.72 毫秒、26.58 倍加速与 LIBERO-10 89.4%/89.6% 成功率为团队与仓库基准，5090 独立数值检查 20 帧通过 15 帧，真机部署仍在与 Lento 团队推进中。</li><li>Memryoshka / SimpleMemVLA 的 256KB 存储、10 项任务 95% 成功率为论文团队自报，未见公开权重与独立复现。</li><li>智元创新入股温擎智控的出资额、持股比例与工商变更具体日期未披露，仅见天眼查&quot;近日&quot;变更与媒体转述。</li><li>华之杰机器人关节三合一电机模组与特种应急具身底盘&quot;已取得订单并开始小批量交付&quot;为公司调研口径，订单金额、客户与台数未披露。</li><li>成都西蒙探行机器人拟获 100 万元&quot;先投后股&quot;支持仍处公示阶段，最终立项与资金拨付未定。</li><li>&quot;22 家企业话发展&quot;中北京人形&quot;部分场景效率较人工提升 3 至 6 倍&quot;、千觉&quot;付费客户近 400 家&quot;、章鱼动力&quot;2026 年累计融资近 10 亿元&quot;均为企业自述；唐剑&quot;2027 年模型泛化能力有望大幅提升&quot;为预测。</li><li>中科第五纪 A3/Pre-B 轮股权穿透显示郑钦文家办于 2025 年 4 月完成首笔早期投资，为企查查穿透与第一财经口径，未见当事人或公司正式确认；融资本身 12-21 已披露，本期不重复列入核心。</li><li>京东集团 12-22 宣布向追觅科技注资以缓解阶段性资金压力，金额未公开（聚合稿提及约 20 亿元，未见京东公告）；主体为智能家居企业，与机器人零部件产业链的协同仍属媒体推演。</li><li>老板电器人形机器人厨房应用技术入选浙江省&quot;尖兵&quot;计划，仅见第一财经聚合点评一句提及，未见省科技厅公示原文与项目名称，时间待确认。</li><li>昨晚晚报待核实项&quot;传特斯拉机器人视频延期至 1 月下旬&quot;截至本期仍无特斯拉官方确认；GXO 与 Apptronik 最高 1000 台 Apollo 意向书（LOI）未见转为确定订单。</li></ol></div>
+    <div class="extra-box"><h4>明日关注</h4><ol><li>关注 12-24（周四）苏州具身智能创新峰会收官是否披露整机订单、新品与评测结果，以及 Figure &quot;The Loop&quot; 是否公布 400 台集群的成功率与学习曲线。</li><li>关注八部门民企参与国家重大项目方案的具身智能项目清单与中试验证平台落地名单，以及 GPT-Ada Voyager 首批合作方在真实产线的接入进展。</li><li>关注京东&quot;异狼&quot;千台部署节奏、智元入股温擎智控后的工业与特殊作业场景协同，以及 RUABench、UltraFast-Embodied 的第三方复现与真机验证结果。</li></ol></div>
+  </section>
+
+  <footer>
+    <div class="row"><span>具身热点早晚报 · 内容摘编自公开媒体报道，来源可点击查看原文</span><span>2026 年 12 月 23 日</span></div>
+    <div class="row"><span>早班快讯 / 晚班全景每日自动更新 · 限定词按原文保留</span><span><a href="archive.html">历史目录</a> · 如有出入，以官方发布为准</span></div>
+  </footer>
+</div>
+<script>
+(function(){
+  var tabs=[].slice.call(document.querySelectorAll('.tab'));
+  var panels=[].slice.call(document.querySelectorAll('.panel'));
+  function show(name){
+    tabs.forEach(function(t){t.classList.toggle('active',t.getAttribute('data-panel')===name);});
+    panels.forEach(function(p){p.classList.toggle('active',p.id==='panel-'+name);});
+  }
+  tabs.forEach(function(t){t.addEventListener('click',function(){show(t.getAttribute('data-panel'));});});
+  var h=(location.hash||'').replace('#','');
+  if(h==='morning'||h==='evening'||h==='qa'||h==='verify') show(h);
+})();
+</script>
+</body>
+</html>
