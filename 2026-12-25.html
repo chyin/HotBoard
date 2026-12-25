@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="alternate icon" href="favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#1f4e79">
+<title>具身热点早晚报 · 2026-12-25 · 早班/晚班</title>
+<meta name="description" content="2026-12-25 人形机器人与具身智能简报，早班快讯 12 条、晚班全景 0 条，附原始新闻链接。">
+<style>
+:root{--paper:#f7f5f0;--surface:#fff;--ink:#1c1b19;--ink-2:#5c584f;--ink-3:#928d82;--line:#e8e3d9;--accent:#1668c8;--accent-soft:#e8f2fc;--gold:#a8812c;--gold-soft:#f7f0dd;--blue:#2f5d8a;--blue-soft:#e9f0f7;--green:#2f6b4f;--green-soft:#e7f2ec;--purple:#6b4a8c;--purple-soft:#f0eaf7;--shadow:0 1px 2px rgba(30,25,15,.04),0 8px 24px rgba(30,25,15,.05);--serif:"Songti SC","Noto Serif CJK SC","Source Han Serif SC",STSong,SimSun,serif;--sans:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei","Segoe UI",Roboto,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:15px;line-height:1.75;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:920px;margin:0 auto;padding:0 20px}
+header.masthead{padding:34px 0 0}
+.topline{display:flex;justify-content:space-between;font-size:12px;color:var(--ink-3);letter-spacing:.08em;border-top:3px double var(--ink);padding-top:10px}
+.brand{text-align:center;padding:18px 0 14px;border-bottom:1px solid var(--ink)}
+.brand h1{font-family:var(--serif);font-size:50px;letter-spacing:.18em;font-weight:700;line-height:1.1}
+.brand .en{font-size:11px;letter-spacing:.42em;color:var(--accent);margin-top:8px;text-transform:uppercase}
+.brand .tagline{font-size:13px;color:var(--ink-2);margin-top:12px}
+.metaline{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;font-size:12px;color:var(--ink-3);padding:10px 0;border-bottom:1px solid var(--line)}
+.live i{width:7px;height:7px;border-radius:50%;background:#3a9e63;display:inline-block;margin-right:6px}
+.metaline .navlinks{display:flex;gap:14px;margin-left:auto}
+.metaline .navlinks a{color:var(--ink-2);border-bottom:1px solid var(--line);padding-bottom:1px}
+.metaline .navlinks a:hover{color:var(--accent);border-color:var(--accent)}
+.pagenav{padding:20px 0 4px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.datechip{font-family:var(--serif);font-size:24px;font-weight:700}
+.datechip small{font-family:var(--sans);font-size:12px;color:var(--ink-3);font-weight:400;margin-left:8px}
+.compiled-badge{display:inline-block;font-family:var(--sans);font-size:12.5px;font-weight:700;color:#fff;background:var(--accent);border-radius:20px;padding:4px 13px;margin-left:12px;vertical-align:middle;letter-spacing:.03em;box-shadow:0 2px 6px rgba(22,104,200,.22);white-space:nowrap}
+.pn-right{margin-left:auto;display:flex;gap:14px;flex-wrap:wrap;font-size:12px;color:var(--ink-3)}
+.pn-right a{color:var(--blue);border-bottom:1px dashed var(--line)}
+.pn-right a:hover{border-color:var(--blue)}
+.pn-right .disabled{color:var(--ink-3);opacity:.5}
+.homebar{margin-top:12px;background:var(--gold-soft);border:1px solid #efe4c6;border-radius:5px;padding:10px 14px;font-size:12.5px;color:#7a6320;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.homebar a{color:var(--accent);font-weight:600;border-bottom:1px solid var(--accent)}
+.summary{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:4px;padding:18px 20px;margin:14px 0 24px;box-shadow:var(--shadow)}
+.summary .label{font-size:11px;letter-spacing:.2em;color:var(--accent);font-weight:600}
+.summary p{font-family:var(--serif);font-size:16px;line-height:1.85;margin-top:6px}
+.tabs{display:flex;gap:4px;border-bottom:1px solid var(--line);margin-bottom:22px}
+.tab{appearance:none;background:none;border:none;border-bottom:2px solid transparent;padding:11px 20px;font-size:15px;font-family:var(--sans);color:var(--ink-2);cursor:pointer;transition:.18s;display:flex;align-items:center;gap:8px}
+.tab:hover{color:var(--ink)}
+.tab.active{color:var(--accent);border-bottom-color:var(--accent);font-weight:600}
+.tab .num{font-size:11px;background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:0 7px;color:var(--ink-3)}
+.panel{display:none;animation:fade .3s ease}
+.panel.active{display:block}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.sec-intro{display:flex;align-items:baseline;gap:14px;margin:4px 0 16px}
+.sec-intro .big{font-family:var(--serif);font-size:26px;font-weight:700}
+.sec-intro .sub{font-size:12px;color:var(--ink-3)}
+.sec-intro .rule{flex:1;height:1px;background:var(--line)}
+.news{display:grid;grid-template-columns:40px 1fr;gap:16px;padding:18px 8px;border-bottom:1px solid var(--line)}
+.news .idx{font-family:var(--serif);font-size:29px;font-weight:700;color:var(--line);line-height:1}
+.cat{display:inline-block;font-size:11px;letter-spacing:.05em;padding:2px 9px;border-radius:3px;font-weight:600}
+.cat-财经,.cat-融资{background:var(--gold-soft);color:var(--gold)}.cat-科技,.cat-技术{background:var(--blue-soft);color:var(--blue)}.cat-民生,.cat-订单量产{background:var(--green-soft);color:var(--green)}.cat-体育,.cat-产品发布{background:var(--purple-soft);color:var(--purple)}.cat-娱乐,.cat-观点{background:var(--accent-soft);color:var(--accent)}.cat-航天,.cat-政策{background:var(--green-soft);color:var(--green)}.cat-时政{background:var(--accent-soft);color:var(--accent)}
+.src-links{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.src-links a{color:var(--blue);border-bottom:1px dashed var(--line);font-size:11.5px}
+.src-links a:hover{border-color:var(--blue)}
+.extra-box{background:var(--gold-soft);border:1px solid #efe4c6;border-radius:5px;padding:12px 16px;margin:16px 0;font-size:12.5px;color:#6d5820}
+.extra-box h4{font-family:var(--serif);font-size:15px;margin-bottom:6px;color:#5a4818}
+.extra-box ol,.extra-box ul{margin:4px 0 0 18px;line-height:1.8}
+.extra-box li{margin:2px 0}
+.news h3{font-family:var(--serif);font-size:19px;line-height:1.5;font-weight:700;margin:8px 0 6px}
+.news p{font-size:14px;color:var(--ink-2);line-height:1.8}
+.news .foot{margin-top:9px;display:flex;align-items:center;gap:9px;flex-wrap:wrap;font-size:11.5px;color:var(--ink-3)}
+.news .foot .tag{background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:1px 9px}
+.qa-wrap{background:var(--surface);border:1px solid var(--line);border-radius:8px;box-shadow:var(--shadow);padding:18px 22px}
+.qa-wrap h2{font-family:var(--serif);font-size:22px;margin-bottom:4px}
+.qa-tip{font-size:12px;color:var(--ink-3);margin-bottom:16px}
+.qa-item{padding:14px 0;border-top:1px dashed var(--line)}
+.qa-q{font-weight:600;font-size:15px;display:flex;gap:10px;align-items:flex-start}
+.qn{color:var(--accent);font-size:12px;flex:0 0 auto;margin-top:3px}
+.qa-a{display:flex;gap:10px;margin-top:8px;color:var(--ink-2);font-size:14px;line-height:1.8}
+.an{flex:0 0 auto;width:20px;height:20px;border-radius:5px;background:var(--accent);color:#fff;font-size:11px;display:flex;align-items:center;justify-content:center;margin-top:2px}
+.arch-head{padding:22px 0 8px}
+.arch-head h2{font-family:var(--serif);font-size:27px}
+.arch-head p{font-size:12px;color:var(--ink-3);margin-top:4px}
+.arch-item{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:16px 18px;margin:12px 0;box-shadow:var(--shadow)}
+.arch-item .arch-date{font-family:var(--serif);font-size:19px;font-weight:700;display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.arch-item .arch-date a:hover{color:var(--accent)}
+.arch-item .arch-date small{font-family:var(--sans);font-size:12px;color:var(--ink-3);font-weight:400}
+.badge-new{font-family:var(--sans);font-size:10px;background:var(--accent);color:#fff;border-radius:20px;padding:2px 8px;font-weight:600;letter-spacing:.05em}
+.arch-item .arch-sum{font-size:13.5px;color:var(--ink-2);line-height:1.75;margin:8px 0 10px}
+.arch-item .arch-meta{display:flex;align-items:center;gap:12px;flex-wrap:wrap;font-size:11.5px;color:var(--ink-3)}
+.arch-item .arch-links{margin-left:auto;display:flex;gap:12px}
+.arch-item .arch-links a{color:var(--blue);border-bottom:1px dashed var(--line)}
+.arch-item .arch-links a:hover{border-color:var(--blue)}
+.empty{text-align:center;color:var(--ink-3);padding:40px 0}
+footer{margin-top:50px;padding:24px 0 40px;border-top:3px double var(--ink);font-size:12px;color:var(--ink-3);line-height:1.9}
+footer .row{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+@media(max-width:640px){.brand h1{font-size:34px}.news{grid-template-columns:26px 1fr;gap:10px;padding:14px 2px}.news .idx{font-size:21px}.news h3{font-size:17px}.tab{padding:10px 12px;font-size:14px}.qa-wrap{padding:14px}.arch-item .arch-links{margin-left:0}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="masthead">
+    <div class="topline"><span>每日热点 · 早晚上新</span><span>往期回顾 · 第 035 期</span></div>
+    <div class="brand">
+      <h1><a href="index.html">热点早晚报</a></h1>
+      <div class="en">Morning &amp; Evening Brief</div>
+      <div class="tagline">人形机器人与具身智能 · 每日早班快讯与晚班全景</div>
+    </div>
+    <div class="metaline">
+      <span class="live"><i></i>每日更新</span>
+      <span>最近更新：2026-12-25 09:43</span>
+      <span>已收录 35 天</span>
+      <span class="navlinks"><a href="index.html">首页</a><a href="archive.html">目录</a></span>
+    </div>
+  </header>
+
+  <nav class="pagenav">
+    <div class="datechip">2026 年 12 月 25 日<small>星期五</small><span class="compiled-badge">整理 2026-12-25 09:42</span></div>
+    <div class="pn-right">
+      <a href="2026-12-24.html">← 更早一期 · 12月24日</a>
+      <span class="disabled">已是最新 →</span>
+      <a href="archive.html">全部期数 →</a>
+    </div>
+  </nav>
+
+  
+
+  <section class="summary">
+    <div class="label">今 日 速 览</div>
+    <p>国标组织落地与谐波涨价同日，商业场景和分拣效率同步交账。</p>
+    <div style="margin-top:10px;font-size:11.5px;color:var(--ink-3)">关键词 · 政策标准·补漏 · 12-25（新华社披露/近日成立） · 订单与量产·补漏 · 12-25（早报刊发） · 订单与量产 · 12-24（证券日报消息）/12-25 01:00（专访刊发）</div>
+  </section>
+
+  <div class="tabs" role="tablist">
+    <button class="tab active" data-panel="morning" role="tab">早班快讯<span class="num">12</span></button>
+    <button class="tab" data-panel="evening" role="tab">晚班全景<span class="num">0</span></button>
+    <button class="tab" data-panel="qa" role="tab">热点问答<span class="num">3</span></button>
+    <button class="tab" data-panel="verify" role="tab">核实与跟踪<span class="num">17</span></button>
+  </div>
+
+  <section class="panel active" id="panel-morning">
+    <div class="sec-intro"><span class="big">早班快讯</span><span class="sub">具身智能领域，隔夜与今晨的重要动态</span><span class="rule"></span></div>
+    
+    <article class="news">
+      <div class="idx">01</div>
+      <div>
+        <span class="cat cat-科技">政策标准·补漏</span>
+        <span style="font-size:11px;color:var(--ink-3);margin-left:8px">12-25（新华社披露/近日成立）</span>
+        <h3>全国机器人标准化技术委员会人形机器人分技术委员会成立，将急用先行加快重点标准供给</h3>
+        <p>新华社 12 月 25 日报道，记者从工业和信息化部装备工业一司获悉，全国机器人标准化技术委员会人形机器人分技术委员会近日举行成立仪式。分技术委员会将坚持急用先行，加快重点标准供给，以标准引领技术创新、规范产品研制、支撑规模化应用；并深度参与国际标准制定，促进技术成果转化为国际标准，推动中外标准衔接互认，支撑人形机器人产业国际化发展。此为 12-24 晚班全景&quot;明日跟踪&quot;第 4 项及 12-24 早班&quot;明日关注&quot;第 2 项所跟踪的全国人形机器人分技术委员会（SAC/TC591/SC5）进展补漏，与 12 月 18 日九部门发布的《国家人形机器人产业标准体系建设指南（2026 版）》形成组织承接（工信部与新华社口径，成立仪式确切日期、委员名单与首批立项清单未公布）。 【关注点】标准指南从文件走向常设技术组织，后续具体标准起草、试验验证与国际互认有了承接主体，但首批立项清单仍需等待。</p>
+        <div class="foot"><span class="src-links"><span class="src">来源 ·</span> <a href="https://www.news.cn/tech/20261225/0442404cc07d468595354d54b076ea11/c.html" target="_blank" rel="noopener noreferrer">新华社</a></span><span class="tag">政策标准·补漏</span><span class="tag">12-25（新华社披露/近日成立）</span></div>
+      </div>
+    </article>
+    <article class="news">
+      <div class="idx">02</div>
+      <div>
+        <span class="cat cat-科技">订单与量产·补漏</span>
+        <span style="font-size:11px;color:var(--ink-3);margin-left:8px">12-25（早报刊发）</span>
+        <h3>上证报：人形机器人需求带动谐波减速器已涨价，机构称新签订单一定幅度涨价、设备交期 10 至 12 个月</h3>
+        <p>12 月 25 日《上海证券报》&quot;上证早知道&quot;刊发产业情报，上证资讯从多家机器人公司获悉，近半年来由于人形机器人和 AI 需求快速增长，带动整个上游需求增加，包括谐波减速器在内的自动化供应链货期和价格都较为紧张，谐波减速器已涨价。长江证券认为，谐波产品线从谐波自身到前道产品，在近期新签订单中实现一定幅度涨价，为 Optimus 核心零部件单品中率先涨价的品类；谐波在传统领域年需求 500 万套至 600 万套，按马斯克规划年产 100 万台 Optimus 将新增 1400 万个谐波需求、较原有需求增长 2 至 3 倍，谐波设备以海外为主、最新交期 10 个月至 12 个月，预计 2027 年具备充足设备、ODI 额度与成熟工人的供应商有望提升份额。证券时报·券商中国、21 世纪经济报道盘前情报同日转载。此为 12-24 晚班全景&quot;明日跟踪&quot;第 2 项&quot;谐波减速器涨价传闻是否出现公司公告佐证&quot;的新进展补漏（媒体走访与机构测算口径，未见上市公司涨价公告）。 【关注点】零部件涨价与交期拉长是整机需求放量的上游侧信号，但当前仍是媒体走访与券商测算，需以厂商订单和公告验证涨价幅度与持续性。</p>
+        <div class="foot"><span class="src-links"><span class="src">来源 ·</span> <a href="https://www.cnstock.com/commonDetail/847425" target="_blank" rel="noopener noreferrer">上海证券报·中国证券网</a>、<a href="https://www.sfccn.com/2026/12-25/3OMDE1MjBfMjM1MDE3OQ.html" target="_blank" rel="noopener noreferrer">券商中国</a>、<a href="https://forex.eastmoney.com/a/202612253963967785.html" target="_blank" rel="noopener noreferrer">21世纪经济报道（东方财富转载）</a></span><span class="tag">订单与量产·补漏</span><span class="tag">12-25（早报刊发）</span></div>
+      </div>
+    </article>
+    <article class="news">
+      <div class="idx">03</div>
+      <div>
+        <span class="cat cat-订单量产">订单与量产</span>
+        <span style="font-size:11px;color:var(--ink-3);margin-left:8px">12-24（证券日报消息）/12-25 01:00（专访刊发）</span>
+        <h3>优必选与茉莉奶白共建全球首家机器人茶饮旗舰店，计划 12 月 28 日按商业门店模式开业</h3>
+        <p>12 月 24 日证券日报消息、12 月 25 日 1 时中国基金报专访披露，深圳市茉莉奶白餐饮管理有限公司与优必选联合打造的全球首家茉莉奶白具身智能机器人茶饮旗舰店计划于 12 月 28 日正式开业，采用优必选及商业生态公司优海创新提供的具身智能机器人茶饮一站式解决方案：商用人形机器人 Walker C1 负责迎宾接待与空间导览，超仿生人形机器人 U1 Pro 负责情感交互，饮品制作环节由 3 台机械臂承接标准化生产工序，门店运营团队负责物料补给、设备运维、异常处置与复杂客户沟通，并按正常商业门店模式运营且提供外卖服务。优必选 CFO 兼董秘张钜表示，预计 2027 年工业场景部分岗位有望实现规模化收入，商业服务场景有望打开新的市场空间（企业与受访者口径，机器人部署台数、制茶节拍、单机工作时长与门店收入未披露）。 【关注点】从工业产线、展演切入按正常商业门店运营的茶饮服务，是把机器人放进真实付费场景的尝试；但&quot;纯商业化门店&quot;能否跑通节拍与成本账仍待开业后运营数据。</p>
+        <div class="foot"><span class="src-links"><span class="src">来源 ·</span> <a href="https://dy.163.com/article/LEV4AB420530NLC9.html" target="_blank" rel="noopener noreferrer">中国基金报（网易转载）</a>、<a href="https://finance.eastmoney.com/a/202612253964142254.html" target="_blank" rel="noopener noreferrer">证券日报（财闻/东方财富转载）</a></span><span class="tag">订单与量产</span><span class="tag">12-24（证券日报消息）/12-25 01:00（专访刊发）</span></div>
+      </div>
+    </article>
+    <article class="news">
+      <div class="idx">04</div>
+      <div>
+        <span class="cat cat-订单量产">订单与量产</span>
+        <span style="font-size:11px;color:var(--ink-3);margin-left:8px">12-24 晚间（报道）</span>
+        <h3>乐聚发布快递分拣生态解决方案，称人形机器人最高节拍达 2307 件/小时</h3>
+        <p>12 月 24 日晚间至 12 月 25 日早间报道，深圳乐聚机器人发布人形机器人快递分拣生态解决方案，称人形&quot;快递分拣助手&quot;最高可实现 2307 件/小时的作业节拍，折合约 1.56 秒完成一件包裹的识别、定位、抓取、转运与放置，并称全品类不挑件、可在 95 厘米窄位作业、左右各 180 度作业，适配顶扫、五面扫、六面扫；方案配合与杭州黑漫科技联合研发的可变构灵巧手，可在同一套硬件上切换双指捏取、内撑抓取、包络抓握、双手抱持等 7+N 种抓取形态，无需换末端适配更多 SKU。报道对照称，Figure 今年 5 月分拣直播三台机器人累计分拣 24.9 万件、平均约 3 秒一件，折合 1200 件/小时出头，低于国内快递产线 1800 件/小时的标准（企业与媒体整理口径，测试场地、连续运行时长、抽检品类与第三方验收未披露）。 【关注点】把人形机器人效率直接对标快递产线班次节拍，比演示视频更接近采购方的 ROI 算法；但 2307 件/小时为厂商方案口径，尚缺连续整班与长尾件验收数据。</p>
+        <div class="foot"><span class="src-links"><span class="src">来源 ·</span> <a href="https://www.dutenews.com/n/article/60155519" target="_blank" rel="noopener noreferrer">读特新闻</a>、<a href="https://so.html5.qq.com/page/real/search_news?docid=70000021_2156b2db34296652" target="_blank" rel="noopener noreferrer">腾讯新闻（行业稿）</a></span><span class="tag">订单与量产</span><span class="tag">12-24 晚间（报道）</span></div>
+      </div>
+    </article>
+    <article class="news">
+      <div class="idx">05</div>
+      <div>
+        <span class="cat cat-科技">政策标准·补漏</span>
+        <span style="font-size:11px;color:var(--ink-3);margin-left:8px">12-25 07:09（刊发/近日座谈）</span>
+        <h3>标准指南编制细节披露：127 条征求意见逐条论证，世界模型、通用模型与智能中间层写入正式版</h3>
+        <p>12 月 25 日 7 时 9 分《21 世纪经济报道》刊发专题报道，披露工信部人形机器人与具身智能标准化技术委员会（TC8）专题座谈会及编制过程新细节：今年 8 月 24 日工信部公开征求意见后，编制组对 127 条意见逐条研判、分类和论证，此前征求意见稿未纳入的世界模型、通用模型经科研专家建议后写入正式版本；《指南》将标准体系划分为基础共性、类脑与智算、肢体与部组件、整机与系统、应用、安全伦理六大板块、覆盖 50 个方向，并专门设置智能中间层标准，涉及模型预测输出与执行模组之间的标准化连接。TC8 主任委员谢少锋称《指南》发布标志我国人形机器人与具身智能产业已形成&quot;中国方案&quot;，副主任委员兼秘书长梁靓、副主任委员江磊与彭志辉、委员臧家炜分别就标准开放性、数据互操作性与连续班次考核发言；江磊建议梳理应用企业问题清单对应六大板块研究，并称未来三至五年有望出现一批率先落地的重点应用场景（标委会受访与政策解读口径，首批标准立项清单未公布）。此为 12-24 晚班&quot;明日跟踪&quot;第 4 项标准落地线索的补漏。 【关注点】智能中间层与数据互操作性被写入标准框架，直接关系到厂商接入、更换大模型的成本与训练场数据能否跨本体复用，是产业链分工的关键接口。</p>
+        <div class="foot"><span class="src-links"><span class="src">来源 ·</span> <a href="https://field.10jqka.com.cn/20261225/c683255066.shtml" target="_blank" rel="noopener noreferrer">21世纪经济报道（同花顺财经转载）</a>、<a href="https://m.21jingji.com/article/20261225/6fbc4404d81aa3c18c8c4c81c2f03bea.html" target="_blank" rel="noopener noreferrer">21世纪经济报道（官网）</a></span><span class="tag">政策标准·补漏</span><span class="tag">12-25 07:09（刊发/近日座谈）</span></div>
+      </div>
+    </article>
+    <article class="news">
+      <div class="idx">06</div>
+      <div>
+        <span class="cat cat-科技">订单与合作·补漏</span>
+        <span style="font-size:11px;color:var(--ink-3);margin-left:8px">12-24 20:36（披露/12-23 签署）</span>
+        <h3>全国首个&quot;文旅具身智能联合实验室&quot;在京启动，银河通用与中央文化和旅游管理干部学院签框架协议</h3>
+        <p>12 月 24 日 20 时 36 分金融界、新浪财经 7×24 快讯披露，中央文化和旅游管理干部学院与北京银河通用机器人有限公司在京签署《合作框架协议》，现场交换协议并宣告全国首个以&quot;具身智能+文旅&quot;命名的联合实验室正式启动；中央文化和旅游管理干部学院领导、银河通用创始人兼首席技术官王鹤、合伙人兼副总裁栾青、政府事务副总裁曾辉等出席。报道称此举标志&quot;人工智能+文旅&quot;从政策文本迈入国家级验证场（双方合作框架协议与媒体口径，具体落地场景、机器人台数、投入金额与验收指标未披露）。此项于 12-24 20:00 后披露，为 12-24 晚班全景未纳入的窗口内补漏。 【关注点】文旅是具身智能由工业向服务业延伸的新入口，国家级干部培训与政策研究机构参与有望提供场景与标准验证，但框架协议距离采购落地仍有距离。</p>
+        <div class="foot"><span class="src-links"><span class="src">来源 ·</span> <a href="http://finance.sina.com.cn/7x24/2026-12-24/doc-inkffwtq1204150.shtml" target="_blank" rel="noopener noreferrer">新浪财经 7×24</a>、<a href="https://m.jrj.com.cn/madapter/24h/2026/12/24203659640463.shtml" target="_blank" rel="noopener noreferrer">金融界 7×24</a></span><span class="tag">订单与合作·补漏</span><span class="tag">12-24 20:36（披露/12-23 签署）</span></div>
+      </div>
+    </article>
+    <article class="news">
+      <div class="idx">07</div>
+      <div>
+        <span class="cat cat-产品发布">产品发布</span>
+        <span style="font-size:11px;color:var(--ink-3);margin-left:8px">12-25（早报刊发/模型卡披露）</span>
+        <h3>商汤开源连续多目标导航多模态模型 NavInOne-8B，基于约 1303 万条样本训练</h3>
+        <p>12 月 25 日《AI 早班车》援引商汤在 Hugging Face 发布的模型卡称，商汤开源 NavInOne-8B，这是一款面向连续多目标导航任务的多模态模型，基于约 1303 万条样本训练，开发者可获取模型权重并参考代码进行评测（模型卡与早报口径，确切开源日期、真机导航成功率与评测基准未披露）。 【关注点】连续多目标导航是移动操作与移动抓取的前置能力，权重开放有助于降低本体厂商的导航研发门槛；但模拟评测到真机成功率仍需独立验证。</p>
+        <div class="foot"><span class="src-links"><span class="src">来源 ·</span> <a href="https://finance.eastmoney.com/a/202612253963965189.html" target="_blank" rel="noopener noreferrer">凤凰网科技·AI早班车（东方财富转载）</a></span><span class="tag">产品发布</span><span class="tag">12-25（早报刊发/模型卡披露）</span></div>
+      </div>
+    </article>
+    <article class="news">
+      <div class="idx">08</div>
+      <div>
+        <span class="cat cat-技术">技术论文</span>
+        <span style="font-size:11px;color:var(--ink-3);margin-left:8px">12-24（披露）</span>
+        <h3>脑虎科技披露&quot;三全&quot;运动脑机接口临床进展：植入超 1 万小时后高位截瘫患者借外骨骼机器人连续行走</h3>
+        <p>12 月 24 日，脑虎科技披露其自主研发的全植入、全无线、全功能（&quot;三全&quot;）运动脑机接口临床研究最新进展：首位接受该系统植入的高位截瘫患者已实现左右腿独立脑控，并借助外骨骼机器人连续行走；此前该患者已能通过脑机接口自主操控数字设备、机器人、机械臂及轮椅。据公司披露，该设备于 2025 年 10 月植入，累计在体时长已超 1 万小时（企业临床进展口径，单病例样本，未披露连续行走距离、步态稳定性指标与同行评审论文）。 【关注点】脑机接口与外骨骼机器人联动把&quot;意图解码—机械执行&quot;闭环推到人体临床场景，但单病例超万小时在体数据尚不足以支撑规模化结论。</p>
+        <div class="foot"><span class="src-links"><span class="src">来源 ·</span> <a href="https://www.163.com/dy/article/LF0179H905118I96.html" target="_blank" rel="noopener noreferrer">黑马早报（网易转载）</a>、<a href="https://news.qq.com/rain/a/20261225A054CU00" target="_blank" rel="noopener noreferrer">腾讯新闻·科技早报</a></span><span class="tag">技术论文</span><span class="tag">12-24（披露）</span></div>
+      </div>
+    </article>
+    <article class="news">
+      <div class="idx">09</div>
+      <div>
+        <span class="cat cat-科技">融资·补漏</span>
+        <span style="font-size:11px;color:var(--ink-3);margin-left:8px">12-24（券商数据统计披露）</span>
+        <h3>优艾智合港股招股获超 157 倍认购，申购金额超 44 亿港元，预计 12 月 30 日挂牌</h3>
+        <p>12 月 24 日券商数据统计（截至 12 月 23 日 18 时）并经 12 月 25 日前瞻全球产业早报等汇总，优艾智合机器人（03671.HK）香港公开发售申购倍数超 157 倍、申购金额超 44 亿港元；本次全球发售 3473.36 万股 H 股，发售价每股 16.20 港元，每手 200 股，预期 12 月 30 日在港交所挂牌。公司为港股 18C 特专科技公司，是移动操作机器人解决方案提供商，核心为高泛化 AI 模型 MAIC 及涵盖人形机器人在内的多形态机器人，已落地半导体、能源化工、锂电及 3C 等行业，按 2025 年收入计位列全球工业移动操作机器人厂商第一（券商统计与企业口径，最终认购倍数以港交所配发结果为准）。此为 12-22 早班&quot;优艾智合港股招股&quot;之后的认购进展补漏。 【关注点】工业移动操作机器人一级/二级市场热度回升，但超额认购反映资金预期，上市后二级表现与订单兑现仍需分开评估。</p>
+        <div class="foot"><span class="src-links"><span class="src">来源 ·</span> <a href="https://gu.qq.com/resources/shy/news/detail-v2/index.html?t=1#/index?_tentrees_trans=0&amp;id=SN2026122410563697714d39" target="_blank" rel="noopener noreferrer">证券时报·券商数据（腾讯自选股）</a>、<a href="https://t.qianzhan.com/caijing/detail/261225-d76c4f73.html" target="_blank" rel="noopener noreferrer">前瞻全球产业早报</a></span><span class="tag">融资·补漏</span><span class="tag">12-24（券商数据统计披露）</span></div>
+      </div>
+    </article>
+    <article class="news">
+      <div class="idx">10</div>
+      <div>
+        <span class="cat cat-科技">融资·补漏</span>
+        <span style="font-size:11px;color:var(--ink-3);margin-left:8px">12-24（宣布）</span>
+        <h3>室内外配送机器人企业行之途完成 Pre-A 轮融资，股权加债权融资规模超 6000 万元</h3>
+        <p>12 月 24 日，江苏行之途智能科技有限公司宣布完成 Pre-A 轮融资，投资方为中汇金资本；结合同期相关融资支持，公司本阶段股权加债权融资规模超 6000 万元，资金将主要用于室内外配送机器人研发、智能调度系统升级、社区场景拓展及规模化交付体系建设。另有简报汇总称其日均配送 18 万单、计划 2027 年形成 1 万台产能（企业宣布与第三方汇总口径，日均单量与产能规划未见一手公告核验）。此项为 12-24 晚班全景未纳入的窗口内融资补漏。 【关注点】配送机器人以真实日单量与规模化交付体系融资，与整机人形的估值叙事形成对照，但&quot;股权+债权&quot;合计口径需拆分看待。</p>
+        <div class="foot"><span class="src-links"><span class="src">来源 ·</span> <a href="https://www.163.com/dy/article/LF0179H905118I96.html" target="_blank" rel="noopener noreferrer">黑马早报（网易转载）</a>、<a href="http://www.earlytip.com/" target="_blank" rel="noopener noreferrer">EarlyTip 每日简报</a></span><span class="tag">融资·补漏</span><span class="tag">12-24（宣布）</span></div>
+      </div>
+    </article>
+    <article class="news">
+      <div class="idx">11</div>
+      <div>
+        <span class="cat cat-科技">政策标准·补漏</span>
+        <span style="font-size:11px;color:var(--ink-3);margin-left:8px">12-23（印发）/12-24—12-25（刊发）</span>
+        <h3>长沙印发推动具身智能产业发展八项举措，2027 年 1 月 1 日起施行</h3>
+        <p>长沙晚报 12 月 24 日报道、星辰在线 12 月 25 日刊发，长沙市工业和信息化局、长沙市财政局于 12 月 23 日联合印发《长沙市推动具身智能产业发展若干措施》，围绕&quot;人工智能+制造&quot;融合主线，从技术攻关、产业落地、生态支撑三个维度推出八项举措：支持组建创新联合体攻关具身智能专用芯片、大模型、控制系统、关键材料与核心零部件；建设市级算力综合服务平台；鼓励具身智能首台（套）首购首试首用，支持在工业制造、应急安全、居家养老、医疗护理、文旅消费等领域打造应用场景；设立科技成果转化概念验证专项资金，鼓励保险公司开发科技保险专属产品并对投保企业给予保费补贴。政策将于 2027 年 1 月 1 日起正式施行，有效期 3 年（地方政策口径，奖补细则与预算规模未公布）。此项为 12-24 晚班全景未纳入的窗口内地方政策补漏。 【关注点】首购首试首用与科技保险保费补贴直指采购方试错成本，是地方把&quot;场景清单&quot;转为财政工具的具体尝试，落地效果取决于实施细则。</p>
+        <div class="foot"><span class="src-links"><span class="src">来源 ·</span> <a href="https://news.changsha.cn/cslb/html/111874/20261225/234769.shtml" target="_blank" rel="noopener noreferrer">星辰在线（长沙晚报）</a></span><span class="tag">政策标准·补漏</span><span class="tag">12-23（印发）/12-24—12-25（刊发）</span></div>
+      </div>
+    </article>
+    <article class="news">
+      <div class="idx">12</div>
+      <div>
+        <span class="cat cat-观点">人事观点</span>
+        <span style="font-size:11px;color:var(--ink-3);margin-left:8px">12-24 22:39（中文刊发/CleanTechnica 12-23 原文）</span>
+        <h3>美媒实探小鹏广州与宝马斯帕坦堡工厂：自动化路径分化，前者趋近独立运行、后者以机器人辅助工人</h3>
+        <p>凤凰网科技 12 月 24 日 22 时 39 分转述美国科技媒体 CleanTechnica 12 月 23 日报道，该媒体作者拉里·埃文斯在过去数月先后实地探访小鹏汽车广州工厂与宝马美国斯帕坦堡工厂，发现两者路径不同：小鹏广州工厂冲压与焊接环节几乎全自动化，机器人与生产设备&quot;更加独立地运行&quot;、仅需少量人员监控，总装环节人工主要集中在内饰与装饰件，超过 80% 的零部件由自动导引运输车（AGV）配送至产线；宝马斯帕坦堡工厂现场员工超过 1.1 万人，自动化设备更多扮演&quot;辅助者&quot;角色，如大型旋转装置托起车身调整高度与角度以便工人装配。埃文斯指出，宝马需在同一条产线混产燃油、混动、插混和纯电车型、装配灵活性要求更高，小鹏则主要生产纯电与增程车型；小鹏在质检环节仍保留相当规模人工判断（媒体实地观察口径，非两家公司官方公告）。 【关注点】为&quot;机器人独立顶岗&quot;与&quot;机器人给人打下手&quot;两条产线路线提供了同口径现场对照，提示自动化深度受混产柔性与质检要求约束，不能一概而论。</p>
+        <div class="foot"><span class="src-links"><span class="src">来源 ·</span> <a href="https://finance.eastmoney.com/a/202612253963965189.html" target="_blank" rel="noopener noreferrer">凤凰网科技·AI早班车（东方财富转载）</a>、<a href="https://tags.sina.com.cn/%E5%AE%9D%E9%A9%AC" target="_blank" rel="noopener noreferrer">新浪汽车快讯聚合</a></span><span class="tag">人事观点</span><span class="tag">12-24 22:39（中文刊发/CleanTechnica 12-23 原文）</span></div>
+      </div>
+    </article>
+  </section>
+
+  <section class="panel" id="panel-evening">
+    <div class="sec-intro"><span class="big">晚班全景</span><span class="sub">当日全天新增披露与趋势观察</span><span class="rule"></span></div>
+    <div class="empty">这一栏暂无内容（该时段简报尚未生成）</div>
+  </section>
+
+  <section class="panel" id="panel-qa">
+    <div class="qa-wrap"><h2>热点问答</h2><div class="qa-tip">以下问答根据当日收录的内容整理。</div>
+    <div class="qa-item">
+      <div class="qa-q"><span class="qn">Q1</span>全国机器人标准化技术委员会人形机器人分技术委员会成立，将急用先行加快重点标准供给，这件事具体是怎么回事？</div>
+      <div class="qa-a"><span class="an">A</span><div>新华社 12 月 25 日报道，记者从工业和信息化部装备工业一司获悉，全国机器人标准化技术委员会人形机器人分技术委员会近日举行成立仪式。分技术委员会将坚持急用先行，加快重点标准供给，以标准引领技术创新、规范产品研制、支撑规模化应用；并深度参与国际标准制定，促进技术成果转化为国际标准，推动中外标准衔接互认，支撑人形机器人产业国际化发展。此为 12-24 晚班全景&quot;明日跟踪&quot;第 4 项及 12-24 早班&quot;明日关注&quot;第 2 项所跟踪的全国人形机器人分技术委员会（SAC/TC591/SC5）进展补漏，与 12 月 18 日九部门发布的《国家人形机器人产业标准体系建设指南（2026 版）》形成组织承接（工信部与新华社口径，成立仪式确切日期、委员名单与首批立项清单未公布）。 【关注点】标准指南从文件走向常设技术组织，后续具体标准起草、试验验证与国际互认有了承接主体，但首批立项清单仍需等待。（来源：新华社）</div></div>
+    </div>
+    <div class="qa-item">
+      <div class="qa-q"><span class="qn">Q2</span>上证报：人形机器人需求带动谐波减速器已涨价，机构称新签订单一定幅度涨价、设备交期 10 至 12 个月，值得关注的原因是什么？</div>
+      <div class="qa-a"><span class="an">A</span><div>12 月 25 日《上海证券报》&quot;上证早知道&quot;刊发产业情报，上证资讯从多家机器人公司获悉，近半年来由于人形机器人和 AI 需求快速增长，带动整个上游需求增加，包括谐波减速器在内的自动化供应链货期和价格都较为紧张，谐波减速器已涨价。长江证券认为，谐波产品线从谐波自身到前道产品，在近期新签订单中实现一定幅度涨价，为 Optimus 核心零部件单品中率先涨价的品类；谐波在传统领域年需求 500 万套至 600 万套，按马斯克规划年产 100 万台 Optimus 将新增 1400 万个谐波需求、较原有需求增长 2 至 3 倍，谐波设备以海外为主、最新交期 10 个月至 12 个月，预计 2027 年具备充足设备、ODI 额度与成熟工人的供应商有望提升份额。证券时报·券商中国、21 世纪经济报道盘前情报同日转载。此为 12-24 晚班全景&quot;明日跟踪&quot;第 2 项&quot;谐波减速器涨价传闻是否出现公司公告佐证&quot;的新进展补漏（媒体走访与机构测算口径，未见上市公司涨价公告）。 【关注点】零部件涨价与交期拉长是整机需求放量的上游侧信号，但当前仍是媒体走访与券商测算，需以厂商订单和公告验证涨价幅度与持续性。（来源：上海证券报·中国证券网、券商中国、21世纪经济报道（东方财富转载））</div></div>
+    </div>
+    <div class="qa-item">
+      <div class="qa-q"><span class="qn">Q3</span>今天具身智能领域，优必选与茉莉奶白共建全球首家机器人茶饮旗舰店，计划 12 月 28 日按商业门店模式开业释放了什么信号？</div>
+      <div class="qa-a"><span class="an">A</span><div>12 月 24 日证券日报消息、12 月 25 日 1 时中国基金报专访披露，深圳市茉莉奶白餐饮管理有限公司与优必选联合打造的全球首家茉莉奶白具身智能机器人茶饮旗舰店计划于 12 月 28 日正式开业，采用优必选及商业生态公司优海创新提供的具身智能机器人茶饮一站式解决方案：商用人形机器人 Walker C1 负责迎宾接待与空间导览，超仿生人形机器人 U1 Pro 负责情感交互，饮品制作环节由 3 台机械臂承接标准化生产工序，门店运营团队负责物料补给、设备运维、异常处置与复杂客户沟通，并按正常商业门店模式运营且提供外卖服务。优必选 CFO 兼董秘张钜表示，预计 2027 年工业场景部分岗位有望实现规模化收入，商业服务场景有望打开新的市场空间（企业与受访者口径，机器人部署台数、制茶节拍、单机工作时长与门店收入未披露）。 【关注点】从工业产线、展演切入按正常商业门店运营的茶饮服务，是把机器人放进真实付费场景的尝试；但&quot;纯商业化门店&quot;能否跑通节拍与成本账仍待开业后运营数据。（来源：中国基金报（网易转载）、证券日报（财闻/东方财富转载））</div></div>
+    </div></div>
+  </section>
+
+  <section class="panel" id="panel-verify">
+    <div class="extra-box"><h4>待核实区（单一来源 / 口径未明）</h4><ol><li>全国人形机器人分技术委员会成立仪式确切日期、委员名单、秘书处承担单位与首批标准立项清单均未公布；新华社表述为&quot;近日&quot;，具体成立日待确认。</li><li>谐波减速器涨价幅度、具体涨价厂商及是否形成上市公司公告均未披露；长江证券&quot;新增 1400 万个谐波需求&quot;&quot;设备交期 10 至 12 个月&quot;为按马斯克规划的机构测算，非已实现订单，且 12-24 板块大涨与涨价消息存在时间先后关系。</li><li>优必选×茉莉奶白旗舰店计划 12 月 28 日开业，机器人部署台数、制茶节拍、单机连续工作时长、食品安全责任划分与门店收入均未披露；张钜&quot;预计 2027 年工业场景部分岗位实现规模化收入&quot;为预测口径，其&quot;估值锚转向订单、毛利及未来现金流&quot;演讲原始日期为 12-15（窗口外）。</li><li>乐聚快递分拣 2307 件/小时、约 1.56 秒/件、全品类不挑件、95 厘米窄位与左右各 180 度作业均为企业方案口径，未见测试场地、连续整班运行、抽检品类与第三方验收数据；Figure 24.9 万件、约 1200 件/小时为媒体对 5 月直播的折算，非同期同口径对照。</li><li>《指南》127 条意见逐条研判、六大板块 50 个方向及&quot;智能中间层标准&quot;为 TC8 标委会成员受访与政策解读口径，首批标准立项清单仍未公布。</li><li>全国首个&quot;文旅具身智能联合实验室&quot;为《合作框架协议》，具体验证场景、设备台数、投入金额与验收指标未披露；&quot;全国首个&quot;为双方表述，未见第三方认定。</li><li>商汤 NavInOne-8B 的约 1303 万条样本训练与权重开放来自 Hugging Face 模型卡及早报转述，确切开源日期、真机导航成功率与评测基准未披露（时间待确认）。</li><li>脑虎科技&quot;植入超 1 万小时、左右腿独立脑控、借助外骨骼机器人连续行走&quot;为企业披露的单病例临床进展，未给连续行走距离、步态稳定性指标与同行评审论文。</li><li>优艾智合超 157 倍认购、超 44 亿港元为券商截至 12-23 18 时的统计，不同平台孖展与超额认购估算口径差异较大（个别第三方站点给出 594 倍等显著不同的推算值），最终以港交所配发结果公告为准。</li><li>行之途 Pre-A 轮由中汇金资本投资、股权加债权合计超 6000 万元为公司宣布口径；&quot;日均配送 18 万单&quot;&quot;计划 2027 年形成 1 万台产能&quot;仅见 EarlyTip 汇总，未见一手公告核验。</li><li>长沙八项举措为地方政策口径，奖补比例、预算规模、首台（套）首购首试首用目录与科技保险保费补贴细则均未公布。</li><li>小鹏与宝马工厂对比系 CleanTechnica 作者数月走访的媒体观察稿，&quot;超过 80% 零部件由 AGV 配送&quot;&quot;宝马斯帕坦堡现场员工超 1.1 万人&quot;非两家公司公告口径。</li><li>12-24 晚班全景&quot;待核实区&quot;延续项：Figure &quot;The Loop&quot; 成功率与学习曲线、浙大 INTACT-Zero 完整代码与权重、亮源 LightManip-0 公测真机跨本体评测、苏度科技新一轮融资交割公告、拓普集团与真觉万象专项协议、瑞萨电子与 Atom 芯片规格及晶圆厂试点时间表，以及星源智累计融资 10 亿元、开普勒引入杭州柯林电气约 10% 股权、万凯新材与灵心巧手 1000 万元采购合同、RoboScience 京东前置仓 99%+ 成功率，截至本期 08:00 均未见新的一手披露。</li><li>时间待确认/窗口外（不列入核心）：小鹏副总裁于涛 12-25 回应顾宏地减持 200 万股所得用于认购机器人业务股份（具体发布时刻待确认）；经济通 12-25 称小鹏 IRON 预计 2027 年 1 月量产、较市场所指年底更新（与此前何小鹏&quot;计划 2027 年量产&quot;口径并存）；韩国 KNR Systems &quot;Super Humanoid&quot;（2.9 米/2 吨/双臂举升 600 公斤，12-25 中国机器人网复述&quot;近日&quot;公开原型）；越南宁平省公安厅 12-23 启用 CIVI AI 仿真女警政务机器人（12-25 07:00 转述）；顺德区与广东省具身智能科技有限公司 12-22 签署战略合作框架协议；中联重科 Z01 成为 2026 RCAP 亚太机器人世界杯长沙赛统一指定机型（12-21 新闻稿）；苏州灵猴机器人 B+ 轮（亿欧数据记录为 2026-04-30）；星尘智能与金马游乐&quot;机器人 MART&quot;千台级批量交付（原始报道为 2025-12-25，12-25 英文快讯为旧闻重发）；东方精工子公司东方元启已签约订单约 8300 万元（12-25 证券日报复述此前公告）。</li></ol></div>
+    <div class="extra-box"><h4>明日关注</h4><ol><li>关注 12 月 26 日（周六）全国人形机器人分技术委员会与 TC8 标委会是否公布委员名单、首批标准立项清单，以及长沙具身智能八项举措、山东首批省级训练场名单、北京 22 项团体标准的实施细则与编号。</li><li>关注 12 月 26 日（周六）谐波减速器涨价是否出现绿的谐波、中大力德等厂商订单或公告佐证，以及 12-25 至 27 日苏州第三届机器人+先进技术国际会议（ICRF2026）是否释放供应链与场景订单新进展。</li><li>关注 12 月 26 日（周六）前后 Figure &quot;The Loop&quot;、浙大 INTACT-Zero、亮源 LightManip-0 是否补发统一任务口径下的成功率与可复现代码/权重，以及优必选茉莉奶白旗舰店 12 月 28 日开业前的机器人部署与运营细节。</li></ol></div>
+  </section>
+
+  <footer>
+    <div class="row"><span>具身热点早晚报 · 内容摘编自公开媒体报道，来源可点击查看原文</span><span>2026 年 12 月 25 日</span></div>
+    <div class="row"><span>早班快讯 / 晚班全景每日自动更新 · 限定词按原文保留</span><span><a href="archive.html">历史目录</a> · 如有出入，以官方发布为准</span></div>
+  </footer>
+</div>
+<script>
+(function(){
+  var tabs=[].slice.call(document.querySelectorAll('.tab'));
+  var panels=[].slice.call(document.querySelectorAll('.panel'));
+  function show(name){
+    tabs.forEach(function(t){t.classList.toggle('active',t.getAttribute('data-panel')===name);});
+    panels.forEach(function(p){p.classList.toggle('active',p.id==='panel-'+name);});
+  }
+  tabs.forEach(function(t){t.addEventListener('click',function(){show(t.getAttribute('data-panel'));});});
+  var h=(location.hash||'').replace('#','');
+  if(h==='morning'||h==='evening'||h==='qa'||h==='verify') show(h);
+})();
+</script>
+</body>
+</html>
