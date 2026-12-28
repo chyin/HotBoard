@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="alternate icon" href="favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#1f4e79">
+<title>具身热点早晚报 · 2026-12-28 · 早班/晚班</title>
+<meta name="description" content="2026-12-28 人形机器人与具身智能简报，早班快讯 10 条、晚班全景 0 条，附原始新闻链接。">
+<style>
+:root{--paper:#f7f5f0;--surface:#fff;--ink:#1c1b19;--ink-2:#5c584f;--ink-3:#928d82;--line:#e8e3d9;--accent:#1668c8;--accent-soft:#e8f2fc;--gold:#a8812c;--gold-soft:#f7f0dd;--blue:#2f5d8a;--blue-soft:#e9f0f7;--green:#2f6b4f;--green-soft:#e7f2ec;--purple:#6b4a8c;--purple-soft:#f0eaf7;--shadow:0 1px 2px rgba(30,25,15,.04),0 8px 24px rgba(30,25,15,.05);--serif:"Songti SC","Noto Serif CJK SC","Source Han Serif SC",STSong,SimSun,serif;--sans:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei","Segoe UI",Roboto,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:15px;line-height:1.75;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:920px;margin:0 auto;padding:0 20px}
+header.masthead{padding:34px 0 0}
+.topline{display:flex;justify-content:space-between;font-size:12px;color:var(--ink-3);letter-spacing:.08em;border-top:3px double var(--ink);padding-top:10px}
+.brand{text-align:center;padding:18px 0 14px;border-bottom:1px solid var(--ink)}
+.brand h1{font-family:var(--serif);font-size:50px;letter-spacing:.18em;font-weight:700;line-height:1.1}
+.brand .en{font-size:11px;letter-spacing:.42em;color:var(--accent);margin-top:8px;text-transform:uppercase}
+.brand .tagline{font-size:13px;color:var(--ink-2);margin-top:12px}
+.metaline{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;font-size:12px;color:var(--ink-3);padding:10px 0;border-bottom:1px solid var(--line)}
+.live i{width:7px;height:7px;border-radius:50%;background:#3a9e63;display:inline-block;margin-right:6px}
+.metaline .navlinks{display:flex;gap:14px;margin-left:auto}
+.metaline .navlinks a{color:var(--ink-2);border-bottom:1px solid var(--line);padding-bottom:1px}
+.metaline .navlinks a:hover{color:var(--accent);border-color:var(--accent)}
+.pagenav{padding:20px 0 4px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.datechip{font-family:var(--serif);font-size:24px;font-weight:700}
+.datechip small{font-family:var(--sans);font-size:12px;color:var(--ink-3);font-weight:400;margin-left:8px}
+.compiled-badge{display:inline-block;font-family:var(--sans);font-size:12.5px;font-weight:700;color:#fff;background:var(--accent);border-radius:20px;padding:4px 13px;margin-left:12px;vertical-align:middle;letter-spacing:.03em;box-shadow:0 2px 6px rgba(22,104,200,.22);white-space:nowrap}
+.pn-right{margin-left:auto;display:flex;gap:14px;flex-wrap:wrap;font-size:12px;color:var(--ink-3)}
+.pn-right a{color:var(--blue);border-bottom:1px dashed var(--line)}
+.pn-right a:hover{border-color:var(--blue)}
+.pn-right .disabled{color:var(--ink-3);opacity:.5}
+.homebar{margin-top:12px;background:var(--gold-soft);border:1px solid #efe4c6;border-radius:5px;padding:10px 14px;font-size:12.5px;color:#7a6320;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.homebar a{color:var(--accent);font-weight:600;border-bottom:1px solid var(--accent)}
+.summary{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:4px;padding:18px 20px;margin:14px 0 24px;box-shadow:var(--shadow)}
+.summary .label{font-size:11px;letter-spacing:.2em;color:var(--accent);font-weight:600}
+.summary p{font-family:var(--serif);font-size:16px;line-height:1.85;margin-top:6px}
+.tabs{display:flex;gap:4px;border-bottom:1px solid var(--line);margin-bottom:22px}
+.tab{appearance:none;background:none;border:none;border-bottom:2px solid transparent;padding:11px 20px;font-size:15px;font-family:var(--sans);color:var(--ink-2);cursor:pointer;transition:.18s;display:flex;align-items:center;gap:8px}
+.tab:hover{color:var(--ink)}
+.tab.active{color:var(--accent);border-bottom-color:var(--accent);font-weight:600}
+.tab .num{font-size:11px;background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:0 7px;color:var(--ink-3)}
+.panel{display:none;animation:fade .3s ease}
+.panel.active{display:block}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.sec-intro{display:flex;align-items:baseline;gap:14px;margin:4px 0 16px}
+.sec-intro .big{font-family:var(--serif);font-size:26px;font-weight:700}
+.sec-intro .sub{font-size:12px;color:var(--ink-3)}
+.sec-intro .rule{flex:1;height:1px;background:var(--line)}
+.news{display:grid;grid-template-columns:40px 1fr;gap:16px;padding:18px 8px;border-bottom:1px solid var(--line)}
+.news .idx{font-family:var(--serif);font-size:29px;font-weight:700;color:var(--line);line-height:1}
+.cat{display:inline-block;font-size:11px;letter-spacing:.05em;padding:2px 9px;border-radius:3px;font-weight:600}
+.cat-财经,.cat-融资{background:var(--gold-soft);color:var(--gold)}.cat-科技,.cat-技术{background:var(--blue-soft);color:var(--blue)}.cat-民生,.cat-订单量产{background:var(--green-soft);color:var(--green)}.cat-体育,.cat-产品发布{background:var(--purple-soft);color:var(--purple)}.cat-娱乐,.cat-观点{background:var(--accent-soft);color:var(--accent)}.cat-航天,.cat-政策{background:var(--green-soft);color:var(--green)}.cat-时政{background:var(--accent-soft);color:var(--accent)}
+.src-links{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.src-links a{color:var(--blue);border-bottom:1px dashed var(--line);font-size:11.5px}
+.src-links a:hover{border-color:var(--blue)}
+.extra-box{background:var(--gold-soft);border:1px solid #efe4c6;border-radius:5px;padding:12px 16px;margin:16px 0;font-size:12.5px;color:#6d5820}
+.extra-box h4{font-family:var(--serif);font-size:15px;margin-bottom:6px;color:#5a4818}
+.extra-box ol,.extra-box ul{margin:4px 0 0 18px;line-height:1.8}
+.extra-box li{margin:2px 0}
+.news h3{font-family:var(--serif);font-size:19px;line-height:1.5;font-weight:700;margin:8px 0 6px}
+.news p{font-size:14px;color:var(--ink-2);line-height:1.8}
+.news .foot{margin-top:9px;display:flex;align-items:center;gap:9px;flex-wrap:wrap;font-size:11.5px;color:var(--ink-3)}
+.news .foot .tag{background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:1px 9px}
+.qa-wrap{background:var(--surface);border:1px solid var(--line);border-radius:8px;box-shadow:var(--shadow);padding:18px 22px}
+.qa-wrap h2{font-family:var(--serif);font-size:22px;margin-bottom:4px}
+.qa-tip{font-size:12px;color:var(--ink-3);margin-bottom:16px}
+.qa-item{padding:14px 0;border-top:1px dashed var(--line)}
+.qa-q{font-weight:600;font-size:15px;display:flex;gap:10px;align-items:flex-start}
+.qn{color:var(--accent);font-size:12px;flex:0 0 auto;margin-top:3px}
+.qa-a{display:flex;gap:10px;margin-top:8px;color:var(--ink-2);font-size:14px;line-height:1.8}
+.an{flex:0 0 auto;width:20px;height:20px;border-radius:5px;background:var(--accent);color:#fff;font-size:11px;display:flex;align-items:center;justify-content:center;margin-top:2px}
+.arch-head{padding:22px 0 8px}
+.arch-head h2{font-family:var(--serif);font-size:27px}
+.arch-head p{font-size:12px;color:var(--ink-3);margin-top:4px}
+.arch-item{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:16px 18px;margin:12px 0;box-shadow:var(--shadow)}
+.arch-item .arch-date{font-family:var(--serif);font-size:19px;font-weight:700;display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.arch-item .arch-date a:hover{color:var(--accent)}
+.arch-item .arch-date small{font-family:var(--sans);font-size:12px;color:var(--ink-3);font-weight:400}
+.badge-new{font-family:var(--sans);font-size:10px;background:var(--accent);color:#fff;border-radius:20px;padding:2px 8px;font-weight:600;letter-spacing:.05em}
+.arch-item .arch-sum{font-size:13.5px;color:var(--ink-2);line-height:1.75;margin:8px 0 10px}
+.arch-item .arch-meta{display:flex;align-items:center;gap:12px;flex-wrap:wrap;font-size:11.5px;color:var(--ink-3)}
+.arch-item .arch-links{margin-left:auto;display:flex;gap:12px}
+.arch-item .arch-links a{color:var(--blue);border-bottom:1px dashed var(--line)}
+.arch-item .arch-links a:hover{border-color:var(--blue)}
+.empty{text-align:center;color:var(--ink-3);padding:40px 0}
+footer{margin-top:50px;padding:24px 0 40px;border-top:3px double var(--ink);font-size:12px;color:var(--ink-3);line-height:1.9}
+footer .row{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+@media(max-width:640px){.brand h1{font-size:34px}.news{grid-template-columns:26px 1fr;gap:10px;padding:14px 2px}.news .idx{font-size:21px}.news h3{font-size:17px}.tab{padding:10px 12px;font-size:14px}.qa-wrap{padding:14px}.arch-item .arch-links{margin-left:0}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="masthead">
+    <div class="topline"><span>每日热点 · 早晚上新</span><span>往期回顾 · 第 038 期</span></div>
+    <div class="brand">
+      <h1><a href="index.html">热点早晚报</a></h1>
+      <div class="en">Morning &amp; Evening Brief</div>
+      <div class="tagline">人形机器人与具身智能 · 每日早班快讯与晚班全景</div>
+    </div>
+    <div class="metaline">
+      <span class="live"><i></i>每日更新</span>
+      <span>最近更新：2026-12-28 08:13</span>
+      <span>已收录 38 天</span>
+      <span class="navlinks"><a href="index.html">首页</a><a href="archive.html">目录</a></span>
+    </div>
+  </header>
+
+  <nav class="pagenav">
+    <div class="datechip">2026 年 12 月 28 日<small>星期一</small><span class="compiled-badge">整理 2026-12-28 08:12</span></div>
+    <div class="pn-right">
+      <a href="2026-12-27.html">← 更早一期 · 12月27日</a>
+      <span class="disabled">已是最新 →</span>
+      <a href="archive.html">全部期数 →</a>
+    </div>
+  </nav>
+
+  
+
+  <section class="summary">
+    <div class="label">今 日 速 览</div>
+    <p>宇树进欧洲车厂、优必选茶饮店开业，具身落地转向工位与数据账。</p>
+    <div style="margin-top:10px;font-size:11.5px;color:var(--ink-3)">关键词 · 订单与量产｜补漏 · 12-28 06:16（刊发；试点具体执行日期未披露） · 12-28（开业） · 人事观点｜补漏 · 12-28（早报披露） · 12-28 01:15 / 12-28 07:04（刊发）</div>
+  </section>
+
+  <div class="tabs" role="tablist">
+    <button class="tab active" data-panel="morning" role="tab">早班快讯<span class="num">10</span></button>
+    <button class="tab" data-panel="evening" role="tab">晚班全景<span class="num">0</span></button>
+    <button class="tab" data-panel="qa" role="tab">热点问答<span class="num">3</span></button>
+    <button class="tab" data-panel="verify" role="tab">核实与跟踪<span class="num">15</span></button>
+  </div>
+
+  <section class="panel active" id="panel-morning">
+    <div class="sec-intro"><span class="big">早班快讯</span><span class="sub">具身智能领域，隔夜与今晨的重要动态</span><span class="rule"></span></div>
+    
+    <article class="news">
+      <div class="idx">01</div>
+      <div>
+        <span class="cat cat-订单量产">订单与量产｜补漏</span>
+        <span style="font-size:11px;color:var(--ink-3);margin-left:8px">12-28 06:16（刊发；试点具体执行日期未披露）</span>
+        <h3>人民日报一线探访：两台宇树 G1-D 在西班牙诺瓦瑞斯汽车配件厂连续自主运行 60 分钟，示范 11 分钟学会首个抓取任务</h3>
+        <p>12 月 28 日 6 时 16 分《人民日报》第 17 版刊发一线探访：在西班牙塞塞尼亚，法国汽车零部件供应商诺瓦瑞斯的制造车间里，由法国系统集成商 Innov8 牵头，两台宇树 G1-D 轮式双臂人形机器人承担塑料注塑件识别、夹爪调整、抓取装箱与料箱短距搬运，整套动作连续自主运行 60 分钟，是欧洲汽车制造业生产现场首批人形机器人试点项目之一。G1-D 采用轮式底盘、可升降立柱与二指夹爪，依靠机身激光雷达、深度摄像头与本地 AI 计算模块无需联网独立决策，搬运导航由 Innov8 系统接管；借助法国 Bleu Robotics 快速学习软件，操作人员累计示范 11 分钟即教会首个抓取任务，背后是 4 个月工位流程、动线、导航与人机混线安全工程准备。Innov8 首席执行官博博表示希望转向&quot;机器人即服务&quot;模式，按任务量或工作时长收费（试点与企业口径，连续 60 分钟之外的节拍、良率、故障率、采购合同与商业订单均未披露，试点具体执行日期未披露）。此项补入 12-27 晚报待核实区第 24 条明确留存的窗口内线索。 【关注点】&quot;中国本体＋法国算法＋欧洲产线&quot;把评价尺度拉到连续自主运行与工程准备时长，但 60 分钟试点与按任务量付费的 RaaS 商业闭环之间仍隔着采购与复购验证。</p>
+        <div class="foot"><span class="src-links"><span class="src">来源 ·</span> <a href="https://world.people.com.cn/n1/2026/1228/c1002-40858736.html" target="_blank" rel="noopener noreferrer">人民日报（人民网）</a>、<a href="https://www.peopleapp.com/column/30053863097-500007848149" target="_blank" rel="noopener noreferrer">人民日报客户端</a>、<a href="https://paper.people.com.cn/rmrb/pc/content/202612/28/content_30200151.html" target="_blank" rel="noopener noreferrer">人民日报电子版</a>、<a href="https://www.163.com/dy/article/LF7DJDUG0514R9M0.html" target="_blank" rel="noopener noreferrer">网易转载</a></span><span class="tag">订单与量产｜补漏</span><span class="tag">12-28 06:16（刊发；试点具体执行日期未披露）</span></div>
+      </div>
+    </article>
+    <article class="news">
+      <div class="idx">02</div>
+      <div>
+        <span class="cat cat-订单量产">订单与量产｜补漏</span>
+        <span style="font-size:11px;color:var(--ink-3);margin-left:8px">12-28（开业）</span>
+        <h3>优必选×茉莉奶白全球首家具身智能机器人茶饮旗舰店 12 月 28 日在深圳机器人谷开业，四台机器人分工、三台机械臂约 2 分钟出一杯</h3>
+        <p>12 月 28 日，由茉莉奶白联手优必选打造的全球首家具身智能机器人茶饮旗舰店在深圳南山留仙洞机器人谷（优必选机器人大厦一楼）开业。据南方+及 12 月 24 日探营报道，店内四台机器人分工：商用人形 Walker C1 任礼遇接待官，超仿生人形 U1 Pro&quot;凌夜&quot;任店长并搭载 Resonance-LM 情感大模型，Cruzr 1S 任首席引流官，桌面级人形&quot;悟空&quot;负责趣味互动；优必选商业生态公司优海创新提供 3 台机械臂组成全自动化奶茶机，三臂全程独立完成一杯奶茶、时间控制在约 2 分钟，数字化平台记录作业流程。物料补给、设备运维、异常处置与复杂客户沟通仍由门店运营团队负责；门店按正常商业门店模式运营并提供外卖，目前由茉莉奶白负责运营。优必选 CFO 兼董秘张钜称&quot;它不是一个展示空间，它是一个纯商业化门店&quot;，并预计 2027 年人形机器人有望在部分工业岗位实现规模化收入（企业口径与预测，菜单、定价、实际出杯节拍、夜间营业与人工干预频次均未公布，能否复制取决于实际经营成效）。此项兑现 12-27 晚报明日跟踪第 1 项与 12-27 早班明日关注第 1 项。 【关注点】从产线上下料延伸到真实商业门店并按正常业态运营，机器人开始接受客流、节拍与连续运转的零售端检验，但&quot;约 2 分钟一杯&quot;和&quot;商业化门店&quot;目前仍是企业探营口径。</p>
+        <div class="foot"><span class="src-links"><span class="src">来源 ·</span> <a href="https://www.nfnews.com/content/16VLwOOqyr.html" target="_blank" rel="noopener noreferrer">南方+·圳好一周</a></span><span class="tag">订单与量产｜补漏</span><span class="tag">12-28（开业）</span></div>
+      </div>
+    </article>
+    <article class="news">
+      <div class="idx">03</div>
+      <div>
+        <span class="cat cat-观点">人事观点｜补漏</span>
+        <span style="font-size:11px;color:var(--ink-3);margin-left:8px">12-28（早报披露）</span>
+        <h3>月之暗面 Kimi 已正式组建约 10 人具身智能研究团队，购入机械臂与 3D 打印机并并行投入仿真与真机数据</h3>
+        <p>12 月 28 日财联社早报&quot;投资机会参考&quot;援引媒体报道：月之暗面（Kimi）已正式组建具身智能研究团队，人员多来自 Kimi 原多模态预训练团队，目前核心团队约 10 人，并有一名来自灵巧手公司舞肌科技的前算法研究员于近期加入。Kimi 已购入机械臂、3D 打印机并设立专门实验空间，测试通用大模型驱动机械臂完成书写、搬动物体等基础操作；数据方案同时投入仿真合成数据与真机采集两个方向（媒体报道口径，团队负责人、具体机型与产品化时间表未披露）。相较 12-27 晚报第 15 条&quot;月之暗面内部被曝吸纳相关人才&quot;，今日新增团队规模、人员来源与硬件投入细节，按补漏列出。 【关注点】继 MiniMax 开放具身岗位后，头部大模型公司以独立团队加真机实验空间切入物理 AI，通用模型与本体公司的&quot;大脑&quot;竞争开始进入组织与算力投入阶段。</p>
+        <div class="foot"><span class="src-links"><span class="src">来源 ·</span> <a href="https://www.cls.cn/detail/2573840" target="_blank" rel="noopener noreferrer">财联社早报</a>、<a href="https://www.163.com/dy/article/LF7HVV1805198CJN.html" target="_blank" rel="noopener noreferrer">网易转载财联社早报</a></span><span class="tag">人事观点｜补漏</span><span class="tag">12-28（早报披露）</span></div>
+      </div>
+    </article>
+    <article class="news">
+      <div class="idx">04</div>
+      <div>
+        <span class="cat cat-观点">人事观点｜补漏</span>
+        <span style="font-size:11px;color:var(--ink-3);margin-left:8px">12-28 01:15 / 12-28 07:04（刊发）</span>
+        <h3>同日两篇调查聚焦具身数据采集&quot;有效时长&quot;：时薪 35 元按甲方认定结算、清洗后不足 30% 数据可用</h3>
+        <p>12 月 28 日 1 时 15 分齐鲁晚报 A03 版刊发记者应聘体验：具身智能机器人数据采集员今年 9 月已正式纳入国家职业体系，受访公司挂牌时薪 35 元、零基础可做，但按&quot;有效时长&quot;而非工时结算，采集员一天干七八小时被认定有效的可能仅两三小时，视频先经服务方审核再由甲方抽检（20 条抽四五条），标准不清时投入再多也形不成有效数据；文中引述中国信通院《具身智能训练场研究报告（2026 年）》称实现&quot;ChatGPT 时刻&quot;至少需千万小时级有效数据，而全球可用高质量真实数据仅数十万至百万小时级，国务院发展研究中心测算我国具身智能市场 2030 年有望达 4000 亿元、2035 年突破万亿元。同日 7 时 04 分上观新闻《为机器人表演干活》特写记录安徽县城&quot;维修铺&quot;按剧本表演录制第一人称视频，有从业者称清洗后只剩不到 30% 数据可用于大模型，一天做五六小时有效率仅 20% 时到手不足 50 元，并引述行业估计需一亿小时真实数据（记者体验、受访者与机构测算口径，样本为个别采集点与受访企业，不代表全行业薪酬基准）。两项均为 12-27 晚报待核实区第 24 条明确留存的窗口线索，按补漏合并列出。 【关注点】具身数据的真实供给成本与有效率被摆到台面，&quot;有效时长&quot;由甲方认定的分包模式既压低采集单价，也直接制约模型训练质量，是 2027 年数据合规与劳动者保障绕不开的环节。</p>
+        <div class="foot"><span class="src-links"><span class="src">来源 ·</span> <a href="https://epaper.qlwb.com.cn/qlwb/content/20261228/ArticelA03002SA.htm" target="_blank" rel="noopener noreferrer">齐鲁晚报 A03 版</a>、<a href="https://finance.sina.com.cn/jjxw/2026-12-28/doc-inkfreux0483870.shtml" target="_blank" rel="noopener noreferrer">新浪财经转载（12-28 01:15）</a>、<a href="https://www.163.com/dy/article/LF7GAQH6055040N3.html" target="_blank" rel="noopener noreferrer">上观新闻（12-28 07:04，网易转载）</a>、<a href="https://www.jfdaily.com/staticsg/res/html/web/newsDetail.html?id=1231616" target="_blank" rel="noopener noreferrer">解放日报·上观新闻</a></span><span class="tag">人事观点｜补漏</span><span class="tag">12-28 01:15 / 12-28 07:04（刊发）</span></div>
+      </div>
+    </article>
+    <article class="news">
+      <div class="idx">05</div>
+      <div>
+        <span class="cat cat-订单量产">订单与量产｜补漏</span>
+        <span style="font-size:11px;color:var(--ink-3);margin-left:8px">12-28（公告披露；调研日 12-25）</span>
+        <h3>金禄电子披露人形机器人多部件 PCB 已量产，应用于国内及北美部分主流品牌</h3>
+        <p>12 月 28 日，金禄电子（301282）发布投资者关系活动记录表（公司于 12 月 25 日接受 9 家机构调研）：除一体化关节模组外，公司已在人形机器人大脑/小脑控制器、视觉传感器、电池 BMS、灵巧手、直线/旋转执行器等应用领域实现 PCB 量产，产品最终应用于国内及北美部分主流人形机器人品牌；客户包括部分涉足人形机器人的汽车产业链客户与 EMS 工厂，公司正接洽整机厂建立直接合作。公司同时强调，人形机器人行业尚处量产初期，该业务亦处起步阶段、营收占比较低，未对经营业绩构成重大影响，与相关客户合作初期订单的稳定性与可持续性存在较大不确定性（上市公司公告口径，客户名称、供货台数与金额未披露）。此项为 12-27 晚报未纳入的窗口内一手公告补漏。 【关注点】汽车 PCB 供应链正沿&quot;同源部件&quot;平滑切入人形机器人多个核心环节，但公司主动提示订单稳定性不确定，说明零部件放量仍依附于整机厂的实际排产节奏。</p>
+        <div class="foot"><span class="src-links"><span class="src">来源 ·</span> <a href="https://news.10jqka.com.cn/20261228/c683308377.shtml" target="_blank" rel="noopener noreferrer">同花顺财经（投资者关系活动记录表）</a>、<a href="https://news.qq.com/rain/a/20261228A04HJY00" target="_blank" rel="noopener noreferrer">腾讯新闻·券商观点速递</a></span><span class="tag">订单与量产｜补漏</span><span class="tag">12-28（公告披露；调研日 12-25）</span></div>
+      </div>
+    </article>
+    <article class="news">
+      <div class="idx">06</div>
+      <div>
+        <span class="cat cat-订单量产">订单与量产</span>
+        <span style="font-size:11px;color:var(--ink-3);margin-left:8px">12-28 06:30（披露；近日签约）</span>
+        <h3>珞奇机器人与德国斯蒂尔签署合作协议，联合研发无边界智能割草机器人</h3>
+        <p>12 月 28 日 6 时 30 分上海松江披露，松江企业珞奇机器人科技（上海）有限公司近日与德国园林工具制造商安德烈斯蒂尔动力工具有限公司签署合作协议，联合研发无边界智能割草机器人。按协议，珞奇提供软件与系统并协助样机阶段技术测试与验证，斯蒂尔负责产品制造并通过自有渠道销往欧美市场；产品融合卫星定位、摄像头与激光雷达，可识别草坪边界并绕开花坛与宠物，四驱机型配浮动刀盘与自适应底盘，可爬 38° 陡坡、跨越 6 厘米高障碍、适配最大 1 万平方米草坪。珞奇已推出三个系列，部分产品进入小批量试制，计划春节前后逐步量产，少量样机已送欧美市场测试（合作协议与企业口径，签约确切日期、采购金额、订单台数与定价未披露）。 【关注点】具身自主导航能力在庭院场景以&quot;软件＋老牌制造渠道&quot;分工出海，比人形整机更早接近消费级量产，但&quot;计划春节前后逐步量产&quot;仍属企业排期。</p>
+        <div class="foot"><span class="src-links"><span class="src">来源 ·</span> <a href="https://finance.sina.com.cn/wm/2026-12-28/doc-inkfrrkt0340239.shtml" target="_blank" rel="noopener noreferrer">上海松江（新浪财经转载）</a></span><span class="tag">订单与量产</span><span class="tag">12-28 06:30（披露；近日签约）</span></div>
+      </div>
+    </article>
+    <article class="news">
+      <div class="idx">07</div>
+      <div>
+        <span class="cat cat-产品发布">产品发布</span>
+        <span style="font-size:11px;color:var(--ink-3);margin-left:8px">12-28（启幕；年度盛典 12-29）</span>
+        <h3>首届智能机器人应用技能大展（成都站）12 月 28 日启幕，六场实景挑战成绩将于 29 日揭晓</h3>
+        <p>12 月 28 日至 29 日，智竞未来——首届智能机器人应用技能大展（成都站）暨年度盛典在成都天府国际会议中心举行。据成都商报，活动采取&quot;1+2&quot;架构，围绕医疗康养、物流配送、文旅导览、电力巡检、居家服务、工业制造六大主题设置实景挑战任务，吸引全国参展参会企业 200 余家、参展产品 500 余台；六场实景挑战成绩与智能机器人产业年度应用成果、&quot;揭榜挂帅&quot;优秀案例将于 12 月 29 日年度盛典现场揭晓。央视新闻同日早报则预告年度盛典主会场集中展示全国 50 余家企业 250 多台机器人，覆盖民生服务、工业作业、应急实训等场景（活动与媒体口径，两套展示规模统计范围不同，挑战评分细则与榜单尚未公布）。 【关注点】继北京、杭州之后，央视&quot;实景挑战&quot;走到成都并把&quot;揭榜挂帅&quot;案例与招聘对接一并落地，评测正从动作炫技转向六类真实任务，但成绩榜需待 29 日验证。</p>
+        <div class="foot"><span class="src-links"><span class="src">来源 ·</span> <a href="https://k.sina.com.cn/article_7517400647_1c0126e4705909h6j4.html?kdurlshow=1" target="_blank" rel="noopener noreferrer">成都商报（新浪转载）</a>、<a href="https://news.qq.com/rain/a/20261228A04AXM00" target="_blank" rel="noopener noreferrer">央视新闻《早啊！新闻来了〔2026.12.28〕》</a></span><span class="tag">产品发布</span><span class="tag">12-28（启幕；年度盛典 12-29）</span></div>
+      </div>
+    </article>
+    <article class="news">
+      <div class="idx">08</div>
+      <div>
+        <span class="cat cat-技术">技术论文</span>
+        <span style="font-size:11px;color:var(--ink-3);margin-left:8px">12-28 05:14（解读刊发；原始论文提交日期待确认）</span>
+        <h3>WM4VLA 把世界模型放进实时 VLA 调度闭环，预测耗时从 4.18 秒压至 31.3 毫秒，传送带真机 31/50 成功</h3>
+        <p>12 月 28 日 5 时 14 分技术解读刊发：论文《Real-Time VLAs with World Model Foresight》（arXiv:2612.17132）针对异步 VLA 在动作块执行期间依据过时相机图像规划的问题，按当前状态、已提交动作与预测时距先预测动作块接管时刻的未来画面，再交给 VLA 生成下一段动作；通过时距条件化多时距训练、guidance-free 推理、DMD2 蒸馏、LightVAE、整图编译与选择性解码压缩端到端耗时。作者报告在 RTX 4090 上预测耗时由 4.18 秒降至 31.3 毫秒；Franka Research 3 动态传送带 20Hz 抓取网球入碗真机任务中 WM4VLA 成功 31/50（62%），RTC 对照为 26/50（52%）（作者自测口径，仅单一传送带真机任务，未见第三方复现，原始论文提交日期待确认）。 【关注点】把&quot;视觉新鲜度&quot;写进异步控制时序，用可实时跑通的世界模型缓解观测—执行错位，是动态产线抓取从定速演示走向真实节拍的工程化一步。</p>
+        <div class="foot"><span class="src-links"><span class="src">来源 ·</span> <a href="http://www.tzlr.cn/news/895023" target="_blank" rel="noopener noreferrer">从零走向 AGI·WM4VLA 详解（12-28 05:14）</a>、<a href="https://arxiv.org/abs/2612.17132" target="_blank" rel="noopener noreferrer">arXiv:2612.17132</a>、<a href="https://wm4vla.github.io/" target="_blank" rel="noopener noreferrer">项目主页</a>、<a href="https://github.com/ky-ji/WM4VLA" target="_blank" rel="noopener noreferrer">GitHub</a></span><span class="tag">技术论文</span><span class="tag">12-28 05:14（解读刊发；原始论文提交日期待确认）</span></div>
+      </div>
+    </article>
+    <article class="news">
+      <div class="idx">09</div>
+      <div>
+        <span class="cat cat-产品发布">产品发布｜补漏</span>
+        <span style="font-size:11px;color:var(--ink-3);margin-left:8px">12-27（韩媒披露；CES 预览 2027-01-04）</span>
+        <h3>三星在 CES 2027 预览前披露两款自研人形机器人 HR/HE 规格，计划 2027 下半年在产线试点</h3>
+        <p>韩国《韩国先驱报》12 月 27 日报道（12 月 28 日经 AI Weekly 等汇总扩散），三星电子将在 2027 年 1 月 4 日 CES 2027 预览活动上公开两款自研人形机器人：面向制造场景的 Human Reference（HR）身高 176 厘米、体重 75 公斤、额定负载 5 公斤、30 个自由度，以及面向科研的更小型 Humanoid Extreme（HE）。三星计划 2027 年下半年在 Device Experience 生产与物流产线开展 HR 试点，并借用 Galaxy 折叠屏铰链技术提升手部与关节灵巧度（媒体与厂商计划口径，量产成本、售价、具体验收指标与 HE 参数未披露）。此项为 12-27 晚报未纳入的窗口内海外新品补漏，与 12-27 早班第 9 条天马智面屏 CES 2027 首发预告形成供应链呼应。 【关注点】三星以自研整机＋折叠铰链工艺切入制造试点，叠加 LG 双足 CLOiD 与 CES 2027 物理 AI 展区扩容，韩系供应链正从零部件走向整机验证。</p>
+        <div class="foot"><span class="src-links"><span class="src">来源 ·</span> <a href="https://aiweekly.co/ai-news-today?ref=completeaitraining.com" target="_blank" rel="noopener noreferrer">AI News Today（引 Korea Herald，12-28 06:02 更新）</a>、<a href="https://aiweekly.co/ai-news-today" target="_blank" rel="noopener noreferrer">AI Weekly 当日汇总</a></span><span class="tag">产品发布｜补漏</span><span class="tag">12-27（韩媒披露；CES 预览 2027-01-04）</span></div>
+      </div>
+    </article>
+    <article class="news">
+      <div class="idx">10</div>
+      <div>
+        <span class="cat cat-融资">融资</span>
+        <span style="font-size:11px;color:var(--ink-3);margin-left:8px">12-28（首发；近期宣布完成）</span>
+        <h3>手术机器人企业易如精智完成数千万元 Pre-A 轮，首款自动穿刺机器人完成 148 例注册临床、一针成功率 98.59%</h3>
+        <p>12 月 28 日动脉网首发，北京易如精智医学技术有限公司近期宣布完成数千万元 Pre-A 轮融资，由博行资本领投，启辰观臻投资、中启资本、金科君创跟投，资金主要用于穿刺手术机器人国内外注册申报、市场推广及其他手术机器人研发。公司成立于 2024 年 3 月，聚焦泌尿外科，已推出三款穿刺手术机器人产品；首款实时超声引导肾结石自动穿刺机器人已完成 148 例注册临床试验并提交注册申请，一针穿刺成功率为 98.59%、未出现器械相关不良事件，预计 2027 年一季度取得注册证，并入选工信部&quot;2025 年人工智能医疗器械创新任务揭榜挂帅入围单位&quot;（企业口径与临床试验结果；属手术机器人细分而非人形本体，&quot;近期&quot;未给确切交割日，估值与后续商业化收入未披露）。 【关注点】在具身一级市场降温背景下，具备注册临床数据与明确审批节点的医疗机器人仍获资本加注，反映资金向&quot;有临床终点、可验收&quot;的机器人细分收敛。</p>
+        <div class="foot"><span class="src-links"><span class="src">来源 ·</span> <a href="https://news.qq.com/rain/a/20261228A04Z1400" target="_blank" rel="noopener noreferrer">动脉网（腾讯新闻首发）</a></span><span class="tag">融资</span><span class="tag">12-28（首发；近期宣布完成）</span></div>
+      </div>
+    </article>
+  </section>
+
+  <section class="panel" id="panel-evening">
+    <div class="sec-intro"><span class="big">晚班全景</span><span class="sub">当日全天新增披露与趋势观察</span><span class="rule"></span></div>
+    <div class="empty">这一栏暂无内容（该时段简报尚未生成）</div>
+  </section>
+
+  <section class="panel" id="panel-qa">
+    <div class="qa-wrap"><h2>热点问答</h2><div class="qa-tip">以下问答根据当日收录的内容整理。</div>
+    <div class="qa-item">
+      <div class="qa-q"><span class="qn">Q1</span>人民日报一线探访：两台宇树 G1-D 在西班牙诺瓦瑞斯汽车配件厂连续自主运行 60 分钟，示范 11 分钟学会首个抓取任务，这件事具体是怎么回事？</div>
+      <div class="qa-a"><span class="an">A</span><div>12 月 28 日 6 时 16 分《人民日报》第 17 版刊发一线探访：在西班牙塞塞尼亚，法国汽车零部件供应商诺瓦瑞斯的制造车间里，由法国系统集成商 Innov8 牵头，两台宇树 G1-D 轮式双臂人形机器人承担塑料注塑件识别、夹爪调整、抓取装箱与料箱短距搬运，整套动作连续自主运行 60 分钟，是欧洲汽车制造业生产现场首批人形机器人试点项目之一。G1-D 采用轮式底盘、可升降立柱与二指夹爪，依靠机身激光雷达、深度摄像头与本地 AI 计算模块无需联网独立决策，搬运导航由 Innov8 系统接管；借助法国 Bleu Robotics 快速学习软件，操作人员累计示范 11 分钟即教会首个抓取任务，背后是 4 个月工位流程、动线、导航与人机混线安全工程准备。Innov8 首席执行官博博表示希望转向&quot;机器人即服务&quot;模式，按任务量或工作时长收费（试点与企业口径，连续 60 分钟之外的节拍、良率、故障率、采购合同与商业订单均未披露，试点具体执行日期未披露）。此项补入 12-27 晚报待核实区第 24 条明确留存的窗口内线索。 【关注点】&quot;中国本体＋法国算法＋欧洲产线&quot;把评价尺度拉到连续自主运行与工程准备时长，但 60 分钟试点与按任务量付费的 RaaS 商业闭环之间仍隔着采购与复购验证。（来源：人民日报（人民网）、人民日报客户端、人民日报电子版、网易转载）</div></div>
+    </div>
+    <div class="qa-item">
+      <div class="qa-q"><span class="qn">Q2</span>优必选×茉莉奶白全球首家具身智能机器人茶饮旗舰店 12 月 28 日在深圳机器人谷开业，四台机器人分工、三台机械臂约 2 分钟出一杯，值得关注的原因是什么？</div>
+      <div class="qa-a"><span class="an">A</span><div>12 月 28 日，由茉莉奶白联手优必选打造的全球首家具身智能机器人茶饮旗舰店在深圳南山留仙洞机器人谷（优必选机器人大厦一楼）开业。据南方+及 12 月 24 日探营报道，店内四台机器人分工：商用人形 Walker C1 任礼遇接待官，超仿生人形 U1 Pro&quot;凌夜&quot;任店长并搭载 Resonance-LM 情感大模型，Cruzr 1S 任首席引流官，桌面级人形&quot;悟空&quot;负责趣味互动；优必选商业生态公司优海创新提供 3 台机械臂组成全自动化奶茶机，三臂全程独立完成一杯奶茶、时间控制在约 2 分钟，数字化平台记录作业流程。物料补给、设备运维、异常处置与复杂客户沟通仍由门店运营团队负责；门店按正常商业门店模式运营并提供外卖，目前由茉莉奶白负责运营。优必选 CFO 兼董秘张钜称&quot;它不是一个展示空间，它是一个纯商业化门店&quot;，并预计 2027 年人形机器人有望在部分工业岗位实现规模化收入（企业口径与预测，菜单、定价、实际出杯节拍、夜间营业与人工干预频次均未公布，能否复制取决于实际经营成效）。此项兑现 12-27 晚报明日跟踪第 1 项与 12-27 早班明日关注第 1 项。 【关注点】从产线上下料延伸到真实商业门店并按正常业态运营，机器人开始接受客流、节拍与连续运转的零售端检验，但&quot;约 2 分钟一杯&quot;和&quot;商业化门店&quot;目前仍是企业探营口径。（来源：南方+·圳好一周）</div></div>
+    </div>
+    <div class="qa-item">
+      <div class="qa-q"><span class="qn">Q3</span>今天具身智能领域，月之暗面 Kimi 已正式组建约 10 人具身智能研究团队，购入机械臂与 3D 打印机并并行投入仿真与真机数据释放了什么信号？</div>
+      <div class="qa-a"><span class="an">A</span><div>12 月 28 日财联社早报&quot;投资机会参考&quot;援引媒体报道：月之暗面（Kimi）已正式组建具身智能研究团队，人员多来自 Kimi 原多模态预训练团队，目前核心团队约 10 人，并有一名来自灵巧手公司舞肌科技的前算法研究员于近期加入。Kimi 已购入机械臂、3D 打印机并设立专门实验空间，测试通用大模型驱动机械臂完成书写、搬动物体等基础操作；数据方案同时投入仿真合成数据与真机采集两个方向（媒体报道口径，团队负责人、具体机型与产品化时间表未披露）。相较 12-27 晚报第 15 条&quot;月之暗面内部被曝吸纳相关人才&quot;，今日新增团队规模、人员来源与硬件投入细节，按补漏列出。 【关注点】继 MiniMax 开放具身岗位后，头部大模型公司以独立团队加真机实验空间切入物理 AI，通用模型与本体公司的&quot;大脑&quot;竞争开始进入组织与算力投入阶段。（来源：财联社早报、网易转载财联社早报）</div></div>
+    </div></div>
+  </section>
+
+  <section class="panel" id="panel-verify">
+    <div class="extra-box"><h4>待核实区（单一来源 / 口径未明）</h4><ol><li>宇树 G1-D 西班牙诺瓦瑞斯试点&quot;连续自主运行 60 分钟、示范 11 分钟、4 个月工程准备&quot;来自 12-28《人民日报》一线探访，试点具体执行日期、连续 60 分钟之外节拍/良率/故障率、合同金额与采购台数均未披露；Innov8 所提&quot;机器人即服务&quot;为意向探索，非已签商业订单。</li><li>优必选×茉莉奶白旗舰店&quot;四台机器人分工+三台机械臂约 2 分钟一杯&quot;来自 12-24 探营与 12-28 开业报道，菜单、定价、实际出杯节拍、夜间营业、人工干预频次与复制计划均未公布；&quot;预计 2027 年人形机器人有望在部分工业岗位实现规模化收入&quot;为 CFO 预测。</li><li>Kimi 具身智能团队&quot;约 10 人、舞肌科技前算法研究员加盟、已购机械臂与 3D 打印机&quot;为财联社早报援引媒体报道口径，未获月之暗面正式公告确认，团队负责人与产品化时间表未披露。</li><li>齐鲁晚报&quot;时薪 35 元按有效时长、一天 7—8 小时仅 2—3 小时有效&quot;与上观新闻&quot;清洗后不足 30% 可用、有效率 20% 到手不足 50 元&quot;均为个别采集点与受访者口径；信通院&quot;千万小时级有效数据&quot;、山西证券此前&quot;数十万至百万小时级&quot;与上观引述&quot;一亿小时&quot;分属不同主体与统计口径，不可合并为统一行业基准；国务院发展研究中心&quot;2030 年 4000 亿元、2035 年破万亿&quot;为测算预测。</li><li>金禄电子多部件 PCB 量产、客户覆盖&quot;国内及北美部分主流人形机器人品牌&quot;为上市公司投资者关系活动记录表口径，客户名称、供货数量与金额未披露，公司明确提示合作初期订单稳定性与可持续性存在较大不确定性。</li><li>珞奇×斯蒂尔&quot;近日签约&quot;未给确切日期，38° 陡坡、6 厘米越障、1 万平方米适配为厂商参数，部分产品小批量试制与&quot;计划春节前后逐步量产&quot;为企业排期，未见第三方测试与采购金额。</li><li>成都大展参展规模存在两套口径：成都商报称&quot;200 余家企业、500 余台产品&quot;，央视新闻称年度盛典主会场&quot;50 余家企业、250 多台机器人&quot;，统计范围不同；六场实景挑战成绩与&quot;揭榜挂帅&quot;案例将于 12-29 揭晓，当前无榜单与评分细则。</li><li>WM4VLA（arXiv:2612.17132）&quot;4.18 秒→31.3 毫秒&quot;&quot;31/50 对 26/50&quot;为作者自测口径，仅 RTX 4090 与 Franka Research 3 单一传送带任务，未见第三方复现；原始论文提交日期待确认。</li><li>三星 HR/HE 规格（176cm/75kg/5kg/30 自由度）与&quot;2027 下半年产线试点&quot;来自 12-27 韩国 Herald 报道及 12-28 汇总，系预览前披露与计划口径，HE 详细参数、售价、验收指标未公布，Korea Herald 原文链接本轮未直接检索到，仅据 AI Weekly 转述核对。</li><li>易如精智&quot;数千万元 Pre-A 轮&quot;&quot;148 例注册临床、一针成功率 98.59%&quot;&quot;预计 2027Q1 获证&quot;为企业与动脉网首发口径，属手术机器人细分，确切交割日、估值与器械注册审评结果未披露。</li><li>时间待确认/口径矛盾：证券日报记者罗京《机器人成为能顶岗的&quot;新工友&quot;》（转载页未标注见报日期）称，兆丰股份产线 15 台人形机器人&quot;上料成功率稳定在 98%、连续无故障运行超过 2 个月、累计约 1000 小时、协助生产超过 6 万个零部件、单月采集真实数据超 4 万条&quot;，与 12-27 晚报第 5 条新华社&quot;连续运行超 3 个月、协助生产超 9 万个零部件&quot;及 12-26 晚班&quot;99% 上料成功率、26 秒以内节拍&quot;口径不一；同文另称继巧智能面套压印连续试运行 3 周、自主装配近万件，均胜电子 2070TOPS 高算力控制器累计交付超 2000 套，卧龙电驱前三季度机器人营收 4.55 亿元增 46.37%、11 月关节模组日产 1.3 万台，均属企业单源且时间待确认，不计入核心。</li><li>窗口外/旧闻复述（不列核心）：① 瑞萨电子与日本 Atom 12-24 签署人形专用芯片与晶圆厂试点 MOU，12-28 07:00 中文汇总，Atom 规划 2027 财年 200 台、2030 财年 1 万台、2040 财年 100 万台均为计划；② 华尔街见闻 12-28 07:07 与财联社 07:13 研选复述宇树 G1-D 汽配产线 Code Agent＋RSI 闭环及 G1 单款累计出货约 1—2 万台，与人民日报西班牙试点是否同一产线待核，出货量为单一媒体口径；③ 极新早报 12-28 08:05（略超窗口）汇总苏度科技、莫刻机器人数亿元股权投资与曦涟科技 1 亿元，原始披露多在 12-24 至 12-26；④ OpenMOSS 12-26 开源 ETA-RL-27B（自报 438 项仿真任务 79.3%、真机 86.7% 等）为窗口外发布；⑤ ExecHMR 论文解读 12-28 08:04 刊发（略超窗口，自报 443 片段机器人执行成功率 86.0%、真值动作 77.7%），留待晚班核实收录；⑥ GXO 计划四年内部署多达 1000 台 Apptronik Apollo 原始为 12-20 海外报道，12-28 中文复述属旧闻；⑦ 云南国土资源职业学院 12-28 00:01 中标公告（161.56 万元，含蓝脉具身工业机器人实训台 10 台、乐聚 ALS-EM-C1.C 8 台）为政府采购网单源；⑧ 央视财经 12-28 采访披露蓝思智能长沙 400 亩基地规划年产 50 万台、昆山月产能 1 万台、2025 年机器狗约 1 万台/人形约 3000 台等企业口径单源数字；⑨ 天津日报 12-28 泰达控股回顾称帕西尼触觉数采工厂年产近 1 亿条数据、时耘科技建成首条特种全尺寸人形产线并首台下线，四川日报 12-28 回顾 12-24 四川场景发布对接大会，华声在线 12-28 称中联重科某款机器人 2027 年产量有望破 2000 台，均为地方回顾或单源预测；⑩ 光大保德信基金姚石 12-28 02:20 专访、青岛日报 12-28 经济述评、硅基纵横 12-28 早报引川崎重工社长质疑人形进厂，均属纯机构观点评论，按规则不入核心。</li></ol></div>
+    <div class="extra-box"><h4>明日关注</h4><ol><li>关注 12 月 29 日（周二）14:30 智元 NORA 全球发布会是否公布硬件参数、售价与商业化计划，以及同日成都首届智能机器人应用技能大展年度盛典六场实景挑战成绩与&quot;揭榜挂帅&quot;优秀案例。</li><li>关注 12 月 29 日（周二）腿式机器人出口管制生效对出海机型交付的影响，以及 12 月 30 日（周三）优艾智合港股挂牌最终配发结果。</li><li>关注优必选×茉莉奶白旗舰店开业后的实际出杯节拍、夜间营业与人工干预频次，以及三星 HR/HE 在 2027 年 1 月 4 日 CES 预览的实物参数与产线试点排期。</li></ol></div>
+  </section>
+
+  <footer>
+    <div class="row"><span>具身热点早晚报 · 内容摘编自公开媒体报道，来源可点击查看原文</span><span>2026 年 12 月 28 日</span></div>
+    <div class="row"><span>早班快讯 / 晚班全景每日自动更新 · 限定词按原文保留</span><span><a href="archive.html">历史目录</a> · 如有出入，以官方发布为准</span></div>
+  </footer>
+</div>
+<script>
+(function(){
+  var tabs=[].slice.call(document.querySelectorAll('.tab'));
+  var panels=[].slice.call(document.querySelectorAll('.panel'));
+  function show(name){
+    tabs.forEach(function(t){t.classList.toggle('active',t.getAttribute('data-panel')===name);});
+    panels.forEach(function(p){p.classList.toggle('active',p.id==='panel-'+name);});
+  }
+  tabs.forEach(function(t){t.addEventListener('click',function(){show(t.getAttribute('data-panel'));});});
+  var h=(location.hash||'').replace('#','');
+  if(h==='morning'||h==='evening'||h==='qa'||h==='verify') show(h);
+})();
+</script>
+</body>
+</html>
